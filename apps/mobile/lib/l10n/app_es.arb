@@ -1346,5 +1346,21 @@
         "type": "String"
       }
     }
-  }
+  },
+  "automationsTitle": "Automatizaciones",
+  "automationsSubtitle": "Conexiones automáticas entre módulos",
+  "automationsRulesSection": "Reglas activas",
+  "automationsRunsSection": "Actividad automática reciente",
+  "automationsRunsEmpty": "Todavía no se ha ejecutado ninguna automatización.",
+  "ruleCleaningToPointsTitle": "Limpieza → Puntos",
+  "ruleCleaningToPointsDesc": "Al completar una tarea de limpieza se suman puntos al hogar (10–30 pts).",
+  "ruleMaintenanceToPointsTitle": "Mantenimiento → Puntos",
+  "ruleMaintenanceToPointsDesc": "Al registrar una revisión completada se suman 20 puntos.",
+  "ruleMaintenanceToCalendarTitle": "Mantenimiento → Agenda",
+  "ruleMaintenanceToCalendarDesc": "Al crear una revisión nueva se añade su fecha a la Agenda.",
+  "rulePantryLowToShoppingTitle": "Despensa baja → Compras",
+  "rulePantryLowToShoppingDesc": "Envía lo que queda por debajo del mínimo a tu lista activa.",
+  "automationsRestockNow": "Reponer despensa ahora",
+  "automationsRestockNothing": "No hay productos por debajo del mínimo.",
+  "automationsError": "No pudimos actualizar la automatización."
 }

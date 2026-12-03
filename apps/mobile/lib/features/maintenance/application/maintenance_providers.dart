@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../app/integrations/automation_bridge.dart';
 import '../../../core/utils/clock.dart';
 import '../../../core/utils/ids.dart';
 import '../../households/application/household_providers.dart';
@@ -120,6 +121,15 @@ class MaintenanceActions {
       notes: _clean(notes),
     );
     await _repo.saveTask(task, isNew: id == null);
+    if (id == null) {
+      await _ref
+          .read(automationDispatcherProvider)
+          .onMaintenanceTaskCreated(
+            taskId: task.id,
+            title: task.title,
+            firstDueOn: task.firstDueOn,
+          );
+    }
     _ref.invalidate(maintenanceTasksProvider);
     return task.id;
   }
@@ -146,6 +156,18 @@ class MaintenanceActions {
       note: _clean(note),
     );
     await _repo.logDone(_householdId, log);
+    final taskTitle = _ref
+        .read(maintenanceTasksProvider)
+        .value
+        ?.where((t) => t.id == taskId)
+        .firstOrNull
+        ?.title;
+    await _ref
+        .read(automationDispatcherProvider)
+        .onMaintenanceLogged(
+          logId: log.id,
+          taskTitle: taskTitle ?? '',
+        );
     _ref
       ..invalidate(maintenanceTasksProvider)
       ..invalidate(maintenanceLogsProvider(taskId));
@@ -157,6 +179,9 @@ class MaintenanceActions {
     required String logId,
   }) async {
     await _repo.deleteLog(logId);
+    await _ref
+        .read(automationDispatcherProvider)
+        .onMaintenanceLogUndone(logId: logId);
     _ref
       ..invalidate(maintenanceTasksProvider)
       ..invalidate(maintenanceLogsProvider(taskId));

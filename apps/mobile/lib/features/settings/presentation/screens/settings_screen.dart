@@ -64,12 +64,23 @@ class SettingsScreen extends ConsumerWidget {
                 const SizedBox(height: VivSpacing.sm),
                 VivCard(
                   padding: const EdgeInsets.symmetric(vertical: VivSpacing.xs),
-                  child: VivListTile(
-                    icon: LucideIcons.bell,
-                    title: l10n.notificationsTitle,
-                    subtitle: l10n.settingsNotificationsSubtitle,
-                    showChevron: true,
-                    onTap: () => context.push(AppRoutes.notifications),
+                  child: Column(
+                    children: [
+                      VivListTile(
+                        icon: LucideIcons.bell,
+                        title: l10n.notificationsTitle,
+                        subtitle: l10n.settingsNotificationsSubtitle,
+                        showChevron: true,
+                        onTap: () => context.push(AppRoutes.notifications),
+                      ),
+                      VivListTile(
+                        icon: LucideIcons.workflow,
+                        title: l10n.automationsTitle,
+                        subtitle: l10n.automationsSubtitle,
+                        showChevron: true,
+                        onTap: () => context.push(AppRoutes.automations),
+                      ),
+                    ],
                   ),
                 ),
                 if (household != null) ...[

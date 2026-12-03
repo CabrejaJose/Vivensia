@@ -45,9 +45,10 @@ abstract final class AppRoutes {
   static const documents = '/documents';
   static String document(String id) => '/documents/d/$id';
 
-  // Configuración, notificaciones y asistente.
+  // Configuración, notificaciones, automatizaciones y asistente.
   static const settings = '/settings';
   static const notifications = '/notifications';
+  static const automations = '/automations';
   static const assistant = '/assistant';
 
   // Finanzas.

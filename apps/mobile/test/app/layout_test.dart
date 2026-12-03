@@ -39,6 +39,7 @@ void main() {
     AppRoutes.more,
     AppRoutes.settings,
     AppRoutes.notifications,
+    AppRoutes.automations,
     AppRoutes.assistant,
     AppRoutes.maintenance,
     '/maintenance/t/demo-t-oil',

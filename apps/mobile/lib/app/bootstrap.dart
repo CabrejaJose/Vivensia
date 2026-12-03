@@ -8,6 +8,8 @@ import '../core/storage/key_value_store.dart';
 import '../core/utils/device_defaults.dart';
 import '../features/auth/application/auth_providers.dart';
 import '../features/auth/data/repositories/supabase_auth_repository.dart';
+import '../features/automations/application/automations_providers.dart';
+import '../features/automations/data/repositories/supabase_automations_repository.dart';
 import '../features/calendar/application/calendar_providers.dart';
 import '../features/calendar/data/repositories/supabase_calendar_repository.dart';
 import '../features/cleaning/application/cleaning_providers.dart';
@@ -105,6 +107,9 @@ Future<void> bootstrap() async {
           ),
           settingsRepositoryProvider.overrideWithValue(
             SupabaseSettingsRepository(supabase),
+          ),
+          automationsRepositoryProvider.overrideWithValue(
+            SupabaseAutomationsRepository(supabase),
           ),
         ],
       ],

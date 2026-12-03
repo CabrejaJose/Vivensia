@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../app/integrations/automation_bridge.dart';
 import '../../../core/utils/clock.dart';
 import '../../../core/utils/ids.dart';
 import '../../households/application/household_providers.dart';
@@ -148,12 +149,22 @@ class CleaningActions {
   /// Devuelve el id del completado (para poder deshacerlo).
   Future<String> complete(CleaningTask task) async {
     final completion = await _repo.completeTask(task, completionId: newUuid());
+    await _ref
+        .read(automationDispatcherProvider)
+        .onCleaningCompleted(
+          completionId: completion.id,
+          taskName: task.name,
+          effort: task.effort,
+        );
     _refresh();
     return completion.id;
   }
 
   Future<void> undo(String completionId) async {
     await _repo.undoCompletion(completionId);
+    await _ref
+        .read(automationDispatcherProvider)
+        .onCleaningUndone(completionId: completionId);
     _refresh();
   }
 }

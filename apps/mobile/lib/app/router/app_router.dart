@@ -11,6 +11,7 @@ import '../../features/auth/presentation/screens/sign_in_screen.dart';
 import '../../features/auth/presentation/screens/sign_up_screen.dart';
 import '../../features/auth/presentation/screens/splash_screen.dart';
 import '../../features/auth/presentation/screens/welcome_screen.dart';
+import '../../features/automations/presentation/screens/automations_screen.dart';
 import '../../features/calendar/presentation/screens/calendar_screen.dart';
 import '../../features/cleaning/presentation/screens/cleaning_history_screen.dart';
 import '../../features/cleaning/presentation/screens/cleaning_screen.dart';
@@ -204,6 +205,10 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.notifications,
         builder: (context, state) => const NotificationsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.automations,
+        builder: (context, state) => const AutomationsScreen(),
       ),
       GoRoute(
         path: AppRoutes.assistant,

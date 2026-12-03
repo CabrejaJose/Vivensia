@@ -2639,4 +2639,58 @@ class AppLocalizationsEs extends AppLocalizations {
   String assistantOpenAction(String module) {
     return 'Abrir $module';
   }
+
+  @override
+  String get automationsTitle => 'Automatizaciones';
+
+  @override
+  String get automationsSubtitle => 'Conexiones automáticas entre módulos';
+
+  @override
+  String get automationsRulesSection => 'Reglas activas';
+
+  @override
+  String get automationsRunsSection => 'Actividad automática reciente';
+
+  @override
+  String get automationsRunsEmpty =>
+      'Todavía no se ha ejecutado ninguna automatización.';
+
+  @override
+  String get ruleCleaningToPointsTitle => 'Limpieza → Puntos';
+
+  @override
+  String get ruleCleaningToPointsDesc =>
+      'Al completar una tarea de limpieza se suman puntos al hogar (10–30 pts).';
+
+  @override
+  String get ruleMaintenanceToPointsTitle => 'Mantenimiento → Puntos';
+
+  @override
+  String get ruleMaintenanceToPointsDesc =>
+      'Al registrar una revisión completada se suman 20 puntos.';
+
+  @override
+  String get ruleMaintenanceToCalendarTitle => 'Mantenimiento → Agenda';
+
+  @override
+  String get ruleMaintenanceToCalendarDesc =>
+      'Al crear una revisión nueva se añade su fecha a la Agenda.';
+
+  @override
+  String get rulePantryLowToShoppingTitle => 'Despensa baja → Compras';
+
+  @override
+  String get rulePantryLowToShoppingDesc =>
+      'Envía lo que queda por debajo del mínimo a tu lista activa.';
+
+  @override
+  String get automationsRestockNow => 'Reponer despensa ahora';
+
+  @override
+  String get automationsRestockNothing =>
+      'No hay productos por debajo del mínimo.';
+
+  @override
+  String get automationsError => 'No pudimos actualizar la automatización.';
 }

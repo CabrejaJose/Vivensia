@@ -753,5 +753,21 @@
   "assistantReplyMaintenance": "Track overdue checkups, upcoming dates, and warranties in Maintenance.",
   "assistantReplyDocuments": "Access shared and private household documents with expiry alerts in Documents.",
   "assistantReplyGeneral": "Vivensia brings together tasks, shopping, finances, agenda, kitchen, maintenance, and documents. Pick a shortcut or ask about any area.",
-  "assistantOpenAction": "Open {module}"
+  "assistantOpenAction": "Open {module}",
+  "automationsTitle": "Automations",
+  "automationsSubtitle": "Cross-module connections",
+  "automationsRulesSection": "Active rules",
+  "automationsRunsSection": "Recent automated activity",
+  "automationsRunsEmpty": "No automations have run yet.",
+  "ruleCleaningToPointsTitle": "Cleaning → Points",
+  "ruleCleaningToPointsDesc": "Completing a cleaning task awards household points (10–30 pts).",
+  "ruleMaintenanceToPointsTitle": "Maintenance → Points",
+  "ruleMaintenanceToPointsDesc": "Logging a completed checkup awards 20 points.",
+  "ruleMaintenanceToCalendarTitle": "Maintenance → Agenda",
+  "ruleMaintenanceToCalendarDesc": "Creating a new checkup adds its due date to Agenda.",
+  "rulePantryLowToShoppingTitle": "Low pantry → Shopping",
+  "rulePantryLowToShoppingDesc": "Sends items below threshold to your active shopping list.",
+  "automationsRestockNow": "Restock low pantry now",
+  "automationsRestockNothing": "No items below threshold.",
+  "automationsError": "We couldn't update the automation."
 }

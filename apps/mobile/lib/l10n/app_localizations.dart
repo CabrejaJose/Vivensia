@@ -4621,6 +4621,102 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Abrir {module}'**
   String assistantOpenAction(String module);
+
+  /// No description provided for @automationsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Automatizaciones'**
+  String get automationsTitle;
+
+  /// No description provided for @automationsSubtitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Conexiones automáticas entre módulos'**
+  String get automationsSubtitle;
+
+  /// No description provided for @automationsRulesSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Reglas activas'**
+  String get automationsRulesSection;
+
+  /// No description provided for @automationsRunsSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Actividad automática reciente'**
+  String get automationsRunsSection;
+
+  /// No description provided for @automationsRunsEmpty.
+  ///
+  /// In es, this message translates to:
+  /// **'Todavía no se ha ejecutado ninguna automatización.'**
+  String get automationsRunsEmpty;
+
+  /// No description provided for @ruleCleaningToPointsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Limpieza → Puntos'**
+  String get ruleCleaningToPointsTitle;
+
+  /// No description provided for @ruleCleaningToPointsDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Al completar una tarea de limpieza se suman puntos al hogar (10–30 pts).'**
+  String get ruleCleaningToPointsDesc;
+
+  /// No description provided for @ruleMaintenanceToPointsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Mantenimiento → Puntos'**
+  String get ruleMaintenanceToPointsTitle;
+
+  /// No description provided for @ruleMaintenanceToPointsDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Al registrar una revisión completada se suman 20 puntos.'**
+  String get ruleMaintenanceToPointsDesc;
+
+  /// No description provided for @ruleMaintenanceToCalendarTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Mantenimiento → Agenda'**
+  String get ruleMaintenanceToCalendarTitle;
+
+  /// No description provided for @ruleMaintenanceToCalendarDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Al crear una revisión nueva se añade su fecha a la Agenda.'**
+  String get ruleMaintenanceToCalendarDesc;
+
+  /// No description provided for @rulePantryLowToShoppingTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Despensa baja → Compras'**
+  String get rulePantryLowToShoppingTitle;
+
+  /// No description provided for @rulePantryLowToShoppingDesc.
+  ///
+  /// In es, this message translates to:
+  /// **'Envía lo que queda por debajo del mínimo a tu lista activa.'**
+  String get rulePantryLowToShoppingDesc;
+
+  /// No description provided for @automationsRestockNow.
+  ///
+  /// In es, this message translates to:
+  /// **'Reponer despensa ahora'**
+  String get automationsRestockNow;
+
+  /// No description provided for @automationsRestockNothing.
+  ///
+  /// In es, this message translates to:
+  /// **'No hay productos por debajo del mínimo.'**
+  String get automationsRestockNothing;
+
+  /// No description provided for @automationsError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos actualizar la automatización.'**
+  String get automationsError;
 }
 
 class _AppLocalizationsDelegate

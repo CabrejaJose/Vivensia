@@ -2635,4 +2635,56 @@ class AppLocalizationsEn extends AppLocalizations {
   String assistantOpenAction(String module) {
     return 'Open $module';
   }
+
+  @override
+  String get automationsTitle => 'Automations';
+
+  @override
+  String get automationsSubtitle => 'Cross-module connections';
+
+  @override
+  String get automationsRulesSection => 'Active rules';
+
+  @override
+  String get automationsRunsSection => 'Recent automated activity';
+
+  @override
+  String get automationsRunsEmpty => 'No automations have run yet.';
+
+  @override
+  String get ruleCleaningToPointsTitle => 'Cleaning → Points';
+
+  @override
+  String get ruleCleaningToPointsDesc =>
+      'Completing a cleaning task awards household points (10–30 pts).';
+
+  @override
+  String get ruleMaintenanceToPointsTitle => 'Maintenance → Points';
+
+  @override
+  String get ruleMaintenanceToPointsDesc =>
+      'Logging a completed checkup awards 20 points.';
+
+  @override
+  String get ruleMaintenanceToCalendarTitle => 'Maintenance → Agenda';
+
+  @override
+  String get ruleMaintenanceToCalendarDesc =>
+      'Creating a new checkup adds its due date to Agenda.';
+
+  @override
+  String get rulePantryLowToShoppingTitle => 'Low pantry → Shopping';
+
+  @override
+  String get rulePantryLowToShoppingDesc =>
+      'Sends items below threshold to your active shopping list.';
+
+  @override
+  String get automationsRestockNow => 'Restock low pantry now';
+
+  @override
+  String get automationsRestockNothing => 'No items below threshold.';
+
+  @override
+  String get automationsError => 'We couldn\'t update the automation.';
 }
