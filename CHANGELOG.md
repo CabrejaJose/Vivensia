@@ -7,6 +7,9 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 12 · Documentos: documentos compartidos y privados del hogar con modelo de amenazas y
+  ADR 0010, control de caducidades, búsqueda/filtros y metadatos de adjuntos preparados para
+  bucket privado (lista blanca MIME, máx. 20 MB). Migración + RLS estricto + pruebas SQL.
 - Fase 11 · Mantenimiento: equipos del hogar con control de garantías, revisiones periódicas o
   únicas con estados (vencida/próxima/completada), registro con coste exacto (`Money`) e
   historial con deshacer. Migración + RLS + 24 pruebas SQL.
