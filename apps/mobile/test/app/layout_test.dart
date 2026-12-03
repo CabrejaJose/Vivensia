@@ -40,6 +40,7 @@ void main() {
     '/module/finances',
     '/tasks/room/demo-bath',
     AppRoutes.cleaningHistory,
+    AppRoutes.loyaltyCards,
   ];
 
   for (final (name, size, scale) in sizes) {

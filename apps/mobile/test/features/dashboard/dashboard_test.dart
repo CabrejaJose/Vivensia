@@ -176,7 +176,7 @@ void main() {
     testWidgets('tarjeta Compras abre la pestaña Compras', (tester) async {
       await pumpVivensiaApp(tester);
       await tapInScreen<DashboardScreen>(tester, '8 productos');
-      expect(find.text('Aquí verás tus listas de compras'), findsOneWidget);
+      expect(find.text('8 productos pendientes'), findsOneWidget);
     });
 
     testWidgets('asistente abre "Próximamente"', (tester) async {

@@ -347,4 +347,27 @@ void main() {
       route: AppRoutes.cleaningRoom('demo-bath'),
     ),
   );
+  testWidgets(
+    'compras',
+    (t) => shot(
+      t,
+      name: 'shopping_light',
+      route: AppRoutes.shopping,
+      size: const Size(390, 1500),
+    ),
+  );
+  testWidgets(
+    'compras oscuro',
+    (t) => shot(
+      t,
+      name: 'shopping_dark',
+      route: AppRoutes.shopping,
+      mode: ThemeMode.dark,
+      size: const Size(390, 1500),
+    ),
+  );
+  testWidgets(
+    'tarjetas',
+    (t) => shot(t, name: 'loyalty_cards_light', route: AppRoutes.loyaltyCards),
+  );
 }

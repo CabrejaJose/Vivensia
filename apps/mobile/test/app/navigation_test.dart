@@ -31,7 +31,7 @@ void main() {
 
       await tester.tap(navItem('Compras'));
       await settle(tester);
-      expect(find.text('Aquí verás tus listas de compras'), findsOneWidget);
+      expect(find.text('8 productos pendientes'), findsOneWidget);
 
       await tester.tap(navItem('Agenda'));
       await settle(tester);
