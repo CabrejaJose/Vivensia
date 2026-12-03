@@ -7,6 +7,9 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 06 · Compras: listas colaborativas en tiempo real, pasillos sugeridos, frecuentes,
+  coste estimado en la moneda del hogar, catálogo con último precio y tarjetas de fidelidad.
+  Migración + RLS + 20 pruebas SQL. Tipo `Money` para importes exactos.
 - Fase 05 · Limpieza: habitaciones, tareas recurrentes con indicador de necesidad, responsable y
   rotación circular, completar con deshacer (idempotente) e historial. Migración + RLS + 22
   pruebas SQL. Pestaña Tareas real.

@@ -18,7 +18,7 @@ conectadas entre sí para que la información no se introduzca dos veces.
 
 ## Estado
 
-🚧 **Modo continuo** — generando las funciones en orden: Fases 03 (Hogares) y 05 (Limpieza) en revisión. Ver [hoja de ruta](docs/product/roadmap.md).
+🚧 **Modo continuo** — generando las funciones en orden: Fases 03 (Hogares), 05 (Limpieza) y 06 (Compras) en revisión. Ver [hoja de ruta](docs/product/roadmap.md).
 Sprint 01 (fundación) completado: [reporte](docs/sprints/sprint-01-report.md). Ver [`docs/sprints/sprint-01.md`](docs/sprints/sprint-01.md)
 y la hoja de ruta en [`docs/product/roadmap.md`](docs/product/roadmap.md).
 
