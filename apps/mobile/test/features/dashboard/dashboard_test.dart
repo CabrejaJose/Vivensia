@@ -164,7 +164,7 @@ void main() {
       await pumpVivensiaApp(tester);
       await tester.tap(find.bySemanticsLabel('Tareas: 3'));
       await settle(tester);
-      expect(find.text('Aquí verás las tareas del hogar'), findsOneWidget);
+      expect(find.text('Limpieza del hogar'), findsOneWidget);
     });
 
     testWidgets('tarjeta Finanzas abre "Próximamente"', (tester) async {

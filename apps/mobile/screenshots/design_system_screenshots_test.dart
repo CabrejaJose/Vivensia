@@ -320,4 +320,31 @@ void main() {
     (t) =>
         shot(t, name: 'household_join_light', route: AppRoutes.householdJoin),
   );
+  testWidgets(
+    'tareas',
+    (t) => shot(
+      t,
+      name: 'cleaning_light',
+      route: AppRoutes.tasks,
+      size: const Size(390, 1500),
+    ),
+  );
+  testWidgets(
+    'tareas oscuro',
+    (t) => shot(
+      t,
+      name: 'cleaning_dark',
+      route: AppRoutes.tasks,
+      mode: ThemeMode.dark,
+      size: const Size(390, 1500),
+    ),
+  );
+  testWidgets(
+    'habitación',
+    (t) => shot(
+      t,
+      name: 'cleaning_room_light',
+      route: AppRoutes.cleaningRoom('demo-bath'),
+    ),
+  );
 }

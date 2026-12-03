@@ -27,7 +27,7 @@ void main() {
 
       await tester.tap(navItem('Tareas'));
       await settle(tester);
-      expect(find.text('Aquí verás las tareas del hogar'), findsOneWidget);
+      expect(find.text('Limpieza del hogar'), findsOneWidget);
 
       await tester.tap(navItem('Compras'));
       await settle(tester);
@@ -77,7 +77,7 @@ void main() {
       await tester.tap(navItem('Más'));
       await settle(tester);
       await tapInScreen<MoreScreen>(tester, 'Limpieza');
-      expect(find.text('Aquí verás las tareas del hogar'), findsOneWidget);
+      expect(find.text('Limpieza del hogar'), findsOneWidget);
     });
 
     testWidgets('cambia el tema a oscuro', (tester) async {

@@ -38,6 +38,8 @@ void main() {
     AppRoutes.agenda,
     AppRoutes.more,
     '/module/finances',
+    '/tasks/room/demo-bath',
+    AppRoutes.cleaningHistory,
   ];
 
   for (final (name, size, scale) in sizes) {

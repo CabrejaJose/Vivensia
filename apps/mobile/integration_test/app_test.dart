@@ -76,7 +76,7 @@ void main() {
 
     await tester.tap(navItem('Tareas'));
     await settle(tester);
-    expect(find.text('Aquí verás las tareas del hogar'), findsOneWidget);
+    expect(find.text('Limpieza del hogar'), findsOneWidget);
     await shot(tester, '02_tareas');
 
     await tester.tap(navItem('Compras'));

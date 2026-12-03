@@ -244,4 +244,30 @@ void main() {
       expect(semantics.flagsCollection.isLiveRegion, isTrue);
     });
   });
+
+  group('VivProgressBar', () {
+    testWidgets('no desborda con texto al 200 % en pantalla estrecha', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: VivensiaTheme.light,
+          home: const MediaQuery(
+            data: MediaQueryData(textScaler: TextScaler.linear(2)),
+            child: Scaffold(
+              body: SizedBox(
+                width: 240,
+                child: VivProgressBar(
+                  value: 1,
+                  label: 'Limpieza del hogar',
+                  valueLabel: '100 % en orden',
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+      expect(tester.takeException(), isNull);
+    });
+  });
 }
