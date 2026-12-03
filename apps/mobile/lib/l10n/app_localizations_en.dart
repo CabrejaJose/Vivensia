@@ -2002,4 +2002,230 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pantryErrorQuantity => 'Enter a valid quantity';
+
+  @override
+  String get maintenanceTitle => 'Maintenance';
+
+  @override
+  String get maintenanceTabTasks => 'Checkups';
+
+  @override
+  String get maintenanceTabAssets => 'Assets';
+
+  @override
+  String get addMaintenanceTask => 'New checkup';
+
+  @override
+  String get editMaintenanceTask => 'Edit checkup';
+
+  @override
+  String get deleteMaintenanceTask => 'Delete checkup';
+
+  @override
+  String deleteMaintenanceTaskConfirm(String title) {
+    return 'Delete “$title”?';
+  }
+
+  @override
+  String get deleteMaintenanceTaskMessage =>
+      'Its history will also be deleted.';
+
+  @override
+  String get addAsset => 'New asset';
+
+  @override
+  String get editAsset => 'Edit asset';
+
+  @override
+  String get deleteAsset => 'Delete asset';
+
+  @override
+  String deleteAssetConfirm(String name) {
+    return 'Delete “$name”?';
+  }
+
+  @override
+  String get deleteAssetMessage =>
+      'Its checkups and history will also be deleted.';
+
+  @override
+  String get maintenanceEmptyTasksTitle => 'No scheduled checkups';
+
+  @override
+  String get maintenanceEmptyTasksMessage =>
+      'Track filter changes, checkups, and warranties so nothing slips.';
+
+  @override
+  String get maintenanceEmptyAssetsTitle => 'No assets yet';
+
+  @override
+  String get maintenanceEmptyAssetsMessage =>
+      'Save appliances, vehicles, or gear with their warranty date.';
+
+  @override
+  String maintenanceAttentionSummary(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count checkups need attention',
+      one: '1 checkup needs attention',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get maintenanceOverdue => 'Overdue';
+
+  @override
+  String maintenanceOverdueDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Overdue by $count days',
+      one: 'Overdue by 1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String maintenanceDueInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'In $count days',
+      one: 'Due tomorrow',
+      zero: 'Due today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get maintenanceDone => 'Completed';
+
+  @override
+  String maintenanceNextDue(String date) {
+    return 'Next: $date';
+  }
+
+  @override
+  String maintenanceEveryMonths(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Every $count months',
+      one: 'Every month',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get maintenanceOneTime => 'One-time';
+
+  @override
+  String get maintenanceTaskTitleLabel => 'Checkup';
+
+  @override
+  String get maintenanceAssetOptionalLabel => 'Asset (optional)';
+
+  @override
+  String get maintenanceNoAsset => 'No asset';
+
+  @override
+  String get maintenanceIntervalLabel => 'Repeat every (months, optional)';
+
+  @override
+  String get maintenanceIntervalError => 'Use between 1 and 120 months';
+
+  @override
+  String get maintenanceFirstDueLabel => 'Next date';
+
+  @override
+  String get maintenanceNotesLabel => 'Notes (optional)';
+
+  @override
+  String get assetNameLabel => 'Asset name';
+
+  @override
+  String get assetCategoryLabel => 'Category';
+
+  @override
+  String get assetBrandLabel => 'Brand (optional)';
+
+  @override
+  String get assetModelLabel => 'Model (optional)';
+
+  @override
+  String get assetPurchasedLabel => 'Purchase date (optional)';
+
+  @override
+  String get assetWarrantyLabel => 'Warranty until (optional)';
+
+  @override
+  String get assetWarrantyDateError =>
+      'Warranty cannot end before the purchase date.';
+
+  @override
+  String get assetCatAppliance => 'Appliance';
+
+  @override
+  String get assetCatVehicle => 'Vehicle';
+
+  @override
+  String get assetCatElectronics => 'Electronics';
+
+  @override
+  String get assetCatHome => 'Home';
+
+  @override
+  String get assetCatOther => 'Other';
+
+  @override
+  String get warrantyActive => 'Under warranty';
+
+  @override
+  String get warrantyExpiringSoon => 'Warranty ending soon';
+
+  @override
+  String get warrantyExpired => 'Warranty expired';
+
+  @override
+  String warrantyUntil(String date) {
+    return 'Warranty until $date';
+  }
+
+  @override
+  String get logMaintenanceDone => 'Log checkup';
+
+  @override
+  String get logDoneDateLabel => 'Date';
+
+  @override
+  String get logDoneCostLabel => 'Cost (optional)';
+
+  @override
+  String get logDoneNoteLabel => 'Note (optional)';
+
+  @override
+  String get maintenanceLogged => 'Checkup logged';
+
+  @override
+  String get maintenanceHistoryTitle => 'History';
+
+  @override
+  String get maintenanceHistoryEmpty => 'No checkups logged yet.';
+
+  @override
+  String maintenanceTotalSpent(String amount) {
+    return 'Total spent: $amount';
+  }
+
+  @override
+  String get maintenanceDeleteLog => 'Remove from history';
+
+  @override
+  String get maintenanceError =>
+      'We couldn\'t save the change. Please try again.';
+
+  @override
+  String get maintenanceCostError => 'Enter a valid amount';
 }

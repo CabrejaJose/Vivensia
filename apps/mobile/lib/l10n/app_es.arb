@@ -1027,5 +1027,127 @@
   "increaseQuantity": "Sumar uno",
   "decreaseQuantity": "Restar uno",
   "deletePantryItem": "Quitar de la despensa",
-  "pantryErrorQuantity": "Escribe una cantidad válida"
+  "pantryErrorQuantity": "Escribe una cantidad válida",
+  "maintenanceTitle": "Mantenimiento",
+  "maintenanceTabTasks": "Revisiones",
+  "maintenanceTabAssets": "Equipos",
+  "addMaintenanceTask": "Nueva revisión",
+  "editMaintenanceTask": "Editar revisión",
+  "deleteMaintenanceTask": "Eliminar revisión",
+  "deleteMaintenanceTaskConfirm": "¿Eliminar «{title}»?",
+  "@deleteMaintenanceTaskConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteMaintenanceTaskMessage": "También se borrará su historial.",
+  "addAsset": "Nuevo equipo",
+  "editAsset": "Editar equipo",
+  "deleteAsset": "Eliminar equipo",
+  "deleteAssetConfirm": "¿Eliminar «{name}»?",
+  "@deleteAssetConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteAssetMessage": "También se eliminarán sus revisiones e historial.",
+  "maintenanceEmptyTasksTitle": "Sin revisiones programadas",
+  "maintenanceEmptyTasksMessage": "Anota cambios de filtros, revisiones o garantías para que nada se pase.",
+  "maintenanceEmptyAssetsTitle": "Sin equipos registrados",
+  "maintenanceEmptyAssetsMessage": "Guarda electrodomésticos, vehículos o equipos con su fecha de garantía.",
+  "maintenanceAttentionSummary": "{count, plural, =1{1 revisión necesita atención} other{{count} revisiones necesitan atención}}",
+  "@maintenanceAttentionSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "maintenanceOverdue": "Vencida",
+  "maintenanceOverdueDays": "{count, plural, =1{Vencida hace 1 día} other{Vencida hace {count} días}}",
+  "@maintenanceOverdueDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "maintenanceDueInDays": "{count, plural, =0{Toca hoy} =1{Toca mañana} other{En {count} días}}",
+  "@maintenanceDueInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "maintenanceDone": "Completada",
+  "maintenanceNextDue": "Próxima: {date}",
+  "@maintenanceNextDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "maintenanceEveryMonths": "{count, plural, =1{Cada mes} other{Cada {count} meses}}",
+  "@maintenanceEveryMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "maintenanceOneTime": "Una sola vez",
+  "maintenanceTaskTitleLabel": "Revisión",
+  "maintenanceAssetOptionalLabel": "Equipo (opcional)",
+  "maintenanceNoAsset": "Sin equipo",
+  "maintenanceIntervalLabel": "Repetir cada (meses, opcional)",
+  "maintenanceIntervalError": "Usa entre 1 y 120 meses",
+  "maintenanceFirstDueLabel": "Próxima fecha",
+  "maintenanceNotesLabel": "Notas (opcional)",
+  "assetNameLabel": "Nombre del equipo",
+  "assetCategoryLabel": "Categoría",
+  "assetBrandLabel": "Marca (opcional)",
+  "assetModelLabel": "Modelo (opcional)",
+  "assetPurchasedLabel": "Fecha de compra (opcional)",
+  "assetWarrantyLabel": "Garantía hasta (opcional)",
+  "assetWarrantyDateError": "La garantía no puede terminar antes de la compra.",
+  "assetCatAppliance": "Electrodoméstico",
+  "assetCatVehicle": "Vehículo",
+  "assetCatElectronics": "Electrónica",
+  "assetCatHome": "Hogar",
+  "assetCatOther": "Otro",
+  "warrantyActive": "En garantía",
+  "warrantyExpiringSoon": "Garantía por vencer",
+  "warrantyExpired": "Garantía vencida",
+  "warrantyUntil": "Garantía hasta {date}",
+  "@warrantyUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "logMaintenanceDone": "Registrar revisión",
+  "logDoneDateLabel": "Fecha",
+  "logDoneCostLabel": "Coste (opcional)",
+  "logDoneNoteLabel": "Nota (opcional)",
+  "maintenanceLogged": "Revisión registrada",
+  "maintenanceHistoryTitle": "Historial",
+  "maintenanceHistoryEmpty": "Todavía no hay revisiones registradas.",
+  "maintenanceTotalSpent": "Total gastado: {amount}",
+  "@maintenanceTotalSpent": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "maintenanceDeleteLog": "Quitar del historial",
+  "maintenanceError": "No pudimos guardar el cambio. Inténtalo de nuevo.",
+  "maintenanceCostError": "Escribe un importe válido"
 }

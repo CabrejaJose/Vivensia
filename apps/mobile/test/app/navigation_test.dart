@@ -64,7 +64,7 @@ void main() {
       await tester.tap(navItem('Más'));
       await settle(tester);
 
-      await tapInScreen<MoreScreen>(tester, 'Mantenimiento');
+      await tapInScreen<MoreScreen>(tester, 'Documentos');
       expect(find.text('Próximamente'), findsOneWidget);
       expect(find.byType(NavigationBar), findsNothing);
 
@@ -139,7 +139,7 @@ void main() {
       tester,
     ) async {
       await pumpVivensiaApp(tester);
-      containerOf(tester).read(appRouterProvider).go('/module/maintenance');
+      containerOf(tester).read(appRouterProvider).go('/module/documents');
       await settle(tester);
       await tester.tap(find.byTooltip('Ir al inicio'));
       await settle(tester);

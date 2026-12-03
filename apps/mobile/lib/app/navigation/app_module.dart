@@ -60,6 +60,7 @@ enum AppModule {
     finances => AppRoutes.finances,
     recipes => AppRoutes.recipes,
     pantry => AppRoutes.pantry,
+    maintenance => AppRoutes.maintenance,
     _ => null,
   };
 

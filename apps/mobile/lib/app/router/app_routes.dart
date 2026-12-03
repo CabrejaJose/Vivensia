@@ -36,6 +36,10 @@ abstract final class AppRoutes {
   static String recipe(String id) => '/recipes/r/$id';
   static const pantry = '/pantry';
 
+  // Mantenimiento.
+  static const maintenance = '/maintenance';
+  static String maintenanceTask(String id) => '/maintenance/t/$id';
+
   // Finanzas.
   static const finances = '/finances';
   static const financeTransactions = '/finances/transactions';

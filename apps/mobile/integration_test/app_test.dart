@@ -101,7 +101,7 @@ void main() {
     await settle(tester);
 
     // Una función todavía no implementada abre "Próximamente".
-    await tapInMore(tester, 'Mantenimiento');
+    await tapInMore(tester, 'Documentos');
     expect(find.text('Próximamente'), findsOneWidget);
     await shot(tester, '07_proximamente');
     await tester.tap(find.byType(BackButton));

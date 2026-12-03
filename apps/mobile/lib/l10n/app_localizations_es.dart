@@ -2005,4 +2005,230 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get pantryErrorQuantity => 'Escribe una cantidad válida';
+
+  @override
+  String get maintenanceTitle => 'Mantenimiento';
+
+  @override
+  String get maintenanceTabTasks => 'Revisiones';
+
+  @override
+  String get maintenanceTabAssets => 'Equipos';
+
+  @override
+  String get addMaintenanceTask => 'Nueva revisión';
+
+  @override
+  String get editMaintenanceTask => 'Editar revisión';
+
+  @override
+  String get deleteMaintenanceTask => 'Eliminar revisión';
+
+  @override
+  String deleteMaintenanceTaskConfirm(String title) {
+    return '¿Eliminar «$title»?';
+  }
+
+  @override
+  String get deleteMaintenanceTaskMessage => 'También se borrará su historial.';
+
+  @override
+  String get addAsset => 'Nuevo equipo';
+
+  @override
+  String get editAsset => 'Editar equipo';
+
+  @override
+  String get deleteAsset => 'Eliminar equipo';
+
+  @override
+  String deleteAssetConfirm(String name) {
+    return '¿Eliminar «$name»?';
+  }
+
+  @override
+  String get deleteAssetMessage =>
+      'También se eliminarán sus revisiones e historial.';
+
+  @override
+  String get maintenanceEmptyTasksTitle => 'Sin revisiones programadas';
+
+  @override
+  String get maintenanceEmptyTasksMessage =>
+      'Anota cambios de filtros, revisiones o garantías para que nada se pase.';
+
+  @override
+  String get maintenanceEmptyAssetsTitle => 'Sin equipos registrados';
+
+  @override
+  String get maintenanceEmptyAssetsMessage =>
+      'Guarda electrodomésticos, vehículos o equipos con su fecha de garantía.';
+
+  @override
+  String maintenanceAttentionSummary(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count revisiones necesitan atención',
+      one: '1 revisión necesita atención',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get maintenanceOverdue => 'Vencida';
+
+  @override
+  String maintenanceOverdueDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Vencida hace $count días',
+      one: 'Vencida hace 1 día',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String maintenanceDueInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'En $count días',
+      one: 'Toca mañana',
+      zero: 'Toca hoy',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get maintenanceDone => 'Completada';
+
+  @override
+  String maintenanceNextDue(String date) {
+    return 'Próxima: $date';
+  }
+
+  @override
+  String maintenanceEveryMonths(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Cada $count meses',
+      one: 'Cada mes',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get maintenanceOneTime => 'Una sola vez';
+
+  @override
+  String get maintenanceTaskTitleLabel => 'Revisión';
+
+  @override
+  String get maintenanceAssetOptionalLabel => 'Equipo (opcional)';
+
+  @override
+  String get maintenanceNoAsset => 'Sin equipo';
+
+  @override
+  String get maintenanceIntervalLabel => 'Repetir cada (meses, opcional)';
+
+  @override
+  String get maintenanceIntervalError => 'Usa entre 1 y 120 meses';
+
+  @override
+  String get maintenanceFirstDueLabel => 'Próxima fecha';
+
+  @override
+  String get maintenanceNotesLabel => 'Notas (opcional)';
+
+  @override
+  String get assetNameLabel => 'Nombre del equipo';
+
+  @override
+  String get assetCategoryLabel => 'Categoría';
+
+  @override
+  String get assetBrandLabel => 'Marca (opcional)';
+
+  @override
+  String get assetModelLabel => 'Modelo (opcional)';
+
+  @override
+  String get assetPurchasedLabel => 'Fecha de compra (opcional)';
+
+  @override
+  String get assetWarrantyLabel => 'Garantía hasta (opcional)';
+
+  @override
+  String get assetWarrantyDateError =>
+      'La garantía no puede terminar antes de la compra.';
+
+  @override
+  String get assetCatAppliance => 'Electrodoméstico';
+
+  @override
+  String get assetCatVehicle => 'Vehículo';
+
+  @override
+  String get assetCatElectronics => 'Electrónica';
+
+  @override
+  String get assetCatHome => 'Hogar';
+
+  @override
+  String get assetCatOther => 'Otro';
+
+  @override
+  String get warrantyActive => 'En garantía';
+
+  @override
+  String get warrantyExpiringSoon => 'Garantía por vencer';
+
+  @override
+  String get warrantyExpired => 'Garantía vencida';
+
+  @override
+  String warrantyUntil(String date) {
+    return 'Garantía hasta $date';
+  }
+
+  @override
+  String get logMaintenanceDone => 'Registrar revisión';
+
+  @override
+  String get logDoneDateLabel => 'Fecha';
+
+  @override
+  String get logDoneCostLabel => 'Coste (opcional)';
+
+  @override
+  String get logDoneNoteLabel => 'Nota (opcional)';
+
+  @override
+  String get maintenanceLogged => 'Revisión registrada';
+
+  @override
+  String get maintenanceHistoryTitle => 'Historial';
+
+  @override
+  String get maintenanceHistoryEmpty =>
+      'Todavía no hay revisiones registradas.';
+
+  @override
+  String maintenanceTotalSpent(String amount) {
+    return 'Total gastado: $amount';
+  }
+
+  @override
+  String get maintenanceDeleteLog => 'Quitar del historial';
+
+  @override
+  String get maintenanceError =>
+      'No pudimos guardar el cambio. Inténtalo de nuevo.';
+
+  @override
+  String get maintenanceCostError => 'Escribe un importe válido';
 }

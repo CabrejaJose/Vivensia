@@ -3583,6 +3583,360 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Escribe una cantidad válida'**
   String get pantryErrorQuantity;
+
+  /// No description provided for @maintenanceTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Mantenimiento'**
+  String get maintenanceTitle;
+
+  /// No description provided for @maintenanceTabTasks.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisiones'**
+  String get maintenanceTabTasks;
+
+  /// No description provided for @maintenanceTabAssets.
+  ///
+  /// In es, this message translates to:
+  /// **'Equipos'**
+  String get maintenanceTabAssets;
+
+  /// No description provided for @addMaintenanceTask.
+  ///
+  /// In es, this message translates to:
+  /// **'Nueva revisión'**
+  String get addMaintenanceTask;
+
+  /// No description provided for @editMaintenanceTask.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar revisión'**
+  String get editMaintenanceTask;
+
+  /// No description provided for @deleteMaintenanceTask.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar revisión'**
+  String get deleteMaintenanceTask;
+
+  /// No description provided for @deleteMaintenanceTaskConfirm.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar «{title}»?'**
+  String deleteMaintenanceTaskConfirm(String title);
+
+  /// No description provided for @deleteMaintenanceTaskMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'También se borrará su historial.'**
+  String get deleteMaintenanceTaskMessage;
+
+  /// No description provided for @addAsset.
+  ///
+  /// In es, this message translates to:
+  /// **'Nuevo equipo'**
+  String get addAsset;
+
+  /// No description provided for @editAsset.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar equipo'**
+  String get editAsset;
+
+  /// No description provided for @deleteAsset.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar equipo'**
+  String get deleteAsset;
+
+  /// No description provided for @deleteAssetConfirm.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar «{name}»?'**
+  String deleteAssetConfirm(String name);
+
+  /// No description provided for @deleteAssetMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'También se eliminarán sus revisiones e historial.'**
+  String get deleteAssetMessage;
+
+  /// No description provided for @maintenanceEmptyTasksTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin revisiones programadas'**
+  String get maintenanceEmptyTasksTitle;
+
+  /// No description provided for @maintenanceEmptyTasksMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Anota cambios de filtros, revisiones o garantías para que nada se pase.'**
+  String get maintenanceEmptyTasksMessage;
+
+  /// No description provided for @maintenanceEmptyAssetsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin equipos registrados'**
+  String get maintenanceEmptyAssetsTitle;
+
+  /// No description provided for @maintenanceEmptyAssetsMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Guarda electrodomésticos, vehículos o equipos con su fecha de garantía.'**
+  String get maintenanceEmptyAssetsMessage;
+
+  /// No description provided for @maintenanceAttentionSummary.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{1 revisión necesita atención} other{{count} revisiones necesitan atención}}'**
+  String maintenanceAttentionSummary(int count);
+
+  /// No description provided for @maintenanceOverdue.
+  ///
+  /// In es, this message translates to:
+  /// **'Vencida'**
+  String get maintenanceOverdue;
+
+  /// No description provided for @maintenanceOverdueDays.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{Vencida hace 1 día} other{Vencida hace {count} días}}'**
+  String maintenanceOverdueDays(int count);
+
+  /// No description provided for @maintenanceDueInDays.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Toca hoy} =1{Toca mañana} other{En {count} días}}'**
+  String maintenanceDueInDays(int count);
+
+  /// No description provided for @maintenanceDone.
+  ///
+  /// In es, this message translates to:
+  /// **'Completada'**
+  String get maintenanceDone;
+
+  /// No description provided for @maintenanceNextDue.
+  ///
+  /// In es, this message translates to:
+  /// **'Próxima: {date}'**
+  String maintenanceNextDue(String date);
+
+  /// No description provided for @maintenanceEveryMonths.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{Cada mes} other{Cada {count} meses}}'**
+  String maintenanceEveryMonths(int count);
+
+  /// No description provided for @maintenanceOneTime.
+  ///
+  /// In es, this message translates to:
+  /// **'Una sola vez'**
+  String get maintenanceOneTime;
+
+  /// No description provided for @maintenanceTaskTitleLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisión'**
+  String get maintenanceTaskTitleLabel;
+
+  /// No description provided for @maintenanceAssetOptionalLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Equipo (opcional)'**
+  String get maintenanceAssetOptionalLabel;
+
+  /// No description provided for @maintenanceNoAsset.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin equipo'**
+  String get maintenanceNoAsset;
+
+  /// No description provided for @maintenanceIntervalLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Repetir cada (meses, opcional)'**
+  String get maintenanceIntervalLabel;
+
+  /// No description provided for @maintenanceIntervalError.
+  ///
+  /// In es, this message translates to:
+  /// **'Usa entre 1 y 120 meses'**
+  String get maintenanceIntervalError;
+
+  /// No description provided for @maintenanceFirstDueLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Próxima fecha'**
+  String get maintenanceFirstDueLabel;
+
+  /// No description provided for @maintenanceNotesLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Notas (opcional)'**
+  String get maintenanceNotesLabel;
+
+  /// No description provided for @assetNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nombre del equipo'**
+  String get assetNameLabel;
+
+  /// No description provided for @assetCategoryLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Categoría'**
+  String get assetCategoryLabel;
+
+  /// No description provided for @assetBrandLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Marca (opcional)'**
+  String get assetBrandLabel;
+
+  /// No description provided for @assetModelLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Modelo (opcional)'**
+  String get assetModelLabel;
+
+  /// No description provided for @assetPurchasedLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Fecha de compra (opcional)'**
+  String get assetPurchasedLabel;
+
+  /// No description provided for @assetWarrantyLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Garantía hasta (opcional)'**
+  String get assetWarrantyLabel;
+
+  /// No description provided for @assetWarrantyDateError.
+  ///
+  /// In es, this message translates to:
+  /// **'La garantía no puede terminar antes de la compra.'**
+  String get assetWarrantyDateError;
+
+  /// No description provided for @assetCatAppliance.
+  ///
+  /// In es, this message translates to:
+  /// **'Electrodoméstico'**
+  String get assetCatAppliance;
+
+  /// No description provided for @assetCatVehicle.
+  ///
+  /// In es, this message translates to:
+  /// **'Vehículo'**
+  String get assetCatVehicle;
+
+  /// No description provided for @assetCatElectronics.
+  ///
+  /// In es, this message translates to:
+  /// **'Electrónica'**
+  String get assetCatElectronics;
+
+  /// No description provided for @assetCatHome.
+  ///
+  /// In es, this message translates to:
+  /// **'Hogar'**
+  String get assetCatHome;
+
+  /// No description provided for @assetCatOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otro'**
+  String get assetCatOther;
+
+  /// No description provided for @warrantyActive.
+  ///
+  /// In es, this message translates to:
+  /// **'En garantía'**
+  String get warrantyActive;
+
+  /// No description provided for @warrantyExpiringSoon.
+  ///
+  /// In es, this message translates to:
+  /// **'Garantía por vencer'**
+  String get warrantyExpiringSoon;
+
+  /// No description provided for @warrantyExpired.
+  ///
+  /// In es, this message translates to:
+  /// **'Garantía vencida'**
+  String get warrantyExpired;
+
+  /// No description provided for @warrantyUntil.
+  ///
+  /// In es, this message translates to:
+  /// **'Garantía hasta {date}'**
+  String warrantyUntil(String date);
+
+  /// No description provided for @logMaintenanceDone.
+  ///
+  /// In es, this message translates to:
+  /// **'Registrar revisión'**
+  String get logMaintenanceDone;
+
+  /// No description provided for @logDoneDateLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Fecha'**
+  String get logDoneDateLabel;
+
+  /// No description provided for @logDoneCostLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Coste (opcional)'**
+  String get logDoneCostLabel;
+
+  /// No description provided for @logDoneNoteLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nota (opcional)'**
+  String get logDoneNoteLabel;
+
+  /// No description provided for @maintenanceLogged.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisión registrada'**
+  String get maintenanceLogged;
+
+  /// No description provided for @maintenanceHistoryTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Historial'**
+  String get maintenanceHistoryTitle;
+
+  /// No description provided for @maintenanceHistoryEmpty.
+  ///
+  /// In es, this message translates to:
+  /// **'Todavía no hay revisiones registradas.'**
+  String get maintenanceHistoryEmpty;
+
+  /// No description provided for @maintenanceTotalSpent.
+  ///
+  /// In es, this message translates to:
+  /// **'Total gastado: {amount}'**
+  String maintenanceTotalSpent(String amount);
+
+  /// No description provided for @maintenanceDeleteLog.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar del historial'**
+  String get maintenanceDeleteLog;
+
+  /// No description provided for @maintenanceError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
+  String get maintenanceError;
+
+  /// No description provided for @maintenanceCostError.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe un importe válido'**
+  String get maintenanceCostError;
 }
 
 class _AppLocalizationsDelegate

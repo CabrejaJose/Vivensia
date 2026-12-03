@@ -27,6 +27,8 @@ import '../../features/kitchen/presentation/screens/meal_plan_screen.dart';
 import '../../features/kitchen/presentation/screens/pantry_screen.dart';
 import '../../features/kitchen/presentation/screens/recipe_detail_screen.dart';
 import '../../features/kitchen/presentation/screens/recipes_screen.dart';
+import '../../features/maintenance/presentation/screens/maintenance_detail_screen.dart';
+import '../../features/maintenance/presentation/screens/maintenance_screen.dart';
 import '../../features/profile/application/profile_providers.dart';
 import '../../features/profile/domain/entities/user_profile.dart';
 import '../../features/profile/presentation/screens/onboarding_screen.dart';
@@ -158,6 +160,18 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.pantry,
         builder: (context, state) => const PantryScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.maintenance,
+        builder: (context, state) => const MaintenanceScreen(),
+        routes: [
+          GoRoute(
+            path: 't/:taskId',
+            builder: (context, state) => MaintenanceDetailScreen(
+              taskId: state.pathParameters['taskId']!,
+            ),
+          ),
+        ],
       ),
       GoRoute(
         path: AppRoutes.finances,
