@@ -154,6 +154,29 @@ void main() {
       await tester.tap(find.text('Baño'));
       expect(picked, 'b');
     });
+
+    testWidgets('VivFilterChips añade y quita opciones', (tester) async {
+      var picked = <String>{'a'};
+      await pumpThemed(
+        tester,
+        StatefulBuilder(
+          builder: (context, setState) => VivFilterChips<String>(
+            selected: picked,
+            onChanged: (v) => setState(() => picked = v),
+            options: const [
+              VivOption(value: 'a', label: 'Ana'),
+              VivOption(value: 'b', label: 'Luis'),
+            ],
+          ),
+        ),
+      );
+      await tester.tap(find.text('Luis'));
+      await tester.pump();
+      expect(picked, {'a', 'b'});
+      await tester.tap(find.text('Ana'));
+      await tester.pump();
+      expect(picked, {'b'});
+    });
   });
 
   group('VivBadge', () {

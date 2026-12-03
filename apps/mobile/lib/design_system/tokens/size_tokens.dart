@@ -13,4 +13,8 @@ abstract final class VivSize {
   static const double borderThin = 1;
   static const double borderFocus = 2;
   static const double maxContentWidth = 640;
+
+  /// Círculo de un día en el calendario y punto indicador de eventos.
+  static const double calendarDay = 36;
+  static const double dot = 6;
 }

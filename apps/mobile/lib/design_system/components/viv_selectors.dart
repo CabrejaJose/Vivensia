@@ -45,6 +45,43 @@ class VivChoiceChips<T> extends StatelessWidget {
   }
 }
 
+/// Selección múltiple mediante chips que se ajustan en varias líneas.
+class VivFilterChips<T> extends StatelessWidget {
+  const VivFilterChips({
+    required this.options,
+    required this.selected,
+    required this.onChanged,
+    super.key,
+  });
+
+  final List<VivOption<T>> options;
+  final Set<T> selected;
+  final ValueChanged<Set<T>> onChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    return Wrap(
+      spacing: VivSpacing.sm,
+      runSpacing: VivSpacing.sm,
+      children: [
+        for (final option in options)
+          FilterChip(
+            label: Text(option.label),
+            avatar: option.icon == null
+                ? null
+                : Icon(option.icon, size: VivSize.iconSm),
+            selected: selected.contains(option.value),
+            onSelected: (on) => onChanged(
+              on
+                  ? {...selected, option.value}
+                  : ({...selected}..remove(option.value)),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
 /// Control segmentado para 2–4 opciones excluyentes.
 class VivSegmentedControl<T extends Object> extends StatelessWidget {
   const VivSegmentedControl({
