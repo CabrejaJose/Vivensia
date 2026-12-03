@@ -2231,4 +2231,136 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get maintenanceCostError => 'Escribe un importe válido';
+
+  @override
+  String get documentsTitle => 'Documentos';
+
+  @override
+  String get addDocument => 'Nuevo documento';
+
+  @override
+  String get editDocument => 'Editar documento';
+
+  @override
+  String get deleteDocument => 'Eliminar documento';
+
+  @override
+  String deleteDocumentConfirm(String title) {
+    return '¿Eliminar «$title»?';
+  }
+
+  @override
+  String get deleteDocumentMessage => 'Esta acción no se puede deshacer.';
+
+  @override
+  String get documentsEmptyTitle => 'Sin documentos guardados';
+
+  @override
+  String get documentsEmptyMessage =>
+      'Guarda contratos, pólizas o garantías con aviso de caducidad.';
+
+  @override
+  String get documentsSearchHint => 'Buscar documento';
+
+  @override
+  String get documentsFilterAll => 'Todos';
+
+  @override
+  String get documentsFilterShared => 'Del hogar';
+
+  @override
+  String get documentsFilterPrivate => 'Privados';
+
+  @override
+  String documentsAlertsSummary(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count documentos caducados o por caducar',
+      one: '1 documento caducado o por caducar',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get documentTitleLabel => 'Título';
+
+  @override
+  String get documentVisibilityLabel => 'Quién puede verlo';
+
+  @override
+  String get documentVisibilityShared => 'Compartido con el hogar';
+
+  @override
+  String get documentVisibilityPrivate => 'Solo para mí';
+
+  @override
+  String get documentPrivateHint =>
+      'Los documentos privados solo los ves tú dentro del hogar.';
+
+  @override
+  String get documentCategoryLabel => 'Categoría';
+
+  @override
+  String get docCatIdentity => 'Identidad';
+
+  @override
+  String get docCatHome => 'Hogar';
+
+  @override
+  String get docCatVehicle => 'Vehículo';
+
+  @override
+  String get docCatHealth => 'Salud';
+
+  @override
+  String get docCatFinance => 'Finanzas';
+
+  @override
+  String get docCatWarranty => 'Garantía';
+
+  @override
+  String get docCatOther => 'Otro';
+
+  @override
+  String get documentExpiresLabel => 'Caduca (opcional)';
+
+  @override
+  String get documentNotesLabel => 'Notas (opcional)';
+
+  @override
+  String get documentExpired => 'Caducado';
+
+  @override
+  String documentExpiringInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Caduca en $count días',
+      one: 'Caduca mañana',
+      zero: 'Caduca hoy',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String documentValidUntil(String date) {
+    return 'Vigente hasta $date';
+  }
+
+  @override
+  String get documentAttachmentTitle => 'Archivo adjunto';
+
+  @override
+  String documentAttachmentReady(String size) {
+    return 'Archivo vinculado ($size). La descarga segura se activará al conectar el almacenamiento privado.';
+  }
+
+  @override
+  String get documentAttachmentPending =>
+      'Sin archivo adjunto. La subida de PDF e imágenes se activará al conectar el almacenamiento privado.';
+
+  @override
+  String get documentsError =>
+      'No pudimos guardar el cambio. Inténtalo de nuevo.';
 }

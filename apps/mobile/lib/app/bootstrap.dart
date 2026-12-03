@@ -12,6 +12,8 @@ import '../features/calendar/application/calendar_providers.dart';
 import '../features/calendar/data/repositories/supabase_calendar_repository.dart';
 import '../features/cleaning/application/cleaning_providers.dart';
 import '../features/cleaning/data/repositories/supabase_cleaning_repository.dart';
+import '../features/documents/application/documents_providers.dart';
+import '../features/documents/data/repositories/supabase_documents_repository.dart';
 import '../features/finances/application/finance_providers.dart';
 import '../features/finances/data/repositories/supabase_finance_repository.dart';
 import '../features/households/application/household_providers.dart';
@@ -90,6 +92,9 @@ Future<void> bootstrap() async {
           ),
           maintenanceRepositoryProvider.overrideWithValue(
             SupabaseMaintenanceRepository(supabase),
+          ),
+          documentsRepositoryProvider.overrideWithValue(
+            SupabaseDocumentsRepository(supabase),
           ),
         ],
       ],

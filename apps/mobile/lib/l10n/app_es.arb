@@ -1149,5 +1149,75 @@
   },
   "maintenanceDeleteLog": "Quitar del historial",
   "maintenanceError": "No pudimos guardar el cambio. Inténtalo de nuevo.",
-  "maintenanceCostError": "Escribe un importe válido"
+  "maintenanceCostError": "Escribe un importe válido",
+  "documentsTitle": "Documentos",
+  "addDocument": "Nuevo documento",
+  "editDocument": "Editar documento",
+  "deleteDocument": "Eliminar documento",
+  "deleteDocumentConfirm": "¿Eliminar «{title}»?",
+  "@deleteDocumentConfirm": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteDocumentMessage": "Esta acción no se puede deshacer.",
+  "documentsEmptyTitle": "Sin documentos guardados",
+  "documentsEmptyMessage": "Guarda contratos, pólizas o garantías con aviso de caducidad.",
+  "documentsSearchHint": "Buscar documento",
+  "documentsFilterAll": "Todos",
+  "documentsFilterShared": "Del hogar",
+  "documentsFilterPrivate": "Privados",
+  "documentsAlertsSummary": "{count, plural, =1{1 documento caducado o por caducar} other{{count} documentos caducados o por caducar}}",
+  "@documentsAlertsSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "documentTitleLabel": "Título",
+  "documentVisibilityLabel": "Quién puede verlo",
+  "documentVisibilityShared": "Compartido con el hogar",
+  "documentVisibilityPrivate": "Solo para mí",
+  "documentPrivateHint": "Los documentos privados solo los ves tú dentro del hogar.",
+  "documentCategoryLabel": "Categoría",
+  "docCatIdentity": "Identidad",
+  "docCatHome": "Hogar",
+  "docCatVehicle": "Vehículo",
+  "docCatHealth": "Salud",
+  "docCatFinance": "Finanzas",
+  "docCatWarranty": "Garantía",
+  "docCatOther": "Otro",
+  "documentExpiresLabel": "Caduca (opcional)",
+  "documentNotesLabel": "Notas (opcional)",
+  "documentExpired": "Caducado",
+  "documentExpiringInDays": "{count, plural, =0{Caduca hoy} =1{Caduca mañana} other{Caduca en {count} días}}",
+  "@documentExpiringInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "documentValidUntil": "Vigente hasta {date}",
+  "@documentValidUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "documentAttachmentTitle": "Archivo adjunto",
+  "documentAttachmentReady": "Archivo vinculado ({size}). La descarga segura se activará al conectar el almacenamiento privado.",
+  "@documentAttachmentReady": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "documentAttachmentPending": "Sin archivo adjunto. La subida de PDF e imágenes se activará al conectar el almacenamiento privado.",
+  "documentsError": "No pudimos guardar el cambio. Inténtalo de nuevo."
 }

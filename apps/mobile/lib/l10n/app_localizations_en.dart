@@ -2228,4 +2228,136 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get maintenanceCostError => 'Enter a valid amount';
+
+  @override
+  String get documentsTitle => 'Documents';
+
+  @override
+  String get addDocument => 'New document';
+
+  @override
+  String get editDocument => 'Edit document';
+
+  @override
+  String get deleteDocument => 'Delete document';
+
+  @override
+  String deleteDocumentConfirm(String title) {
+    return 'Delete “$title”?';
+  }
+
+  @override
+  String get deleteDocumentMessage => 'This action cannot be undone.';
+
+  @override
+  String get documentsEmptyTitle => 'No documents yet';
+
+  @override
+  String get documentsEmptyMessage =>
+      'Save contracts, policies, or warranties with expiry reminders.';
+
+  @override
+  String get documentsSearchHint => 'Search documents';
+
+  @override
+  String get documentsFilterAll => 'All';
+
+  @override
+  String get documentsFilterShared => 'Household';
+
+  @override
+  String get documentsFilterPrivate => 'Private';
+
+  @override
+  String documentsAlertsSummary(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count documents expired or expiring soon',
+      one: '1 document expired or expiring soon',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get documentTitleLabel => 'Title';
+
+  @override
+  String get documentVisibilityLabel => 'Who can see it';
+
+  @override
+  String get documentVisibilityShared => 'Shared with household';
+
+  @override
+  String get documentVisibilityPrivate => 'Only me';
+
+  @override
+  String get documentPrivateHint =>
+      'Private documents are visible only to you in the household.';
+
+  @override
+  String get documentCategoryLabel => 'Category';
+
+  @override
+  String get docCatIdentity => 'Identity';
+
+  @override
+  String get docCatHome => 'Home';
+
+  @override
+  String get docCatVehicle => 'Vehicle';
+
+  @override
+  String get docCatHealth => 'Health';
+
+  @override
+  String get docCatFinance => 'Finances';
+
+  @override
+  String get docCatWarranty => 'Warranty';
+
+  @override
+  String get docCatOther => 'Other';
+
+  @override
+  String get documentExpiresLabel => 'Expires (optional)';
+
+  @override
+  String get documentNotesLabel => 'Notes (optional)';
+
+  @override
+  String get documentExpired => 'Expired';
+
+  @override
+  String documentExpiringInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Expires in $count days',
+      one: 'Expires tomorrow',
+      zero: 'Expires today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String documentValidUntil(String date) {
+    return 'Valid until $date';
+  }
+
+  @override
+  String get documentAttachmentTitle => 'Attachment';
+
+  @override
+  String documentAttachmentReady(String size) {
+    return 'File linked ($size). Secure download will be enabled once private storage is connected.';
+  }
+
+  @override
+  String get documentAttachmentPending =>
+      'No file attached. PDF and image uploads will be enabled once private storage is connected.';
+
+  @override
+  String get documentsError =>
+      'We couldn\'t save the change. Please try again.';
 }

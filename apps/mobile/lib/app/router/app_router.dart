@@ -15,6 +15,8 @@ import '../../features/cleaning/presentation/screens/cleaning_history_screen.dar
 import '../../features/cleaning/presentation/screens/cleaning_screen.dart';
 import '../../features/cleaning/presentation/screens/room_screen.dart';
 import '../../features/dashboard/presentation/screens/dashboard_screen.dart';
+import '../../features/documents/presentation/screens/document_detail_screen.dart';
+import '../../features/documents/presentation/screens/documents_screen.dart';
 import '../../features/finances/presentation/screens/finance_detail_screens.dart';
 import '../../features/finances/presentation/screens/finances_screen.dart';
 import '../../features/households/application/household_providers.dart';
@@ -169,6 +171,18 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             path: 't/:taskId',
             builder: (context, state) => MaintenanceDetailScreen(
               taskId: state.pathParameters['taskId']!,
+            ),
+          ),
+        ],
+      ),
+      GoRoute(
+        path: AppRoutes.documents,
+        builder: (context, state) => const DocumentsScreen(),
+        routes: [
+          GoRoute(
+            path: 'd/:documentId',
+            builder: (context, state) => DocumentDetailScreen(
+              documentId: state.pathParameters['documentId']!,
             ),
           ),
         ],

@@ -3937,6 +3937,216 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Escribe un importe válido'**
   String get maintenanceCostError;
+
+  /// No description provided for @documentsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Documentos'**
+  String get documentsTitle;
+
+  /// No description provided for @addDocument.
+  ///
+  /// In es, this message translates to:
+  /// **'Nuevo documento'**
+  String get addDocument;
+
+  /// No description provided for @editDocument.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar documento'**
+  String get editDocument;
+
+  /// No description provided for @deleteDocument.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar documento'**
+  String get deleteDocument;
+
+  /// No description provided for @deleteDocumentConfirm.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar «{title}»?'**
+  String deleteDocumentConfirm(String title);
+
+  /// No description provided for @deleteDocumentMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Esta acción no se puede deshacer.'**
+  String get deleteDocumentMessage;
+
+  /// No description provided for @documentsEmptyTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin documentos guardados'**
+  String get documentsEmptyTitle;
+
+  /// No description provided for @documentsEmptyMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Guarda contratos, pólizas o garantías con aviso de caducidad.'**
+  String get documentsEmptyMessage;
+
+  /// No description provided for @documentsSearchHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Buscar documento'**
+  String get documentsSearchHint;
+
+  /// No description provided for @documentsFilterAll.
+  ///
+  /// In es, this message translates to:
+  /// **'Todos'**
+  String get documentsFilterAll;
+
+  /// No description provided for @documentsFilterShared.
+  ///
+  /// In es, this message translates to:
+  /// **'Del hogar'**
+  String get documentsFilterShared;
+
+  /// No description provided for @documentsFilterPrivate.
+  ///
+  /// In es, this message translates to:
+  /// **'Privados'**
+  String get documentsFilterPrivate;
+
+  /// No description provided for @documentsAlertsSummary.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{1 documento caducado o por caducar} other{{count} documentos caducados o por caducar}}'**
+  String documentsAlertsSummary(int count);
+
+  /// No description provided for @documentTitleLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Título'**
+  String get documentTitleLabel;
+
+  /// No description provided for @documentVisibilityLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Quién puede verlo'**
+  String get documentVisibilityLabel;
+
+  /// No description provided for @documentVisibilityShared.
+  ///
+  /// In es, this message translates to:
+  /// **'Compartido con el hogar'**
+  String get documentVisibilityShared;
+
+  /// No description provided for @documentVisibilityPrivate.
+  ///
+  /// In es, this message translates to:
+  /// **'Solo para mí'**
+  String get documentVisibilityPrivate;
+
+  /// No description provided for @documentPrivateHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Los documentos privados solo los ves tú dentro del hogar.'**
+  String get documentPrivateHint;
+
+  /// No description provided for @documentCategoryLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Categoría'**
+  String get documentCategoryLabel;
+
+  /// No description provided for @docCatIdentity.
+  ///
+  /// In es, this message translates to:
+  /// **'Identidad'**
+  String get docCatIdentity;
+
+  /// No description provided for @docCatHome.
+  ///
+  /// In es, this message translates to:
+  /// **'Hogar'**
+  String get docCatHome;
+
+  /// No description provided for @docCatVehicle.
+  ///
+  /// In es, this message translates to:
+  /// **'Vehículo'**
+  String get docCatVehicle;
+
+  /// No description provided for @docCatHealth.
+  ///
+  /// In es, this message translates to:
+  /// **'Salud'**
+  String get docCatHealth;
+
+  /// No description provided for @docCatFinance.
+  ///
+  /// In es, this message translates to:
+  /// **'Finanzas'**
+  String get docCatFinance;
+
+  /// No description provided for @docCatWarranty.
+  ///
+  /// In es, this message translates to:
+  /// **'Garantía'**
+  String get docCatWarranty;
+
+  /// No description provided for @docCatOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otro'**
+  String get docCatOther;
+
+  /// No description provided for @documentExpiresLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Caduca (opcional)'**
+  String get documentExpiresLabel;
+
+  /// No description provided for @documentNotesLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Notas (opcional)'**
+  String get documentNotesLabel;
+
+  /// No description provided for @documentExpired.
+  ///
+  /// In es, this message translates to:
+  /// **'Caducado'**
+  String get documentExpired;
+
+  /// No description provided for @documentExpiringInDays.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Caduca hoy} =1{Caduca mañana} other{Caduca en {count} días}}'**
+  String documentExpiringInDays(int count);
+
+  /// No description provided for @documentValidUntil.
+  ///
+  /// In es, this message translates to:
+  /// **'Vigente hasta {date}'**
+  String documentValidUntil(String date);
+
+  /// No description provided for @documentAttachmentTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Archivo adjunto'**
+  String get documentAttachmentTitle;
+
+  /// No description provided for @documentAttachmentReady.
+  ///
+  /// In es, this message translates to:
+  /// **'Archivo vinculado ({size}). La descarga segura se activará al conectar el almacenamiento privado.'**
+  String documentAttachmentReady(String size);
+
+  /// No description provided for @documentAttachmentPending.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin archivo adjunto. La subida de PDF e imágenes se activará al conectar el almacenamiento privado.'**
+  String get documentAttachmentPending;
+
+  /// No description provided for @documentsError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
+  String get documentsError;
 }
 
 class _AppLocalizationsDelegate

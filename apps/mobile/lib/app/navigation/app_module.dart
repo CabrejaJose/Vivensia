@@ -61,6 +61,7 @@ enum AppModule {
     recipes => AppRoutes.recipes,
     pantry => AppRoutes.pantry,
     maintenance => AppRoutes.maintenance,
+    documents => AppRoutes.documents,
     _ => null,
   };
 
