@@ -86,7 +86,7 @@ void main() {
 
     await tester.tap(navItem('Agenda'));
     await settle(tester);
-    expect(find.text('Aquí verás los eventos del hogar'), findsOneWidget);
+    expect(find.text('Nuevo evento'), findsOneWidget);
     await shot(tester, '04_agenda');
 
     await tester.tap(navItem('Más'));
@@ -95,8 +95,15 @@ void main() {
     await shot(tester, '05_mas');
 
     await tapInMore(tester, 'Finanzas');
+    expect(find.text('Presupuestos'), findsOneWidget);
+    await shot(tester, '06_finanzas');
+    await tester.tap(find.byType(BackButton));
+    await settle(tester);
+
+    // Una función todavía no implementada abre "Próximamente".
+    await tapInMore(tester, 'Mantenimiento');
     expect(find.text('Próximamente'), findsOneWidget);
-    await shot(tester, '06_proximamente');
+    await shot(tester, '07_proximamente');
     await tester.tap(find.byType(BackButton));
     await settle(tester);
 
@@ -107,13 +114,13 @@ void main() {
       Theme.of(tester.element(find.text('Buenos días'))).brightness,
       Brightness.dark,
     );
-    await shot(tester, '07_inicio_oscuro');
+    await shot(tester, '08_inicio_oscuro');
 
     await tester.tap(navItem('Más'));
     await settle(tester);
     await tapInMore(tester, 'Ver sistema de diseño');
     expect(find.text('Sistema de diseño'), findsWidgets);
-    await shot(tester, '08_sistema_diseno_oscuro');
+    await shot(tester, '09_sistema_diseno_oscuro');
 
     expect(tester.takeException(), isNull);
   });
