@@ -7,6 +7,9 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 11 · Mantenimiento: equipos del hogar con control de garantías, revisiones periódicas o
+  únicas con estados (vencida/próxima/completada), registro con coste exacto (`Money`) e
+  historial con deshacer. Migración + RLS + 24 pruebas SQL.
 - Fases 09–10 · Recetas, menús y Despensa: recetario con ingredientes interpretados y
   raciones ajustables, menú semanal, despensa con caducidad y existencias bajas; añadir lo que
   falta a la compra mediante contrato de `core` (ADR 0009). Migración + RLS + 20 pruebas SQL.

@@ -15,7 +15,7 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 08 | Calendario | Eventos, recordatorios, calendarios familiares | EN REVISIÓN ([detalle](../sprints/phase-08-calendar.md)) |
 | 09 | Recetas y menús | Recetario, ingredientes, plan semanal | EN REVISIÓN ([detalle](../sprints/phase-09-10-recipes-pantry.md)) |
 | 10 | Despensa | Inventario, cantidades, caducidad, movimientos | EN REVISIÓN ([detalle](../sprints/phase-09-10-recipes-pantry.md)) |
-| 11 | Mantenimiento | Activos, revisiones, garantías | PENDIENTE |
+| 11 | Mantenimiento | Activos, revisiones, garantías | EN REVISIÓN ([detalle](../sprints/phase-11-maintenance.md)) |
 | 12 | Documentos | Almacenamiento privado/compartido (requiere modelo de amenazas) | PENDIENTE |
 | 13 | Gamificación | Puntos, logros, mascota, carga doméstica | PENDIENTE |
 | 14 | Automatizaciones | Conexión entre módulos | PENDIENTE |
