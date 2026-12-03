@@ -19,6 +19,7 @@ import '../../features/documents/presentation/screens/document_detail_screen.dar
 import '../../features/documents/presentation/screens/documents_screen.dart';
 import '../../features/finances/presentation/screens/finance_detail_screens.dart';
 import '../../features/finances/presentation/screens/finances_screen.dart';
+import '../../features/gamification/presentation/screens/gamification_screen.dart';
 import '../../features/households/application/household_providers.dart';
 import '../../features/households/domain/entities/household.dart';
 import '../../features/households/presentation/screens/create_household_screen.dart';
@@ -143,6 +144,12 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.family,
         builder: (context, state) => const FamilyScreen(),
+        routes: [
+          GoRoute(
+            path: 'progress',
+            builder: (context, state) => const GamificationScreen(),
+          ),
+        ],
       ),
       GoRoute(
         path: AppRoutes.recipes,

@@ -2363,4 +2363,132 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get documentsError =>
       'No pudimos guardar el cambio. Inténtalo de nuevo.';
+
+  @override
+  String get gamificationTitle => 'Carga doméstica y logros';
+
+  @override
+  String get gamificationFamilySubtitle =>
+      'Puntos semanales, reparto y planta del hogar';
+
+  @override
+  String get companionSection => 'Planta del hogar';
+
+  @override
+  String get companionStageSeed => 'Semilla';
+
+  @override
+  String get companionStageSprout => 'Brote';
+
+  @override
+  String get companionStageBloom => 'En flor';
+
+  @override
+  String get companionStageFlourish => 'Radiante';
+
+  @override
+  String companionWeeklyProgress(int points, int goal) {
+    return '$points / $goal pts esta semana';
+  }
+
+  @override
+  String get editCompanion => 'Personalizar planta';
+
+  @override
+  String get companionNameLabel => 'Nombre';
+
+  @override
+  String get companionGoalLabel => 'Meta semanal (puntos)';
+
+  @override
+  String get companionGoalError => 'Usa entre 20 y 5000 puntos';
+
+  @override
+  String get householdLoadSection => 'Reparto de carga doméstica';
+
+  @override
+  String householdLoadPoints(int points, int percent) {
+    return '$points pts · $percent%';
+  }
+
+  @override
+  String get achievementsSection => 'Logros del hogar';
+
+  @override
+  String streakDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Racha de $count días',
+      one: 'Racha de 1 día',
+      zero: 'Sin racha',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get achFirstStep => 'Primer paso';
+
+  @override
+  String get achWeekStreak => '3 días seguidos';
+
+  @override
+  String get achTeamEffort => 'En equipo';
+
+  @override
+  String get achCenturyPoints => '100 puntos';
+
+  @override
+  String get achBalancedHome => 'Hogar equilibrado';
+
+  @override
+  String get recentActivitySection => 'Actividad reciente';
+
+  @override
+  String get recentActivityEmpty => 'Aún no hay puntos registrados.';
+
+  @override
+  String get addPoints => 'Registrar puntos';
+
+  @override
+  String get pointsSourceLabel => 'Actividad';
+
+  @override
+  String get pointsAmountLabel => 'Puntos';
+
+  @override
+  String get pointsAmountError => 'Usa entre 1 y 500 puntos';
+
+  @override
+  String get pointsNoteLabel => 'Nota (opcional)';
+
+  @override
+  String get pointsAdded => 'Puntos registrados';
+
+  @override
+  String pointsValue(int points) {
+    return '+$points pts';
+  }
+
+  @override
+  String get sourceCleaning => 'Limpieza';
+
+  @override
+  String get sourceShopping => 'Compras';
+
+  @override
+  String get sourceMaintenance => 'Mantenimiento';
+
+  @override
+  String get sourceCooking => 'Cocina';
+
+  @override
+  String get sourceManual => 'Otro';
+
+  @override
+  String get deleteActivityPoint => 'Quitar registro';
+
+  @override
+  String get gamificationError =>
+      'No pudimos guardar el cambio. Inténtalo de nuevo.';
 }

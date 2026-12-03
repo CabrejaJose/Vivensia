@@ -2360,4 +2360,132 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get documentsError =>
       'We couldn\'t save the change. Please try again.';
+
+  @override
+  String get gamificationTitle => 'Household load & achievements';
+
+  @override
+  String get gamificationFamilySubtitle =>
+      'Weekly points, fairness and home plant';
+
+  @override
+  String get companionSection => 'Home plant';
+
+  @override
+  String get companionStageSeed => 'Seed';
+
+  @override
+  String get companionStageSprout => 'Sprout';
+
+  @override
+  String get companionStageBloom => 'Blooming';
+
+  @override
+  String get companionStageFlourish => 'Flourishing';
+
+  @override
+  String companionWeeklyProgress(int points, int goal) {
+    return '$points / $goal pts this week';
+  }
+
+  @override
+  String get editCompanion => 'Customize plant';
+
+  @override
+  String get companionNameLabel => 'Name';
+
+  @override
+  String get companionGoalLabel => 'Weekly goal (points)';
+
+  @override
+  String get companionGoalError => 'Use between 20 and 5000 points';
+
+  @override
+  String get householdLoadSection => 'Household load share';
+
+  @override
+  String householdLoadPoints(int points, int percent) {
+    return '$points pts · $percent%';
+  }
+
+  @override
+  String get achievementsSection => 'Household achievements';
+
+  @override
+  String streakDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count-day streak',
+      one: '1-day streak',
+      zero: 'No streak',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get achFirstStep => 'First step';
+
+  @override
+  String get achWeekStreak => '3-day streak';
+
+  @override
+  String get achTeamEffort => 'Team effort';
+
+  @override
+  String get achCenturyPoints => '100 points';
+
+  @override
+  String get achBalancedHome => 'Balanced home';
+
+  @override
+  String get recentActivitySection => 'Recent activity';
+
+  @override
+  String get recentActivityEmpty => 'No points logged yet.';
+
+  @override
+  String get addPoints => 'Log points';
+
+  @override
+  String get pointsSourceLabel => 'Activity';
+
+  @override
+  String get pointsAmountLabel => 'Points';
+
+  @override
+  String get pointsAmountError => 'Use between 1 and 500 points';
+
+  @override
+  String get pointsNoteLabel => 'Note (optional)';
+
+  @override
+  String get pointsAdded => 'Points logged';
+
+  @override
+  String pointsValue(int points) {
+    return '+$points pts';
+  }
+
+  @override
+  String get sourceCleaning => 'Cleaning';
+
+  @override
+  String get sourceShopping => 'Shopping';
+
+  @override
+  String get sourceMaintenance => 'Maintenance';
+
+  @override
+  String get sourceCooking => 'Cooking';
+
+  @override
+  String get sourceManual => 'Other';
+
+  @override
+  String get deleteActivityPoint => 'Remove entry';
+
+  @override
+  String get gamificationError =>
+      'We couldn\'t save the change. Please try again.';
 }

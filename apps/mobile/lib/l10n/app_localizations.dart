@@ -4147,6 +4147,228 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
   String get documentsError;
+
+  /// No description provided for @gamificationTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Carga doméstica y logros'**
+  String get gamificationTitle;
+
+  /// No description provided for @gamificationFamilySubtitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Puntos semanales, reparto y planta del hogar'**
+  String get gamificationFamilySubtitle;
+
+  /// No description provided for @companionSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Planta del hogar'**
+  String get companionSection;
+
+  /// No description provided for @companionStageSeed.
+  ///
+  /// In es, this message translates to:
+  /// **'Semilla'**
+  String get companionStageSeed;
+
+  /// No description provided for @companionStageSprout.
+  ///
+  /// In es, this message translates to:
+  /// **'Brote'**
+  String get companionStageSprout;
+
+  /// No description provided for @companionStageBloom.
+  ///
+  /// In es, this message translates to:
+  /// **'En flor'**
+  String get companionStageBloom;
+
+  /// No description provided for @companionStageFlourish.
+  ///
+  /// In es, this message translates to:
+  /// **'Radiante'**
+  String get companionStageFlourish;
+
+  /// No description provided for @companionWeeklyProgress.
+  ///
+  /// In es, this message translates to:
+  /// **'{points} / {goal} pts esta semana'**
+  String companionWeeklyProgress(int points, int goal);
+
+  /// No description provided for @editCompanion.
+  ///
+  /// In es, this message translates to:
+  /// **'Personalizar planta'**
+  String get editCompanion;
+
+  /// No description provided for @companionNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nombre'**
+  String get companionNameLabel;
+
+  /// No description provided for @companionGoalLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Meta semanal (puntos)'**
+  String get companionGoalLabel;
+
+  /// No description provided for @companionGoalError.
+  ///
+  /// In es, this message translates to:
+  /// **'Usa entre 20 y 5000 puntos'**
+  String get companionGoalError;
+
+  /// No description provided for @householdLoadSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Reparto de carga doméstica'**
+  String get householdLoadSection;
+
+  /// No description provided for @householdLoadPoints.
+  ///
+  /// In es, this message translates to:
+  /// **'{points} pts · {percent}%'**
+  String householdLoadPoints(int points, int percent);
+
+  /// No description provided for @achievementsSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Logros del hogar'**
+  String get achievementsSection;
+
+  /// No description provided for @streakDays.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Sin racha} =1{Racha de 1 día} other{Racha de {count} días}}'**
+  String streakDays(int count);
+
+  /// No description provided for @achFirstStep.
+  ///
+  /// In es, this message translates to:
+  /// **'Primer paso'**
+  String get achFirstStep;
+
+  /// No description provided for @achWeekStreak.
+  ///
+  /// In es, this message translates to:
+  /// **'3 días seguidos'**
+  String get achWeekStreak;
+
+  /// No description provided for @achTeamEffort.
+  ///
+  /// In es, this message translates to:
+  /// **'En equipo'**
+  String get achTeamEffort;
+
+  /// No description provided for @achCenturyPoints.
+  ///
+  /// In es, this message translates to:
+  /// **'100 puntos'**
+  String get achCenturyPoints;
+
+  /// No description provided for @achBalancedHome.
+  ///
+  /// In es, this message translates to:
+  /// **'Hogar equilibrado'**
+  String get achBalancedHome;
+
+  /// No description provided for @recentActivitySection.
+  ///
+  /// In es, this message translates to:
+  /// **'Actividad reciente'**
+  String get recentActivitySection;
+
+  /// No description provided for @recentActivityEmpty.
+  ///
+  /// In es, this message translates to:
+  /// **'Aún no hay puntos registrados.'**
+  String get recentActivityEmpty;
+
+  /// No description provided for @addPoints.
+  ///
+  /// In es, this message translates to:
+  /// **'Registrar puntos'**
+  String get addPoints;
+
+  /// No description provided for @pointsSourceLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Actividad'**
+  String get pointsSourceLabel;
+
+  /// No description provided for @pointsAmountLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Puntos'**
+  String get pointsAmountLabel;
+
+  /// No description provided for @pointsAmountError.
+  ///
+  /// In es, this message translates to:
+  /// **'Usa entre 1 y 500 puntos'**
+  String get pointsAmountError;
+
+  /// No description provided for @pointsNoteLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nota (opcional)'**
+  String get pointsNoteLabel;
+
+  /// No description provided for @pointsAdded.
+  ///
+  /// In es, this message translates to:
+  /// **'Puntos registrados'**
+  String get pointsAdded;
+
+  /// No description provided for @pointsValue.
+  ///
+  /// In es, this message translates to:
+  /// **'+{points} pts'**
+  String pointsValue(int points);
+
+  /// No description provided for @sourceCleaning.
+  ///
+  /// In es, this message translates to:
+  /// **'Limpieza'**
+  String get sourceCleaning;
+
+  /// No description provided for @sourceShopping.
+  ///
+  /// In es, this message translates to:
+  /// **'Compras'**
+  String get sourceShopping;
+
+  /// No description provided for @sourceMaintenance.
+  ///
+  /// In es, this message translates to:
+  /// **'Mantenimiento'**
+  String get sourceMaintenance;
+
+  /// No description provided for @sourceCooking.
+  ///
+  /// In es, this message translates to:
+  /// **'Cocina'**
+  String get sourceCooking;
+
+  /// No description provided for @sourceManual.
+  ///
+  /// In es, this message translates to:
+  /// **'Otro'**
+  String get sourceManual;
+
+  /// No description provided for @deleteActivityPoint.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar registro'**
+  String get deleteActivityPoint;
+
+  /// No description provided for @gamificationError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
+  String get gamificationError;
 }
 
 class _AppLocalizationsDelegate

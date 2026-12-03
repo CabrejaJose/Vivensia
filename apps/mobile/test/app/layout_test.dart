@@ -42,6 +42,7 @@ void main() {
     '/maintenance/t/demo-t-oil',
     AppRoutes.documents,
     '/documents/d/demo-d-lease',
+    AppRoutes.familyProgress,
     AppRoutes.finances,
     AppRoutes.financeTransactions,
     AppRoutes.financeAccounts,

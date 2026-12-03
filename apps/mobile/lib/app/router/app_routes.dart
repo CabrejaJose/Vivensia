@@ -28,6 +28,7 @@ abstract final class AppRoutes {
   static const householdCreate = '/households/new';
   static const householdJoin = '/households/join';
   static const family = '/family';
+  static const familyProgress = '/family/progress';
   static const profile = '/profile';
 
   // Cocina.

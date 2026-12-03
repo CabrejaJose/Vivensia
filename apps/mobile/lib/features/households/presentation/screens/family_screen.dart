@@ -1,8 +1,10 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../../app/router/app_routes.dart';
 import '../../../../design_system/design_system.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../profile/application/profile_providers.dart';
@@ -258,6 +260,17 @@ class _FamilyContent extends ConsumerWidget {
                       },
                     ),
                 ],
+              ),
+            ),
+            const SizedBox(height: VivSpacing.xl),
+            VivCard(
+              padding: const EdgeInsets.symmetric(vertical: VivSpacing.xs),
+              child: VivListTile(
+                icon: LucideIcons.sprout,
+                title: l10n.gamificationTitle,
+                subtitle: l10n.gamificationFamilySubtitle,
+                showChevron: true,
+                onTap: () => context.push(AppRoutes.familyProgress),
               ),
             ),
           ],

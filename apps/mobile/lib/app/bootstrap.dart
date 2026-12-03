@@ -16,6 +16,8 @@ import '../features/documents/application/documents_providers.dart';
 import '../features/documents/data/repositories/supabase_documents_repository.dart';
 import '../features/finances/application/finance_providers.dart';
 import '../features/finances/data/repositories/supabase_finance_repository.dart';
+import '../features/gamification/application/gamification_providers.dart';
+import '../features/gamification/data/repositories/supabase_gamification_repository.dart';
 import '../features/households/application/household_providers.dart';
 import '../features/households/data/repositories/supabase_household_repository.dart';
 import '../features/kitchen/application/kitchen_providers.dart';
@@ -95,6 +97,9 @@ Future<void> bootstrap() async {
           ),
           documentsRepositoryProvider.overrideWithValue(
             SupabaseDocumentsRepository(supabase),
+          ),
+          gamificationRepositoryProvider.overrideWithValue(
+            SupabaseGamificationRepository(supabase),
           ),
         ],
       ],
