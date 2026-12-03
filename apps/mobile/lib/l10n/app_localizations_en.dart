@@ -1762,4 +1762,244 @@ class AppLocalizationsEn extends AppLocalizations {
   String timeRange(String start, String end) {
     return '$start – $end';
   }
+
+  @override
+  String get recipesTitle => 'Recipes';
+
+  @override
+  String get mealPlanTitle => 'Weekly menu';
+
+  @override
+  String get addRecipe => 'New recipe';
+
+  @override
+  String get editRecipe => 'Edit recipe';
+
+  @override
+  String get recipesEmptyTitle => 'Your recipe book is empty';
+
+  @override
+  String get recipesEmptyMessage =>
+      'Save your family recipes to plan the menu.';
+
+  @override
+  String get recipeSearch => 'Search recipes';
+
+  @override
+  String get recipeNoResults => 'No recipes match.';
+
+  @override
+  String get recipeTitleLabel => 'Recipe name';
+
+  @override
+  String get recipeDescriptionLabel => 'Description (optional)';
+
+  @override
+  String get servingsLabel => 'Servings';
+
+  @override
+  String servingsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count servings',
+      one: '1 serving',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get prepMinutesLabel => 'Time in minutes (optional)';
+
+  @override
+  String minutesShort(int count) {
+    return '$count min';
+  }
+
+  @override
+  String get ingredientsLabel => 'Ingredients';
+
+  @override
+  String get ingredientsHint =>
+      'One per line: “200 g flour”, “2 eggs”, “salt”.';
+
+  @override
+  String get stepsLabel => 'Steps';
+
+  @override
+  String get stepsHint => 'One step per line.';
+
+  @override
+  String missingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ingredients missing',
+      one: '1 ingredient missing',
+      zero: 'You have everything',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get inPantry => 'In the pantry';
+
+  @override
+  String get notInPantry => 'Missing';
+
+  @override
+  String get addMissingToShopping => 'Add missing items to shopping';
+
+  @override
+  String addedToShopping(String list) {
+    return 'Added to “$list”';
+  }
+
+  @override
+  String get noShoppingList => 'Create a shopping list first.';
+
+  @override
+  String get deleteRecipe => 'Delete recipe';
+
+  @override
+  String deleteRecipeConfirmTitle(String title) {
+    return 'Delete “$title”?';
+  }
+
+  @override
+  String get deleteRecipeMessage => 'It will also be removed from the menu.';
+
+  @override
+  String get kitchenError => 'We couldn\'t save the change. Please try again.';
+
+  @override
+  String get decreaseServings => 'Fewer servings';
+
+  @override
+  String get increaseServings => 'More servings';
+
+  @override
+  String get mealBreakfast => 'Breakfast';
+
+  @override
+  String get mealLunch => 'Lunch';
+
+  @override
+  String get mealDinner => 'Dinner';
+
+  @override
+  String get planEmptySlot => 'Not planned';
+
+  @override
+  String planMealTitle(String meal, String day) {
+    return '$meal · $day';
+  }
+
+  @override
+  String get planFreeTextLabel => 'Or type a dish';
+
+  @override
+  String get planClear => 'Remove from menu';
+
+  @override
+  String get weekMissingToShopping => 'Add what\'s missing this week';
+
+  @override
+  String get weekNothingMissing => 'You have everything for this week\'s menu.';
+
+  @override
+  String get pantryTitle => 'Pantry';
+
+  @override
+  String get addPantryItem => 'Add to pantry';
+
+  @override
+  String get editPantryItem => 'Edit item';
+
+  @override
+  String get pantryEmptyTitle => 'The pantry is empty';
+
+  @override
+  String get pantryEmptyMessage =>
+      'Track what you have to know what\'s missing and what expires.';
+
+  @override
+  String get pantryNameLabel => 'Item';
+
+  @override
+  String get pantryQuantityLabel => 'Quantity';
+
+  @override
+  String get pantryUnitLabel => 'Unit (optional)';
+
+  @override
+  String get pantryLocationLabel => 'Where it is';
+
+  @override
+  String get expiresOnLabel => 'Expires';
+
+  @override
+  String get noExpiry => 'No date';
+
+  @override
+  String get clearDate => 'Clear date';
+
+  @override
+  String get lowThresholdLabel => 'Alert when down to (optional)';
+
+  @override
+  String get locPantry => 'Pantry';
+
+  @override
+  String get locFridge => 'Fridge';
+
+  @override
+  String get locFreezer => 'Freezer';
+
+  @override
+  String get locOther => 'Elsewhere';
+
+  @override
+  String get alertExpired => 'Expired';
+
+  @override
+  String expiresInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Expires in $count days',
+      one: 'Expires tomorrow',
+      zero: 'Expires today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get alertLow => 'Running low';
+
+  @override
+  String pantryAlertsSummary(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items need attention',
+      one: '1 item needs attention',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get restockLow => 'Add low items to shopping';
+
+  @override
+  String get increaseQuantity => 'Add one';
+
+  @override
+  String get decreaseQuantity => 'Remove one';
+
+  @override
+  String get deletePantryItem => 'Remove from pantry';
+
+  @override
+  String get pantryErrorQuantity => 'Enter a valid quantity';
 }

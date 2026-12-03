@@ -1764,4 +1764,245 @@ class AppLocalizationsEs extends AppLocalizations {
   String timeRange(String start, String end) {
     return '$start – $end';
   }
+
+  @override
+  String get recipesTitle => 'Recetas';
+
+  @override
+  String get mealPlanTitle => 'Menú semanal';
+
+  @override
+  String get addRecipe => 'Nueva receta';
+
+  @override
+  String get editRecipe => 'Editar receta';
+
+  @override
+  String get recipesEmptyTitle => 'Tu recetario está vacío';
+
+  @override
+  String get recipesEmptyMessage =>
+      'Guarda las recetas de la familia para planificar el menú.';
+
+  @override
+  String get recipeSearch => 'Buscar receta';
+
+  @override
+  String get recipeNoResults => 'Ninguna receta coincide.';
+
+  @override
+  String get recipeTitleLabel => 'Nombre de la receta';
+
+  @override
+  String get recipeDescriptionLabel => 'Descripción (opcional)';
+
+  @override
+  String get servingsLabel => 'Raciones';
+
+  @override
+  String servingsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count raciones',
+      one: '1 ración',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get prepMinutesLabel => 'Tiempo en minutos (opcional)';
+
+  @override
+  String minutesShort(int count) {
+    return '$count min';
+  }
+
+  @override
+  String get ingredientsLabel => 'Ingredientes';
+
+  @override
+  String get ingredientsHint =>
+      'Uno por línea: «200 g harina», «2 huevos», «sal».';
+
+  @override
+  String get stepsLabel => 'Pasos';
+
+  @override
+  String get stepsHint => 'Un paso por línea.';
+
+  @override
+  String missingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Faltan $count ingredientes',
+      one: 'Falta 1 ingrediente',
+      zero: 'Tienes todo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get inPantry => 'En la despensa';
+
+  @override
+  String get notInPantry => 'Falta';
+
+  @override
+  String get addMissingToShopping => 'Añadir lo que falta a la compra';
+
+  @override
+  String addedToShopping(String list) {
+    return 'Añadido a «$list»';
+  }
+
+  @override
+  String get noShoppingList => 'Crea primero una lista de compras.';
+
+  @override
+  String get deleteRecipe => 'Eliminar receta';
+
+  @override
+  String deleteRecipeConfirmTitle(String title) {
+    return '¿Eliminar «$title»?';
+  }
+
+  @override
+  String get deleteRecipeMessage => 'También se quitará del menú.';
+
+  @override
+  String get kitchenError =>
+      'No pudimos guardar el cambio. Inténtalo de nuevo.';
+
+  @override
+  String get decreaseServings => 'Menos raciones';
+
+  @override
+  String get increaseServings => 'Más raciones';
+
+  @override
+  String get mealBreakfast => 'Desayuno';
+
+  @override
+  String get mealLunch => 'Almuerzo';
+
+  @override
+  String get mealDinner => 'Cena';
+
+  @override
+  String get planEmptySlot => 'Sin planificar';
+
+  @override
+  String planMealTitle(String meal, String day) {
+    return '$meal · $day';
+  }
+
+  @override
+  String get planFreeTextLabel => 'O escribe un plato';
+
+  @override
+  String get planClear => 'Quitar del menú';
+
+  @override
+  String get weekMissingToShopping => 'Añadir lo que falta de la semana';
+
+  @override
+  String get weekNothingMissing => 'Tienes todo lo del menú de esta semana.';
+
+  @override
+  String get pantryTitle => 'Despensa';
+
+  @override
+  String get addPantryItem => 'Añadir a la despensa';
+
+  @override
+  String get editPantryItem => 'Editar producto';
+
+  @override
+  String get pantryEmptyTitle => 'La despensa está vacía';
+
+  @override
+  String get pantryEmptyMessage =>
+      'Registra lo que tienes para saber qué falta y qué caduca.';
+
+  @override
+  String get pantryNameLabel => 'Producto';
+
+  @override
+  String get pantryQuantityLabel => 'Cantidad';
+
+  @override
+  String get pantryUnitLabel => 'Unidad (opcional)';
+
+  @override
+  String get pantryLocationLabel => 'Dónde está';
+
+  @override
+  String get expiresOnLabel => 'Caduca';
+
+  @override
+  String get noExpiry => 'Sin fecha';
+
+  @override
+  String get clearDate => 'Quitar fecha';
+
+  @override
+  String get lowThresholdLabel => 'Avisar cuando queden (opcional)';
+
+  @override
+  String get locPantry => 'Despensa';
+
+  @override
+  String get locFridge => 'Nevera';
+
+  @override
+  String get locFreezer => 'Congelador';
+
+  @override
+  String get locOther => 'Otro sitio';
+
+  @override
+  String get alertExpired => 'Caducado';
+
+  @override
+  String expiresInDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Caduca en $count días',
+      one: 'Caduca mañana',
+      zero: 'Caduca hoy',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get alertLow => 'Quedan pocos';
+
+  @override
+  String pantryAlertsSummary(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count productos necesitan atención',
+      one: '1 producto necesita atención',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get restockLow => 'Añadir lo que queda poco a la compra';
+
+  @override
+  String get increaseQuantity => 'Sumar uno';
+
+  @override
+  String get decreaseQuantity => 'Restar uno';
+
+  @override
+  String get deletePantryItem => 'Quitar de la despensa';
+
+  @override
+  String get pantryErrorQuantity => 'Escribe una cantidad válida';
 }

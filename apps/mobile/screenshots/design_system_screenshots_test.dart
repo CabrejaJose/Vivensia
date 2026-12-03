@@ -432,4 +432,36 @@ void main() {
       size: const Size(390, 1300),
     ),
   );
+  testWidgets(
+    'recetas',
+    (t) => shot(t, name: 'recipes_light', route: AppRoutes.recipes),
+  );
+  testWidgets(
+    'receta detalle',
+    (t) => shot(
+      t,
+      name: 'recipe_detail_light',
+      route: AppRoutes.recipe('demo-r-tortilla'),
+      size: const Size(390, 1300),
+    ),
+  );
+  testWidgets(
+    'menú semanal oscuro',
+    (t) => shot(
+      t,
+      name: 'meal_plan_dark',
+      route: AppRoutes.mealPlan,
+      mode: ThemeMode.dark,
+      size: const Size(390, 1500),
+    ),
+  );
+  testWidgets(
+    'despensa',
+    (t) => shot(
+      t,
+      name: 'pantry_light',
+      route: AppRoutes.pantry,
+      size: const Size(390, 1300),
+    ),
+  );
 }

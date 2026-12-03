@@ -58,6 +58,8 @@ enum AppModule {
   String? get screenRoute => switch (this) {
     family => AppRoutes.family,
     finances => AppRoutes.finances,
+    recipes => AppRoutes.recipes,
+    pantry => AppRoutes.pantry,
     _ => null,
   };
 

@@ -3193,6 +3193,396 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'{start} – {end}'**
   String timeRange(String start, String end);
+
+  /// No description provided for @recipesTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Recetas'**
+  String get recipesTitle;
+
+  /// No description provided for @mealPlanTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Menú semanal'**
+  String get mealPlanTitle;
+
+  /// No description provided for @addRecipe.
+  ///
+  /// In es, this message translates to:
+  /// **'Nueva receta'**
+  String get addRecipe;
+
+  /// No description provided for @editRecipe.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar receta'**
+  String get editRecipe;
+
+  /// No description provided for @recipesEmptyTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu recetario está vacío'**
+  String get recipesEmptyTitle;
+
+  /// No description provided for @recipesEmptyMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Guarda las recetas de la familia para planificar el menú.'**
+  String get recipesEmptyMessage;
+
+  /// No description provided for @recipeSearch.
+  ///
+  /// In es, this message translates to:
+  /// **'Buscar receta'**
+  String get recipeSearch;
+
+  /// No description provided for @recipeNoResults.
+  ///
+  /// In es, this message translates to:
+  /// **'Ninguna receta coincide.'**
+  String get recipeNoResults;
+
+  /// No description provided for @recipeTitleLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nombre de la receta'**
+  String get recipeTitleLabel;
+
+  /// No description provided for @recipeDescriptionLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Descripción (opcional)'**
+  String get recipeDescriptionLabel;
+
+  /// No description provided for @servingsLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Raciones'**
+  String get servingsLabel;
+
+  /// No description provided for @servingsCount.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{1 ración} other{{count} raciones}}'**
+  String servingsCount(int count);
+
+  /// No description provided for @prepMinutesLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Tiempo en minutos (opcional)'**
+  String get prepMinutesLabel;
+
+  /// No description provided for @minutesShort.
+  ///
+  /// In es, this message translates to:
+  /// **'{count} min'**
+  String minutesShort(int count);
+
+  /// No description provided for @ingredientsLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Ingredientes'**
+  String get ingredientsLabel;
+
+  /// No description provided for @ingredientsHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Uno por línea: «200 g harina», «2 huevos», «sal».'**
+  String get ingredientsHint;
+
+  /// No description provided for @stepsLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Pasos'**
+  String get stepsLabel;
+
+  /// No description provided for @stepsHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Un paso por línea.'**
+  String get stepsHint;
+
+  /// No description provided for @missingCount.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Tienes todo} =1{Falta 1 ingrediente} other{Faltan {count} ingredientes}}'**
+  String missingCount(int count);
+
+  /// No description provided for @inPantry.
+  ///
+  /// In es, this message translates to:
+  /// **'En la despensa'**
+  String get inPantry;
+
+  /// No description provided for @notInPantry.
+  ///
+  /// In es, this message translates to:
+  /// **'Falta'**
+  String get notInPantry;
+
+  /// No description provided for @addMissingToShopping.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir lo que falta a la compra'**
+  String get addMissingToShopping;
+
+  /// No description provided for @addedToShopping.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadido a «{list}»'**
+  String addedToShopping(String list);
+
+  /// No description provided for @noShoppingList.
+  ///
+  /// In es, this message translates to:
+  /// **'Crea primero una lista de compras.'**
+  String get noShoppingList;
+
+  /// No description provided for @deleteRecipe.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar receta'**
+  String get deleteRecipe;
+
+  /// No description provided for @deleteRecipeConfirmTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar «{title}»?'**
+  String deleteRecipeConfirmTitle(String title);
+
+  /// No description provided for @deleteRecipeMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'También se quitará del menú.'**
+  String get deleteRecipeMessage;
+
+  /// No description provided for @kitchenError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
+  String get kitchenError;
+
+  /// No description provided for @decreaseServings.
+  ///
+  /// In es, this message translates to:
+  /// **'Menos raciones'**
+  String get decreaseServings;
+
+  /// No description provided for @increaseServings.
+  ///
+  /// In es, this message translates to:
+  /// **'Más raciones'**
+  String get increaseServings;
+
+  /// No description provided for @mealBreakfast.
+  ///
+  /// In es, this message translates to:
+  /// **'Desayuno'**
+  String get mealBreakfast;
+
+  /// No description provided for @mealLunch.
+  ///
+  /// In es, this message translates to:
+  /// **'Almuerzo'**
+  String get mealLunch;
+
+  /// No description provided for @mealDinner.
+  ///
+  /// In es, this message translates to:
+  /// **'Cena'**
+  String get mealDinner;
+
+  /// No description provided for @planEmptySlot.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin planificar'**
+  String get planEmptySlot;
+
+  /// No description provided for @planMealTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'{meal} · {day}'**
+  String planMealTitle(String meal, String day);
+
+  /// No description provided for @planFreeTextLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'O escribe un plato'**
+  String get planFreeTextLabel;
+
+  /// No description provided for @planClear.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar del menú'**
+  String get planClear;
+
+  /// No description provided for @weekMissingToShopping.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir lo que falta de la semana'**
+  String get weekMissingToShopping;
+
+  /// No description provided for @weekNothingMissing.
+  ///
+  /// In es, this message translates to:
+  /// **'Tienes todo lo del menú de esta semana.'**
+  String get weekNothingMissing;
+
+  /// No description provided for @pantryTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Despensa'**
+  String get pantryTitle;
+
+  /// No description provided for @addPantryItem.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir a la despensa'**
+  String get addPantryItem;
+
+  /// No description provided for @editPantryItem.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar producto'**
+  String get editPantryItem;
+
+  /// No description provided for @pantryEmptyTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'La despensa está vacía'**
+  String get pantryEmptyTitle;
+
+  /// No description provided for @pantryEmptyMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Registra lo que tienes para saber qué falta y qué caduca.'**
+  String get pantryEmptyMessage;
+
+  /// No description provided for @pantryNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Producto'**
+  String get pantryNameLabel;
+
+  /// No description provided for @pantryQuantityLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Cantidad'**
+  String get pantryQuantityLabel;
+
+  /// No description provided for @pantryUnitLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Unidad (opcional)'**
+  String get pantryUnitLabel;
+
+  /// No description provided for @pantryLocationLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Dónde está'**
+  String get pantryLocationLabel;
+
+  /// No description provided for @expiresOnLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Caduca'**
+  String get expiresOnLabel;
+
+  /// No description provided for @noExpiry.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin fecha'**
+  String get noExpiry;
+
+  /// No description provided for @clearDate.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar fecha'**
+  String get clearDate;
+
+  /// No description provided for @lowThresholdLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Avisar cuando queden (opcional)'**
+  String get lowThresholdLabel;
+
+  /// No description provided for @locPantry.
+  ///
+  /// In es, this message translates to:
+  /// **'Despensa'**
+  String get locPantry;
+
+  /// No description provided for @locFridge.
+  ///
+  /// In es, this message translates to:
+  /// **'Nevera'**
+  String get locFridge;
+
+  /// No description provided for @locFreezer.
+  ///
+  /// In es, this message translates to:
+  /// **'Congelador'**
+  String get locFreezer;
+
+  /// No description provided for @locOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otro sitio'**
+  String get locOther;
+
+  /// No description provided for @alertExpired.
+  ///
+  /// In es, this message translates to:
+  /// **'Caducado'**
+  String get alertExpired;
+
+  /// No description provided for @expiresInDays.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Caduca hoy} =1{Caduca mañana} other{Caduca en {count} días}}'**
+  String expiresInDays(int count);
+
+  /// No description provided for @alertLow.
+  ///
+  /// In es, this message translates to:
+  /// **'Quedan pocos'**
+  String get alertLow;
+
+  /// No description provided for @pantryAlertsSummary.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{1 producto necesita atención} other{{count} productos necesitan atención}}'**
+  String pantryAlertsSummary(int count);
+
+  /// No description provided for @restockLow.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir lo que queda poco a la compra'**
+  String get restockLow;
+
+  /// No description provided for @increaseQuantity.
+  ///
+  /// In es, this message translates to:
+  /// **'Sumar uno'**
+  String get increaseQuantity;
+
+  /// No description provided for @decreaseQuantity.
+  ///
+  /// In es, this message translates to:
+  /// **'Restar uno'**
+  String get decreaseQuantity;
+
+  /// No description provided for @deletePantryItem.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar de la despensa'**
+  String get deletePantryItem;
+
+  /// No description provided for @pantryErrorQuantity.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe una cantidad válida'**
+  String get pantryErrorQuantity;
 }
 
 class _AppLocalizationsDelegate

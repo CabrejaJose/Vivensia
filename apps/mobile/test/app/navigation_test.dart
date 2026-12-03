@@ -139,7 +139,7 @@ void main() {
       tester,
     ) async {
       await pumpVivensiaApp(tester);
-      containerOf(tester).read(appRouterProvider).go('/module/pantry');
+      containerOf(tester).read(appRouterProvider).go('/module/maintenance');
       await settle(tester);
       await tester.tap(find.byTooltip('Ir al inicio'));
       await settle(tester);

@@ -30,6 +30,12 @@ abstract final class AppRoutes {
   static const family = '/family';
   static const profile = '/profile';
 
+  // Cocina.
+  static const recipes = '/recipes';
+  static const mealPlan = '/recipes/plan';
+  static String recipe(String id) => '/recipes/r/$id';
+  static const pantry = '/pantry';
+
   // Finanzas.
   static const finances = '/finances';
   static const financeTransactions = '/finances/transactions';

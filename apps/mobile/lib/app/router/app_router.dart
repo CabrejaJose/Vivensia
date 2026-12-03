@@ -23,6 +23,10 @@ import '../../features/households/presentation/screens/create_household_screen.d
 import '../../features/households/presentation/screens/family_screen.dart';
 import '../../features/households/presentation/screens/household_setup_screen.dart';
 import '../../features/households/presentation/screens/join_household_screen.dart';
+import '../../features/kitchen/presentation/screens/meal_plan_screen.dart';
+import '../../features/kitchen/presentation/screens/pantry_screen.dart';
+import '../../features/kitchen/presentation/screens/recipe_detail_screen.dart';
+import '../../features/kitchen/presentation/screens/recipes_screen.dart';
 import '../../features/profile/application/profile_providers.dart';
 import '../../features/profile/domain/entities/user_profile.dart';
 import '../../features/profile/presentation/screens/onboarding_screen.dart';
@@ -135,6 +139,25 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.family,
         builder: (context, state) => const FamilyScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.recipes,
+        builder: (context, state) => const RecipesScreen(),
+        routes: [
+          GoRoute(
+            path: 'plan',
+            builder: (context, state) => const MealPlanScreen(),
+          ),
+          GoRoute(
+            path: 'r/:recipeId',
+            builder: (context, state) =>
+                RecipeDetailScreen(recipeId: state.pathParameters['recipeId']!),
+          ),
+        ],
+      ),
+      GoRoute(
+        path: AppRoutes.pantry,
+        builder: (context, state) => const PantryScreen(),
       ),
       GoRoute(
         path: AppRoutes.finances,

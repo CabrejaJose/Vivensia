@@ -903,5 +903,129 @@
         "type": "String"
       }
     }
-  }
+  },
+  "recipesTitle": "Recetas",
+  "mealPlanTitle": "Menú semanal",
+  "addRecipe": "Nueva receta",
+  "editRecipe": "Editar receta",
+  "recipesEmptyTitle": "Tu recetario está vacío",
+  "recipesEmptyMessage": "Guarda las recetas de la familia para planificar el menú.",
+  "recipeSearch": "Buscar receta",
+  "recipeNoResults": "Ninguna receta coincide.",
+  "recipeTitleLabel": "Nombre de la receta",
+  "recipeDescriptionLabel": "Descripción (opcional)",
+  "servingsLabel": "Raciones",
+  "servingsCount": "{count, plural, =1{1 ración} other{{count} raciones}}",
+  "@servingsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "prepMinutesLabel": "Tiempo en minutos (opcional)",
+  "minutesShort": "{count} min",
+  "@minutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ingredientsLabel": "Ingredientes",
+  "ingredientsHint": "Uno por línea: «200 g harina», «2 huevos», «sal».",
+  "stepsLabel": "Pasos",
+  "stepsHint": "Un paso por línea.",
+  "missingCount": "{count, plural, =0{Tienes todo} =1{Falta 1 ingrediente} other{Faltan {count} ingredientes}}",
+  "@missingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inPantry": "En la despensa",
+  "notInPantry": "Falta",
+  "addMissingToShopping": "Añadir lo que falta a la compra",
+  "addedToShopping": "Añadido a «{list}»",
+  "@addedToShopping": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "noShoppingList": "Crea primero una lista de compras.",
+  "deleteRecipe": "Eliminar receta",
+  "deleteRecipeConfirmTitle": "¿Eliminar «{title}»?",
+  "@deleteRecipeConfirmTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRecipeMessage": "También se quitará del menú.",
+  "kitchenError": "No pudimos guardar el cambio. Inténtalo de nuevo.",
+  "decreaseServings": "Menos raciones",
+  "increaseServings": "Más raciones",
+  "mealBreakfast": "Desayuno",
+  "mealLunch": "Almuerzo",
+  "mealDinner": "Cena",
+  "planEmptySlot": "Sin planificar",
+  "planMealTitle": "{meal} · {day}",
+  "@planMealTitle": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      },
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "planFreeTextLabel": "O escribe un plato",
+  "planClear": "Quitar del menú",
+  "weekMissingToShopping": "Añadir lo que falta de la semana",
+  "weekNothingMissing": "Tienes todo lo del menú de esta semana.",
+  "pantryTitle": "Despensa",
+  "addPantryItem": "Añadir a la despensa",
+  "editPantryItem": "Editar producto",
+  "pantryEmptyTitle": "La despensa está vacía",
+  "pantryEmptyMessage": "Registra lo que tienes para saber qué falta y qué caduca.",
+  "pantryNameLabel": "Producto",
+  "pantryQuantityLabel": "Cantidad",
+  "pantryUnitLabel": "Unidad (opcional)",
+  "pantryLocationLabel": "Dónde está",
+  "expiresOnLabel": "Caduca",
+  "noExpiry": "Sin fecha",
+  "clearDate": "Quitar fecha",
+  "lowThresholdLabel": "Avisar cuando queden (opcional)",
+  "locPantry": "Despensa",
+  "locFridge": "Nevera",
+  "locFreezer": "Congelador",
+  "locOther": "Otro sitio",
+  "alertExpired": "Caducado",
+  "expiresInDays": "{count, plural, =0{Caduca hoy} =1{Caduca mañana} other{Caduca en {count} días}}",
+  "@expiresInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "alertLow": "Quedan pocos",
+  "pantryAlertsSummary": "{count, plural, =1{1 producto necesita atención} other{{count} productos necesitan atención}}",
+  "@pantryAlertsSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restockLow": "Añadir lo que queda poco a la compra",
+  "increaseQuantity": "Sumar uno",
+  "decreaseQuantity": "Restar uno",
+  "deletePantryItem": "Quitar de la despensa",
+  "pantryErrorQuantity": "Escribe una cantidad válida"
 }
