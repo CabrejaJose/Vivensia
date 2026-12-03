@@ -7,6 +7,10 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Configuración, Notificaciones y Fase 15 · Asistente: preferencias de notificaciones por
+  usuario con horario de silencio (migración + RLS + pruebas SQL, preparado para push),
+  pantalla de Configuración y Asistente local sin dependencia de IA con `AssistantGateway`
+  preparado para conectar proveedor en servidor. Todos los módulos dejan de mostrar "Próximamente".
 - Fase 13 · Gamificación / Mi familia: planta colaborativa del hogar con meta semanal, reparto
   de carga doméstica entre integrantes, racha, logros y registro de puntos con deshacer desde
   *Mi familia*. Migración + RLS + pruebas SQL.
