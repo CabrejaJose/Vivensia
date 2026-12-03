@@ -7,6 +7,10 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 14 · Automatizaciones: conexiones configurables entre módulos (Limpieza → Puntos,
+  Mantenimiento → Puntos, Mantenimiento → Agenda y Despensa baja → Compras) mediante
+  contratos en `core` y puente en `app/integrations/` (ADR 0009), con deshacer automático e
+  historial. Migración + RLS + pruebas SQL.
 - Fase 04 · Inicio: panel principal conectado con los datos reales del hogar activo (limpieza,
   compras, eventos de hoy en la zona horaria del hogar, despensa, mantenimiento, documentos e
   integrantes) mediante puente en `app/integrations/` (ADR 0009); eliminada la insignia

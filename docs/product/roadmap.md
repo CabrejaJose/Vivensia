@@ -18,7 +18,7 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 11 | Mantenimiento | Activos, revisiones, garantías | EN REVISIÓN ([detalle](../sprints/phase-11-maintenance.md)) |
 | 12 | Documentos | Almacenamiento privado/compartido (requiere modelo de amenazas) | EN REVISIÓN ([detalle](../sprints/phase-12-documents.md)) |
 | 13 | Gamificación | Puntos, logros, mascota, carga doméstica | EN REVISIÓN ([detalle](../sprints/phase-13-gamification.md)) |
-| 14 | Automatizaciones | Conexión entre módulos | PENDIENTE |
+| 14 | Automatizaciones | Conexión entre módulos | EN REVISIÓN ([detalle](../sprints/phase-14-automations.md)) |
 | 15 | IA | Asistente, voz, OCR, sugerencias | EN REVISIÓN ([detalle](../sprints/phase-15-settings-assistant.md)) |
 | 16 | Monetización | Planes, suscripciones, entitlements | PENDIENTE |
 | 17 | Optimización | Offline avanzado, rendimiento, seguridad, accesibilidad | PENDIENTE |
