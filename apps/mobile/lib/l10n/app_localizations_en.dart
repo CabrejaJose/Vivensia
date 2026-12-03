@@ -653,4 +653,231 @@ class AppLocalizationsEn extends AppLocalizations {
   String greetingEveningNamed(String name) {
     return 'Good evening, $name';
   }
+
+  @override
+  String get householdSetupTitle => 'Your home';
+
+  @override
+  String get householdSetupSubtitle =>
+      'Create a new home or join your family\'s with an invitation code.';
+
+  @override
+  String get createHouseholdOption => 'Create a home';
+
+  @override
+  String get createHouseholdOptionHint =>
+      'You\'ll be the owner and invite the others.';
+
+  @override
+  String get joinHouseholdOption => 'Join with a code';
+
+  @override
+  String get joinHouseholdOptionHint =>
+      'Someone in your home shares an 8-character code with you.';
+
+  @override
+  String get createHouseholdTitle => 'New home';
+
+  @override
+  String get createHouseholdSubtitle => 'You can change these details later.';
+
+  @override
+  String get householdNameLabel => 'Home name';
+
+  @override
+  String get householdNameHint => 'The Smith family home';
+
+  @override
+  String get currencyLabel => 'Currency';
+
+  @override
+  String get timeZoneLabel => 'Time zone';
+
+  @override
+  String get createHouseholdAction => 'Create home';
+
+  @override
+  String get creatingHousehold => 'Creating…';
+
+  @override
+  String get joinHouseholdTitle => 'Join a home';
+
+  @override
+  String get joinHouseholdSubtitle =>
+      'Enter the code you were given. It expires after 7 days.';
+
+  @override
+  String get invitationCodeLabel => 'Invitation code';
+
+  @override
+  String get joinHouseholdAction => 'Join';
+
+  @override
+  String get joining => 'Joining…';
+
+  @override
+  String get errorHouseholdNameRequired => 'Enter a name for the home';
+
+  @override
+  String errorHouseholdNameTooLong(int max) {
+    return 'Maximum $max characters';
+  }
+
+  @override
+  String get errorInvitationCodeFormat => 'The code has 8 letters and numbers';
+
+  @override
+  String get householdErrorNetwork =>
+      'No connection. Check your internet and try again.';
+
+  @override
+  String get householdErrorForbidden =>
+      'You don\'t have permission to do this in this home.';
+
+  @override
+  String get householdErrorLastOwner =>
+      'You\'re the only owner. Make someone else an owner before leaving or changing your role.';
+
+  @override
+  String get householdErrorInvalidCode =>
+      'That code isn\'t valid or was already used.';
+
+  @override
+  String get householdErrorExpiredCode =>
+      'That code has expired. Ask for a new one.';
+
+  @override
+  String get householdErrorAlreadyMember =>
+      'You\'re already part of that home.';
+
+  @override
+  String get householdErrorLimit =>
+      'You\'ve reached the limit. Remove something before creating more.';
+
+  @override
+  String get householdErrorInvalidInput => 'Check the details and try again.';
+
+  @override
+  String get householdErrorUnexpected =>
+      'Something went wrong. Please try again.';
+
+  @override
+  String get roleOwner => 'Owner';
+
+  @override
+  String get roleAdmin => 'Admin';
+
+  @override
+  String get roleMember => 'Member';
+
+  @override
+  String get youSuffix => '(you)';
+
+  @override
+  String get memberNoName => 'No name';
+
+  @override
+  String get membersSection => 'Members';
+
+  @override
+  String get householdDetailsSection => 'Home';
+
+  @override
+  String get editHousehold => 'Edit home';
+
+  @override
+  String get inviteMember => 'Invite someone';
+
+  @override
+  String get invitationsSection => 'Pending invitations';
+
+  @override
+  String get invitationCreatedTitle => 'Share this code';
+
+  @override
+  String invitationCreatedMessage(String role, String date) {
+    return 'Whoever uses it will join as $role. It expires on $date.';
+  }
+
+  @override
+  String get copyCode => 'Copy code';
+
+  @override
+  String get codeCopied => 'Code copied';
+
+  @override
+  String get done => 'Done';
+
+  @override
+  String get revokeInvitation => 'Revoke';
+
+  @override
+  String invitationExpires(String date) {
+    return 'Expires on $date';
+  }
+
+  @override
+  String get inviteAsLabel => 'Invite as';
+
+  @override
+  String get makeOwner => 'Make owner';
+
+  @override
+  String get makeAdmin => 'Make admin';
+
+  @override
+  String get makeMember => 'Make member';
+
+  @override
+  String get removeFromHousehold => 'Remove from home';
+
+  @override
+  String removeMemberConfirmTitle(String name) {
+    return 'Remove $name?';
+  }
+
+  @override
+  String get removeMemberConfirmMessage =>
+      'They\'ll no longer see this home\'s information.';
+
+  @override
+  String get remove => 'Remove';
+
+  @override
+  String get leaveHousehold => 'Leave home';
+
+  @override
+  String get leaveHouseholdConfirmTitle => 'Leave this home?';
+
+  @override
+  String get leaveHouseholdConfirmMessage =>
+      'You\'ll stop seeing its information. You can come back with a new invitation.';
+
+  @override
+  String get leave => 'Leave';
+
+  @override
+  String get deleteHousehold => 'Delete home';
+
+  @override
+  String get deleteHouseholdConfirmTitle => 'Delete this home?';
+
+  @override
+  String get deleteHouseholdConfirmMessage =>
+      'It will be deleted for everyone who shares it. This can\'t be undone.';
+
+  @override
+  String get dangerZone => 'Danger zone';
+
+  @override
+  String get switchHousehold => 'Your homes';
+
+  @override
+  String get manageHousehold => 'Manage home';
+
+  @override
+  String get householdSaved => 'Home updated.';
+
+  @override
+  String get memberYou => 'You';
 }

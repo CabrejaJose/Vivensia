@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../../../app/navigation/app_module.dart';
 import '../../../../design_system/design_system.dart';
 import '../../../../l10n/app_localizations.dart';
+import '../../../households/presentation/widgets/household_switcher_sheet.dart';
 import '../../domain/greeting_period.dart';
 
 /// Selector de hogar, notificaciones y saludo.
@@ -55,28 +56,7 @@ class HomeHeader extends StatelessWidget {
                 hint: l10n.householdSwitcherHint,
                 child: InkWell(
                   borderRadius: VivRadius.mdAll,
-                  onTap: () => showVivBottomSheet<void>(
-                    context,
-                    title: l10n.householdSheetTitle,
-                    builder: (context) => Column(
-                      mainAxisSize: MainAxisSize.min,
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        VivListTile(
-                          icon: LucideIcons.house,
-                          title: householdName,
-                          trailing: const Icon(LucideIcons.check),
-                        ),
-                        const SizedBox(height: VivSpacing.md),
-                        Text(
-                          l10n.householdSheetMessage,
-                          style: text.bodyMedium?.copyWith(
-                            color: viv.textSecondary,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
+                  onTap: () => showHouseholdSwitcher(context),
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(
                       minHeight: VivSize.minTouchTarget,

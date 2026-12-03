@@ -1,3 +1,4 @@
+export 'viv_avatar.dart';
 export 'viv_badge.dart';
 export 'viv_bottom_sheet.dart';
 export 'viv_brand_mark.dart';

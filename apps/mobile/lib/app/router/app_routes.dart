@@ -19,6 +19,12 @@ abstract final class AppRoutes {
   static const forgotPassword = '/forgot-password';
 
   static const onboarding = '/onboarding';
+
+  // Hogares.
+  static const householdSetup = '/households/setup';
+  static const householdCreate = '/households/new';
+  static const householdJoin = '/households/join';
+  static const family = '/family';
   static const profile = '/profile';
 
   /// Rutas accesibles sin sesión.

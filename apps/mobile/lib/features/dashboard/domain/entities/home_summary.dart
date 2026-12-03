@@ -4,7 +4,6 @@
 /// integrantes.
 class HomeSummary {
   const HomeSummary({
-    required this.householdName,
     required this.pendingTasks,
     required this.shoppingItems,
     required this.upcomingEvents,
@@ -14,9 +13,6 @@ class HomeSummary {
     required this.isDemo,
   });
 
-  /// `null` cuando el nombre debe resolverse en la interfaz (p. ej. el hogar
-  /// de ejemplo, cuyo nombre se traduce).
-  final String? householdName;
   final int pendingTasks;
   final int shoppingItems;
   final int upcomingEvents;

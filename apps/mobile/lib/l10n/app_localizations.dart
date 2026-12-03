@@ -1231,6 +1231,414 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Buenas noches, {name}'**
   String greetingEveningNamed(String name);
+
+  /// No description provided for @householdSetupTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu hogar'**
+  String get householdSetupTitle;
+
+  /// No description provided for @householdSetupSubtitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Crea un hogar nuevo o únete al de tu familia con un código de invitación.'**
+  String get householdSetupSubtitle;
+
+  /// No description provided for @createHouseholdOption.
+  ///
+  /// In es, this message translates to:
+  /// **'Crear un hogar'**
+  String get createHouseholdOption;
+
+  /// No description provided for @createHouseholdOptionHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Serás titular e invitarás a los demás.'**
+  String get createHouseholdOptionHint;
+
+  /// No description provided for @joinHouseholdOption.
+  ///
+  /// In es, this message translates to:
+  /// **'Unirme con un código'**
+  String get joinHouseholdOption;
+
+  /// No description provided for @joinHouseholdOptionHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Alguien de tu hogar te comparte un código de 8 caracteres.'**
+  String get joinHouseholdOptionHint;
+
+  /// No description provided for @createHouseholdTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Nuevo hogar'**
+  String get createHouseholdTitle;
+
+  /// No description provided for @createHouseholdSubtitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Podrás cambiar estos datos más adelante.'**
+  String get createHouseholdSubtitle;
+
+  /// No description provided for @householdNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nombre del hogar'**
+  String get householdNameLabel;
+
+  /// No description provided for @householdNameHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Casa de la familia Pérez'**
+  String get householdNameHint;
+
+  /// No description provided for @currencyLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Moneda'**
+  String get currencyLabel;
+
+  /// No description provided for @timeZoneLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Zona horaria'**
+  String get timeZoneLabel;
+
+  /// No description provided for @createHouseholdAction.
+  ///
+  /// In es, this message translates to:
+  /// **'Crear hogar'**
+  String get createHouseholdAction;
+
+  /// No description provided for @creatingHousehold.
+  ///
+  /// In es, this message translates to:
+  /// **'Creando…'**
+  String get creatingHousehold;
+
+  /// No description provided for @joinHouseholdTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Unirme a un hogar'**
+  String get joinHouseholdTitle;
+
+  /// No description provided for @joinHouseholdSubtitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe el código que te compartieron. Caduca a los 7 días.'**
+  String get joinHouseholdSubtitle;
+
+  /// No description provided for @invitationCodeLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Código de invitación'**
+  String get invitationCodeLabel;
+
+  /// No description provided for @joinHouseholdAction.
+  ///
+  /// In es, this message translates to:
+  /// **'Unirme'**
+  String get joinHouseholdAction;
+
+  /// No description provided for @joining.
+  ///
+  /// In es, this message translates to:
+  /// **'Uniéndome…'**
+  String get joining;
+
+  /// No description provided for @errorHouseholdNameRequired.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe un nombre para el hogar'**
+  String get errorHouseholdNameRequired;
+
+  /// No description provided for @errorHouseholdNameTooLong.
+  ///
+  /// In es, this message translates to:
+  /// **'Máximo {max} caracteres'**
+  String errorHouseholdNameTooLong(int max);
+
+  /// No description provided for @errorInvitationCodeFormat.
+  ///
+  /// In es, this message translates to:
+  /// **'El código tiene 8 letras y números'**
+  String get errorInvitationCodeFormat;
+
+  /// No description provided for @householdErrorNetwork.
+  ///
+  /// In es, this message translates to:
+  /// **'No hay conexión. Revisa tu internet e inténtalo de nuevo.'**
+  String get householdErrorNetwork;
+
+  /// No description provided for @householdErrorForbidden.
+  ///
+  /// In es, this message translates to:
+  /// **'No tienes permiso para hacer esto en este hogar.'**
+  String get householdErrorForbidden;
+
+  /// No description provided for @householdErrorLastOwner.
+  ///
+  /// In es, this message translates to:
+  /// **'Eres la única persona titular. Nombra a otra antes de salir o cambiar tu rol.'**
+  String get householdErrorLastOwner;
+
+  /// No description provided for @householdErrorInvalidCode.
+  ///
+  /// In es, this message translates to:
+  /// **'Ese código no es válido o ya se usó.'**
+  String get householdErrorInvalidCode;
+
+  /// No description provided for @householdErrorExpiredCode.
+  ///
+  /// In es, this message translates to:
+  /// **'Ese código caducó. Pide uno nuevo.'**
+  String get householdErrorExpiredCode;
+
+  /// No description provided for @householdErrorAlreadyMember.
+  ///
+  /// In es, this message translates to:
+  /// **'Ya formas parte de ese hogar.'**
+  String get householdErrorAlreadyMember;
+
+  /// No description provided for @householdErrorLimit.
+  ///
+  /// In es, this message translates to:
+  /// **'Has alcanzado el límite. Elimina algo antes de crear más.'**
+  String get householdErrorLimit;
+
+  /// No description provided for @householdErrorInvalidInput.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisa los datos e inténtalo de nuevo.'**
+  String get householdErrorInvalidInput;
+
+  /// No description provided for @householdErrorUnexpected.
+  ///
+  /// In es, this message translates to:
+  /// **'Algo salió mal. Inténtalo de nuevo.'**
+  String get householdErrorUnexpected;
+
+  /// No description provided for @roleOwner.
+  ///
+  /// In es, this message translates to:
+  /// **'Titular'**
+  String get roleOwner;
+
+  /// No description provided for @roleAdmin.
+  ///
+  /// In es, this message translates to:
+  /// **'Admin'**
+  String get roleAdmin;
+
+  /// No description provided for @roleMember.
+  ///
+  /// In es, this message translates to:
+  /// **'Integrante'**
+  String get roleMember;
+
+  /// No description provided for @youSuffix.
+  ///
+  /// In es, this message translates to:
+  /// **'(tú)'**
+  String get youSuffix;
+
+  /// No description provided for @memberNoName.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin nombre'**
+  String get memberNoName;
+
+  /// No description provided for @membersSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Integrantes'**
+  String get membersSection;
+
+  /// No description provided for @householdDetailsSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Hogar'**
+  String get householdDetailsSection;
+
+  /// No description provided for @editHousehold.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar hogar'**
+  String get editHousehold;
+
+  /// No description provided for @inviteMember.
+  ///
+  /// In es, this message translates to:
+  /// **'Invitar a alguien'**
+  String get inviteMember;
+
+  /// No description provided for @invitationsSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Invitaciones pendientes'**
+  String get invitationsSection;
+
+  /// No description provided for @invitationCreatedTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Comparte este código'**
+  String get invitationCreatedTitle;
+
+  /// No description provided for @invitationCreatedMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Quien lo use entrará como {role}. Caduca el {date}.'**
+  String invitationCreatedMessage(String role, String date);
+
+  /// No description provided for @copyCode.
+  ///
+  /// In es, this message translates to:
+  /// **'Copiar código'**
+  String get copyCode;
+
+  /// No description provided for @codeCopied.
+  ///
+  /// In es, this message translates to:
+  /// **'Código copiado'**
+  String get codeCopied;
+
+  /// No description provided for @done.
+  ///
+  /// In es, this message translates to:
+  /// **'Listo'**
+  String get done;
+
+  /// No description provided for @revokeInvitation.
+  ///
+  /// In es, this message translates to:
+  /// **'Revocar'**
+  String get revokeInvitation;
+
+  /// No description provided for @invitationExpires.
+  ///
+  /// In es, this message translates to:
+  /// **'Caduca el {date}'**
+  String invitationExpires(String date);
+
+  /// No description provided for @inviteAsLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Invitar como'**
+  String get inviteAsLabel;
+
+  /// No description provided for @makeOwner.
+  ///
+  /// In es, this message translates to:
+  /// **'Hacer titular'**
+  String get makeOwner;
+
+  /// No description provided for @makeAdmin.
+  ///
+  /// In es, this message translates to:
+  /// **'Hacer admin'**
+  String get makeAdmin;
+
+  /// No description provided for @makeMember.
+  ///
+  /// In es, this message translates to:
+  /// **'Hacer integrante'**
+  String get makeMember;
+
+  /// No description provided for @removeFromHousehold.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar del hogar'**
+  String get removeFromHousehold;
+
+  /// No description provided for @removeMemberConfirmTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Quitar a {name}?'**
+  String removeMemberConfirmTitle(String name);
+
+  /// No description provided for @removeMemberConfirmMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Dejará de ver la información de este hogar.'**
+  String get removeMemberConfirmMessage;
+
+  /// No description provided for @remove.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar'**
+  String get remove;
+
+  /// No description provided for @leaveHousehold.
+  ///
+  /// In es, this message translates to:
+  /// **'Salir del hogar'**
+  String get leaveHousehold;
+
+  /// No description provided for @leaveHouseholdConfirmTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Salir de este hogar?'**
+  String get leaveHouseholdConfirmTitle;
+
+  /// No description provided for @leaveHouseholdConfirmMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Dejarás de ver su información. Podrás volver con una nueva invitación.'**
+  String get leaveHouseholdConfirmMessage;
+
+  /// No description provided for @leave.
+  ///
+  /// In es, this message translates to:
+  /// **'Salir'**
+  String get leave;
+
+  /// No description provided for @deleteHousehold.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar hogar'**
+  String get deleteHousehold;
+
+  /// No description provided for @deleteHouseholdConfirmTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar este hogar?'**
+  String get deleteHouseholdConfirmTitle;
+
+  /// No description provided for @deleteHouseholdConfirmMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Se borrará para todas las personas que lo comparten. Esta acción no se puede deshacer.'**
+  String get deleteHouseholdConfirmMessage;
+
+  /// No description provided for @dangerZone.
+  ///
+  /// In es, this message translates to:
+  /// **'Zona sensible'**
+  String get dangerZone;
+
+  /// No description provided for @switchHousehold.
+  ///
+  /// In es, this message translates to:
+  /// **'Tus hogares'**
+  String get switchHousehold;
+
+  /// No description provided for @manageHousehold.
+  ///
+  /// In es, this message translates to:
+  /// **'Gestionar hogar'**
+  String get manageHousehold;
+
+  /// No description provided for @householdSaved.
+  ///
+  /// In es, this message translates to:
+  /// **'Hogar actualizado.'**
+  String get householdSaved;
+
+  /// No description provided for @memberYou.
+  ///
+  /// In es, this message translates to:
+  /// **'Tú'**
+  String get memberYou;
 }
 
 class _AppLocalizationsDelegate

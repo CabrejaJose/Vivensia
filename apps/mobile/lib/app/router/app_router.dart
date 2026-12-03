@@ -11,6 +11,12 @@ import '../../features/auth/presentation/screens/sign_up_screen.dart';
 import '../../features/auth/presentation/screens/splash_screen.dart';
 import '../../features/auth/presentation/screens/welcome_screen.dart';
 import '../../features/dashboard/presentation/screens/dashboard_screen.dart';
+import '../../features/households/application/household_providers.dart';
+import '../../features/households/domain/entities/household.dart';
+import '../../features/households/presentation/screens/create_household_screen.dart';
+import '../../features/households/presentation/screens/family_screen.dart';
+import '../../features/households/presentation/screens/household_setup_screen.dart';
+import '../../features/households/presentation/screens/join_household_screen.dart';
 import '../../features/profile/application/profile_providers.dart';
 import '../../features/profile/domain/entities/user_profile.dart';
 import '../../features/profile/presentation/screens/onboarding_screen.dart';
@@ -32,9 +38,10 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(path: path, builder: (context, state) => screen);
 
   // Estado síncrono (sesión + perfil) para la guardia; notifica al router.
-  final guard = ValueNotifier<(AuthStatus?, ProfileGate)>((
+  final guard = ValueNotifier<(AuthStatus?, ProfileGate, HouseholdGate)>((
     null,
     ProfileGate.loading,
+    HouseholdGate.loading,
   ));
   ref.listen<AsyncValue<AuthStatus>>(authStatusProvider, (_, next) {
     final status = switch (next) {
@@ -42,7 +49,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       AsyncError() => const AuthSignedOut(),
       _ => guard.value.$1,
     };
-    guard.value = (status, guard.value.$2);
+    guard.value = (status, guard.value.$2, guard.value.$3);
   }, fireImmediately: true);
   ref.listen<AsyncValue<UserProfile?>>(myProfileProvider, (_, next) {
     final gate = next.isLoading && !next.hasValue
@@ -53,7 +60,18 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         : next.value?.isComplete == false
         ? ProfileGate.incomplete
         : ProfileGate.ready;
-    guard.value = (guard.value.$1, gate);
+    guard.value = (guard.value.$1, gate, guard.value.$3);
+  }, fireImmediately: true);
+  ref.listen<AsyncValue<List<Household>>>(myHouseholdsProvider, (_, next) {
+    final gate = next.isLoading && !next.hasValue
+        ? HouseholdGate.loading
+        // Ante un error no se bloquea el acceso (las pantallas lo muestran).
+        : next.hasError
+        ? HouseholdGate.ready
+        : (next.value?.isEmpty ?? true)
+        ? HouseholdGate.none
+        : HouseholdGate.ready;
+    guard.value = (guard.value.$1, guard.value.$2, gate);
   }, fireImmediately: true);
   ref.onDispose(guard.dispose);
 
@@ -64,6 +82,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       guard.value.$1,
       state.matchedLocation,
       profile: guard.value.$2,
+      household: guard.value.$3,
     ),
     routes: [
       GoRoute(
@@ -93,6 +112,22 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.profile,
         builder: (context, state) => const ProfileScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.householdSetup,
+        builder: (context, state) => const HouseholdSetupScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.householdCreate,
+        builder: (context, state) => const CreateHouseholdScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.householdJoin,
+        builder: (context, state) => const JoinHouseholdScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.family,
+        builder: (context, state) => const FamilyScreen(),
       ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, navigationShell) =>

@@ -54,7 +54,13 @@ enum AppModule {
     _ => null,
   };
 
-  String get route => tabRoute ?? AppRoutes.module(id);
+  /// Funciones ya implementadas con pantalla propia (fuera de las pestañas).
+  String? get screenRoute => switch (this) {
+    family => AppRoutes.family,
+    _ => null,
+  };
+
+  String get route => tabRoute ?? screenRoute ?? AppRoutes.module(id);
 
   String label(AppLocalizations l10n) => switch (this) {
     cleaning => l10n.moduleCleaning,

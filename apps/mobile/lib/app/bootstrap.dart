@@ -4,8 +4,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../core/errors/error_reporter.dart';
 import '../core/network/supabase_initializer.dart';
+import '../core/storage/key_value_store.dart';
+import '../core/utils/device_defaults.dart';
 import '../features/auth/application/auth_providers.dart';
 import '../features/auth/data/repositories/supabase_auth_repository.dart';
+import '../features/households/application/household_providers.dart';
+import '../features/households/data/repositories/supabase_household_repository.dart';
 import '../features/profile/application/profile_providers.dart';
 import '../features/profile/data/repositories/supabase_profile_repository.dart';
 import 'app.dart';
@@ -33,6 +37,7 @@ Future<void> bootstrap() async {
   };
 
   final supabase = await initializeSupabase(config);
+  final deviceDefaults = await resolveDeviceDefaults();
 
   if (kReleaseMode) {
     // Evita la pantalla gris/roja de error en producción.
@@ -44,12 +49,17 @@ Future<void> bootstrap() async {
       overrides: [
         appConfigProvider.overrideWithValue(config),
         errorReporterProvider.overrideWithValue(reporter),
+        keyValueStoreProvider.overrideWithValue(SharedPreferencesStore()),
+        deviceDefaultsProvider.overrideWithValue(deviceDefaults),
         if (supabase != null) ...[
           authRepositoryProvider.overrideWithValue(
             SupabaseAuthRepository(supabase.auth),
           ),
           profileRepositoryProvider.overrideWithValue(
             SupabaseProfileRepository(supabase),
+          ),
+          householdRepositoryProvider.overrideWithValue(
+            SupabaseHouseholdRepository(supabase),
           ),
         ],
       ],

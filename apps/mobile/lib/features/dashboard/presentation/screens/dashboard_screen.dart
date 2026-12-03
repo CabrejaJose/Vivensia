@@ -4,6 +4,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../../../core/utils/clock.dart';
 import '../../../../design_system/design_system.dart';
 import '../../../../l10n/app_localizations.dart';
+import '../../../households/application/household_providers.dart';
+import '../../../households/presentation/household_messages.dart';
 import '../../../profile/application/profile_providers.dart';
 import '../../application/home_summary_provider.dart';
 import '../../domain/entities/home_summary.dart';
@@ -77,7 +79,10 @@ class _Content extends ConsumerWidget {
     return _Frame(
       children: [
         HomeHeader(
-          householdName: summary.householdName ?? l10n.demoHouseholdName,
+          householdName: switch (ref.watch(activeHouseholdProvider)) {
+            final h? => l10n.householdName(h),
+            null => l10n.demoHouseholdName,
+          },
           period: greetingPeriodOf(now),
           userName: ref.watch(myProfileProvider).value?.displayName,
         ),

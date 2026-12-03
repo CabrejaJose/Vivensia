@@ -9,7 +9,6 @@ class DemoHomeSummaryRepository implements HomeSummaryRepository {
 
   @override
   Future<HomeSummary> fetchSummary() async => const HomeSummary(
-    householdName: null,
     pendingTasks: 3,
     shoppingItems: 8,
     upcomingEvents: 2,

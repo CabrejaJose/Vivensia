@@ -300,5 +300,104 @@
   },
   "@languageSpanish": {
     "description": "Nombre del idioma en su propio idioma (no se traduce)."
-  }
+  },
+  "householdSetupTitle": "Tu hogar",
+  "householdSetupSubtitle": "Crea un hogar nuevo o únete al de tu familia con un código de invitación.",
+  "createHouseholdOption": "Crear un hogar",
+  "createHouseholdOptionHint": "Serás titular e invitarás a los demás.",
+  "joinHouseholdOption": "Unirme con un código",
+  "joinHouseholdOptionHint": "Alguien de tu hogar te comparte un código de 8 caracteres.",
+  "createHouseholdTitle": "Nuevo hogar",
+  "createHouseholdSubtitle": "Podrás cambiar estos datos más adelante.",
+  "householdNameLabel": "Nombre del hogar",
+  "householdNameHint": "Casa de la familia Pérez",
+  "currencyLabel": "Moneda",
+  "timeZoneLabel": "Zona horaria",
+  "createHouseholdAction": "Crear hogar",
+  "creatingHousehold": "Creando…",
+  "joinHouseholdTitle": "Unirme a un hogar",
+  "joinHouseholdSubtitle": "Escribe el código que te compartieron. Caduca a los 7 días.",
+  "invitationCodeLabel": "Código de invitación",
+  "joinHouseholdAction": "Unirme",
+  "joining": "Uniéndome…",
+  "errorHouseholdNameRequired": "Escribe un nombre para el hogar",
+  "errorHouseholdNameTooLong": "Máximo {max} caracteres",
+  "errorInvitationCodeFormat": "El código tiene 8 letras y números",
+  "householdErrorNetwork": "No hay conexión. Revisa tu internet e inténtalo de nuevo.",
+  "householdErrorForbidden": "No tienes permiso para hacer esto en este hogar.",
+  "householdErrorLastOwner": "Eres la única persona titular. Nombra a otra antes de salir o cambiar tu rol.",
+  "householdErrorInvalidCode": "Ese código no es válido o ya se usó.",
+  "householdErrorExpiredCode": "Ese código caducó. Pide uno nuevo.",
+  "householdErrorAlreadyMember": "Ya formas parte de ese hogar.",
+  "householdErrorLimit": "Has alcanzado el límite. Elimina algo antes de crear más.",
+  "householdErrorInvalidInput": "Revisa los datos e inténtalo de nuevo.",
+  "householdErrorUnexpected": "Algo salió mal. Inténtalo de nuevo.",
+  "roleOwner": "Titular",
+  "roleAdmin": "Admin",
+  "roleMember": "Integrante",
+  "youSuffix": "(tú)",
+  "memberNoName": "Sin nombre",
+  "membersSection": "Integrantes",
+  "householdDetailsSection": "Hogar",
+  "editHousehold": "Editar hogar",
+  "inviteMember": "Invitar a alguien",
+  "invitationsSection": "Invitaciones pendientes",
+  "invitationCreatedTitle": "Comparte este código",
+  "invitationCreatedMessage": "Quien lo use entrará como {role}. Caduca el {date}.",
+  "copyCode": "Copiar código",
+  "codeCopied": "Código copiado",
+  "done": "Listo",
+  "revokeInvitation": "Revocar",
+  "invitationExpires": "Caduca el {date}",
+  "inviteAsLabel": "Invitar como",
+  "makeOwner": "Hacer titular",
+  "makeAdmin": "Hacer admin",
+  "makeMember": "Hacer integrante",
+  "removeFromHousehold": "Quitar del hogar",
+  "removeMemberConfirmTitle": "¿Quitar a {name}?",
+  "removeMemberConfirmMessage": "Dejará de ver la información de este hogar.",
+  "remove": "Quitar",
+  "leaveHousehold": "Salir del hogar",
+  "leaveHouseholdConfirmTitle": "¿Salir de este hogar?",
+  "leaveHouseholdConfirmMessage": "Dejarás de ver su información. Podrás volver con una nueva invitación.",
+  "leave": "Salir",
+  "deleteHousehold": "Eliminar hogar",
+  "deleteHouseholdConfirmTitle": "¿Eliminar este hogar?",
+  "deleteHouseholdConfirmMessage": "Se borrará para todas las personas que lo comparten. Esta acción no se puede deshacer.",
+  "dangerZone": "Zona sensible",
+  "switchHousehold": "Tus hogares",
+  "manageHousehold": "Gestionar hogar",
+  "householdSaved": "Hogar actualizado.",
+  "@errorHouseholdNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "@invitationCreatedMessage": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@invitationExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@removeMemberConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "memberYou": "Tú"
 }

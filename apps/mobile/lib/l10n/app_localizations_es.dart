@@ -653,4 +653,230 @@ class AppLocalizationsEs extends AppLocalizations {
   String greetingEveningNamed(String name) {
     return 'Buenas noches, $name';
   }
+
+  @override
+  String get householdSetupTitle => 'Tu hogar';
+
+  @override
+  String get householdSetupSubtitle =>
+      'Crea un hogar nuevo o únete al de tu familia con un código de invitación.';
+
+  @override
+  String get createHouseholdOption => 'Crear un hogar';
+
+  @override
+  String get createHouseholdOptionHint =>
+      'Serás titular e invitarás a los demás.';
+
+  @override
+  String get joinHouseholdOption => 'Unirme con un código';
+
+  @override
+  String get joinHouseholdOptionHint =>
+      'Alguien de tu hogar te comparte un código de 8 caracteres.';
+
+  @override
+  String get createHouseholdTitle => 'Nuevo hogar';
+
+  @override
+  String get createHouseholdSubtitle =>
+      'Podrás cambiar estos datos más adelante.';
+
+  @override
+  String get householdNameLabel => 'Nombre del hogar';
+
+  @override
+  String get householdNameHint => 'Casa de la familia Pérez';
+
+  @override
+  String get currencyLabel => 'Moneda';
+
+  @override
+  String get timeZoneLabel => 'Zona horaria';
+
+  @override
+  String get createHouseholdAction => 'Crear hogar';
+
+  @override
+  String get creatingHousehold => 'Creando…';
+
+  @override
+  String get joinHouseholdTitle => 'Unirme a un hogar';
+
+  @override
+  String get joinHouseholdSubtitle =>
+      'Escribe el código que te compartieron. Caduca a los 7 días.';
+
+  @override
+  String get invitationCodeLabel => 'Código de invitación';
+
+  @override
+  String get joinHouseholdAction => 'Unirme';
+
+  @override
+  String get joining => 'Uniéndome…';
+
+  @override
+  String get errorHouseholdNameRequired => 'Escribe un nombre para el hogar';
+
+  @override
+  String errorHouseholdNameTooLong(int max) {
+    return 'Máximo $max caracteres';
+  }
+
+  @override
+  String get errorInvitationCodeFormat => 'El código tiene 8 letras y números';
+
+  @override
+  String get householdErrorNetwork =>
+      'No hay conexión. Revisa tu internet e inténtalo de nuevo.';
+
+  @override
+  String get householdErrorForbidden =>
+      'No tienes permiso para hacer esto en este hogar.';
+
+  @override
+  String get householdErrorLastOwner =>
+      'Eres la única persona titular. Nombra a otra antes de salir o cambiar tu rol.';
+
+  @override
+  String get householdErrorInvalidCode =>
+      'Ese código no es válido o ya se usó.';
+
+  @override
+  String get householdErrorExpiredCode => 'Ese código caducó. Pide uno nuevo.';
+
+  @override
+  String get householdErrorAlreadyMember => 'Ya formas parte de ese hogar.';
+
+  @override
+  String get householdErrorLimit =>
+      'Has alcanzado el límite. Elimina algo antes de crear más.';
+
+  @override
+  String get householdErrorInvalidInput =>
+      'Revisa los datos e inténtalo de nuevo.';
+
+  @override
+  String get householdErrorUnexpected => 'Algo salió mal. Inténtalo de nuevo.';
+
+  @override
+  String get roleOwner => 'Titular';
+
+  @override
+  String get roleAdmin => 'Admin';
+
+  @override
+  String get roleMember => 'Integrante';
+
+  @override
+  String get youSuffix => '(tú)';
+
+  @override
+  String get memberNoName => 'Sin nombre';
+
+  @override
+  String get membersSection => 'Integrantes';
+
+  @override
+  String get householdDetailsSection => 'Hogar';
+
+  @override
+  String get editHousehold => 'Editar hogar';
+
+  @override
+  String get inviteMember => 'Invitar a alguien';
+
+  @override
+  String get invitationsSection => 'Invitaciones pendientes';
+
+  @override
+  String get invitationCreatedTitle => 'Comparte este código';
+
+  @override
+  String invitationCreatedMessage(String role, String date) {
+    return 'Quien lo use entrará como $role. Caduca el $date.';
+  }
+
+  @override
+  String get copyCode => 'Copiar código';
+
+  @override
+  String get codeCopied => 'Código copiado';
+
+  @override
+  String get done => 'Listo';
+
+  @override
+  String get revokeInvitation => 'Revocar';
+
+  @override
+  String invitationExpires(String date) {
+    return 'Caduca el $date';
+  }
+
+  @override
+  String get inviteAsLabel => 'Invitar como';
+
+  @override
+  String get makeOwner => 'Hacer titular';
+
+  @override
+  String get makeAdmin => 'Hacer admin';
+
+  @override
+  String get makeMember => 'Hacer integrante';
+
+  @override
+  String get removeFromHousehold => 'Quitar del hogar';
+
+  @override
+  String removeMemberConfirmTitle(String name) {
+    return '¿Quitar a $name?';
+  }
+
+  @override
+  String get removeMemberConfirmMessage =>
+      'Dejará de ver la información de este hogar.';
+
+  @override
+  String get remove => 'Quitar';
+
+  @override
+  String get leaveHousehold => 'Salir del hogar';
+
+  @override
+  String get leaveHouseholdConfirmTitle => '¿Salir de este hogar?';
+
+  @override
+  String get leaveHouseholdConfirmMessage =>
+      'Dejarás de ver su información. Podrás volver con una nueva invitación.';
+
+  @override
+  String get leave => 'Salir';
+
+  @override
+  String get deleteHousehold => 'Eliminar hogar';
+
+  @override
+  String get deleteHouseholdConfirmTitle => '¿Eliminar este hogar?';
+
+  @override
+  String get deleteHouseholdConfirmMessage =>
+      'Se borrará para todas las personas que lo comparten. Esta acción no se puede deshacer.';
+
+  @override
+  String get dangerZone => 'Zona sensible';
+
+  @override
+  String get switchHousehold => 'Tus hogares';
+
+  @override
+  String get manageHousehold => 'Gestionar hogar';
+
+  @override
+  String get householdSaved => 'Hogar actualizado.';
+
+  @override
+  String get memberYou => 'Tú';
 }
