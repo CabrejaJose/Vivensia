@@ -107,8 +107,10 @@ class ShoppingActions {
     String? unit,
     int? priceCents,
     String? category,
+    List<ShoppingItem>? current,
   }) async {
-    final items = _ref.read(listItemsProvider(listId)).value ?? const [];
+    final items =
+        current ?? _ref.read(listItemsProvider(listId)).value ?? const [];
     final duplicate = findPendingDuplicate(items, name);
     if (duplicate != null) {
       final newQty = (duplicate.quantity ?? 1) + (quantity ?? 1);
