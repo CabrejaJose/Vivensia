@@ -2905,6 +2905,294 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Sin categoría'**
   String get noCategory;
+
+  /// No description provided for @calendarTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Agenda'**
+  String get calendarTitle;
+
+  /// No description provided for @calendarToday.
+  ///
+  /// In es, this message translates to:
+  /// **'Hoy'**
+  String get calendarToday;
+
+  /// No description provided for @calendarMonthView.
+  ///
+  /// In es, this message translates to:
+  /// **'Mes'**
+  String get calendarMonthView;
+
+  /// No description provided for @calendarWeekView.
+  ///
+  /// In es, this message translates to:
+  /// **'Semana'**
+  String get calendarWeekView;
+
+  /// No description provided for @previousWeek.
+  ///
+  /// In es, this message translates to:
+  /// **'Semana anterior'**
+  String get previousWeek;
+
+  /// No description provided for @nextWeek.
+  ///
+  /// In es, this message translates to:
+  /// **'Semana siguiente'**
+  String get nextWeek;
+
+  /// No description provided for @noEventsDay.
+  ///
+  /// In es, this message translates to:
+  /// **'No hay eventos este día.'**
+  String get noEventsDay;
+
+  /// No description provided for @addEvent.
+  ///
+  /// In es, this message translates to:
+  /// **'Nuevo evento'**
+  String get addEvent;
+
+  /// No description provided for @editEvent.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar evento'**
+  String get editEvent;
+
+  /// No description provided for @eventTitleLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Título'**
+  String get eventTitleLabel;
+
+  /// No description provided for @allDay.
+  ///
+  /// In es, this message translates to:
+  /// **'Todo el día'**
+  String get allDay;
+
+  /// No description provided for @startLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Empieza'**
+  String get startLabel;
+
+  /// No description provided for @endLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Termina'**
+  String get endLabel;
+
+  /// No description provided for @locationLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Lugar (opcional)'**
+  String get locationLabel;
+
+  /// No description provided for @recurrenceLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Se repite'**
+  String get recurrenceLabel;
+
+  /// No description provided for @recurNone.
+  ///
+  /// In es, this message translates to:
+  /// **'No se repite'**
+  String get recurNone;
+
+  /// No description provided for @recurDaily.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada día'**
+  String get recurDaily;
+
+  /// No description provided for @recurWeekly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada semana'**
+  String get recurWeekly;
+
+  /// No description provided for @recurMonthly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada mes'**
+  String get recurMonthly;
+
+  /// No description provided for @recurYearly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada año'**
+  String get recurYearly;
+
+  /// No description provided for @reminderLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Recordatorio'**
+  String get reminderLabel;
+
+  /// No description provided for @reminderNone.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin recordatorio'**
+  String get reminderNone;
+
+  /// No description provided for @reminderAtTime.
+  ///
+  /// In es, this message translates to:
+  /// **'A la hora'**
+  String get reminderAtTime;
+
+  /// No description provided for @reminder15m.
+  ///
+  /// In es, this message translates to:
+  /// **'15 min antes'**
+  String get reminder15m;
+
+  /// No description provided for @reminder1h.
+  ///
+  /// In es, this message translates to:
+  /// **'1 hora antes'**
+  String get reminder1h;
+
+  /// No description provided for @reminder1d.
+  ///
+  /// In es, this message translates to:
+  /// **'1 día antes'**
+  String get reminder1d;
+
+  /// No description provided for @reminderPreparedHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Los avisos llegarán cuando se activen las notificaciones.'**
+  String get reminderPreparedHint;
+
+  /// No description provided for @attendeesLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Quién va'**
+  String get attendeesLabel;
+
+  /// No description provided for @attendeesHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Si no eliges a nadie, es para todo el hogar.'**
+  String get attendeesHint;
+
+  /// No description provided for @everyone.
+  ///
+  /// In es, this message translates to:
+  /// **'Todo el hogar'**
+  String get everyone;
+
+  /// No description provided for @eventCatFamily.
+  ///
+  /// In es, this message translates to:
+  /// **'Familia'**
+  String get eventCatFamily;
+
+  /// No description provided for @eventCatSchool.
+  ///
+  /// In es, this message translates to:
+  /// **'Colegio'**
+  String get eventCatSchool;
+
+  /// No description provided for @eventCatHealth.
+  ///
+  /// In es, this message translates to:
+  /// **'Salud'**
+  String get eventCatHealth;
+
+  /// No description provided for @eventCatWork.
+  ///
+  /// In es, this message translates to:
+  /// **'Trabajo'**
+  String get eventCatWork;
+
+  /// No description provided for @eventCatHome.
+  ///
+  /// In es, this message translates to:
+  /// **'Casa'**
+  String get eventCatHome;
+
+  /// No description provided for @eventCatSocial.
+  ///
+  /// In es, this message translates to:
+  /// **'Planes'**
+  String get eventCatSocial;
+
+  /// No description provided for @eventCatOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otro'**
+  String get eventCatOther;
+
+  /// No description provided for @errorEventTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe un título'**
+  String get errorEventTitle;
+
+  /// No description provided for @errorEventEnd.
+  ///
+  /// In es, this message translates to:
+  /// **'La hora de fin debe ser posterior al inicio.'**
+  String get errorEventEnd;
+
+  /// No description provided for @deleteEvent.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar evento'**
+  String get deleteEvent;
+
+  /// No description provided for @deleteEventConfirmTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar «{title}»?'**
+  String deleteEventConfirmTitle(String title);
+
+  /// No description provided for @deleteEventMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Esta acción no se puede deshacer.'**
+  String get deleteEventMessage;
+
+  /// No description provided for @deleteEventRecurringMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Se eliminarán todas sus repeticiones.'**
+  String get deleteEventRecurringMessage;
+
+  /// No description provided for @calendarError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar el evento. Inténtalo de nuevo.'**
+  String get calendarError;
+
+  /// No description provided for @timeZoneNote.
+  ///
+  /// In es, this message translates to:
+  /// **'Horas en la zona horaria del hogar ({zone}).'**
+  String timeZoneNote(String zone);
+
+  /// No description provided for @eventCount.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Sin eventos} =1{1 evento} other{{count} eventos}}'**
+  String eventCount(int count);
+
+  /// No description provided for @daySemantics.
+  ///
+  /// In es, this message translates to:
+  /// **'{day}, {events}'**
+  String daySemantics(String day, String events);
+
+  /// No description provided for @timeRange.
+  ///
+  /// In es, this message translates to:
+  /// **'{start} – {end}'**
+  String timeRange(String start, String end);
 }
 
 class _AppLocalizationsDelegate

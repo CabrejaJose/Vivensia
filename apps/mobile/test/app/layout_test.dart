@@ -44,6 +44,7 @@ void main() {
     AppRoutes.financeBudgets,
     AppRoutes.financeRecurring,
     AppRoutes.financeBalances,
+    '/module/calendar',
     '/tasks/room/demo-bath',
     AppRoutes.cleaningHistory,
     AppRoutes.loyaltyCards,

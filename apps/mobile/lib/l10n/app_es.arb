@@ -814,5 +814,94 @@
         "type": "String"
       }
     }
+  },
+  "calendarTitle": "Agenda",
+  "calendarToday": "Hoy",
+  "calendarMonthView": "Mes",
+  "calendarWeekView": "Semana",
+  "previousWeek": "Semana anterior",
+  "nextWeek": "Semana siguiente",
+  "noEventsDay": "No hay eventos este día.",
+  "addEvent": "Nuevo evento",
+  "editEvent": "Editar evento",
+  "eventTitleLabel": "Título",
+  "allDay": "Todo el día",
+  "startLabel": "Empieza",
+  "endLabel": "Termina",
+  "locationLabel": "Lugar (opcional)",
+  "recurrenceLabel": "Se repite",
+  "recurNone": "No se repite",
+  "recurDaily": "Cada día",
+  "recurWeekly": "Cada semana",
+  "recurMonthly": "Cada mes",
+  "recurYearly": "Cada año",
+  "reminderLabel": "Recordatorio",
+  "reminderNone": "Sin recordatorio",
+  "reminderAtTime": "A la hora",
+  "reminder15m": "15 min antes",
+  "reminder1h": "1 hora antes",
+  "reminder1d": "1 día antes",
+  "reminderPreparedHint": "Los avisos llegarán cuando se activen las notificaciones.",
+  "attendeesLabel": "Quién va",
+  "attendeesHint": "Si no eliges a nadie, es para todo el hogar.",
+  "everyone": "Todo el hogar",
+  "eventCatFamily": "Familia",
+  "eventCatSchool": "Colegio",
+  "eventCatHealth": "Salud",
+  "eventCatWork": "Trabajo",
+  "eventCatHome": "Casa",
+  "eventCatSocial": "Planes",
+  "eventCatOther": "Otro",
+  "errorEventTitle": "Escribe un título",
+  "errorEventEnd": "La hora de fin debe ser posterior al inicio.",
+  "deleteEvent": "Eliminar evento",
+  "deleteEventConfirmTitle": "¿Eliminar «{title}»?",
+  "@deleteEventConfirmTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteEventMessage": "Esta acción no se puede deshacer.",
+  "deleteEventRecurringMessage": "Se eliminarán todas sus repeticiones.",
+  "calendarError": "No pudimos guardar el evento. Inténtalo de nuevo.",
+  "timeZoneNote": "Horas en la zona horaria del hogar ({zone}).",
+  "@timeZoneNote": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "eventCount": "{count, plural, =0{Sin eventos} =1{1 evento} other{{count} eventos}}",
+  "@eventCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daySemantics": "{day}, {events}",
+  "@daySemantics": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "events": {
+        "type": "String"
+      }
+    }
+  },
+  "timeRange": "{start} – {end}",
+  "@timeRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
   }
 }

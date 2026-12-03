@@ -10,6 +10,7 @@ import '../../features/auth/presentation/screens/sign_in_screen.dart';
 import '../../features/auth/presentation/screens/sign_up_screen.dart';
 import '../../features/auth/presentation/screens/splash_screen.dart';
 import '../../features/auth/presentation/screens/welcome_screen.dart';
+import '../../features/calendar/presentation/screens/calendar_screen.dart';
 import '../../features/cleaning/presentation/screens/cleaning_history_screen.dart';
 import '../../features/cleaning/presentation/screens/cleaning_screen.dart';
 import '../../features/cleaning/presentation/screens/room_screen.dart';
@@ -33,7 +34,6 @@ import '../navigation/app_module.dart';
 import '../navigation/app_shell.dart';
 import '../navigation/coming_soon_screen.dart';
 import '../navigation/more_screen.dart';
-import '../navigation/tab_placeholders.dart';
 import 'app_routes.dart';
 import 'auth_redirect.dart';
 import 'route_error_screen.dart';
@@ -203,7 +203,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            routes: [tab(AppRoutes.agenda, const AgendaTabScreen())],
+            routes: [tab(AppRoutes.agenda, const CalendarScreen())],
           ),
           StatefulShellBranch(
             routes: [tab(AppRoutes.more, const MoreScreen())],

@@ -1600,4 +1600,168 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get noCategory => 'Sin categoría';
+
+  @override
+  String get calendarTitle => 'Agenda';
+
+  @override
+  String get calendarToday => 'Hoy';
+
+  @override
+  String get calendarMonthView => 'Mes';
+
+  @override
+  String get calendarWeekView => 'Semana';
+
+  @override
+  String get previousWeek => 'Semana anterior';
+
+  @override
+  String get nextWeek => 'Semana siguiente';
+
+  @override
+  String get noEventsDay => 'No hay eventos este día.';
+
+  @override
+  String get addEvent => 'Nuevo evento';
+
+  @override
+  String get editEvent => 'Editar evento';
+
+  @override
+  String get eventTitleLabel => 'Título';
+
+  @override
+  String get allDay => 'Todo el día';
+
+  @override
+  String get startLabel => 'Empieza';
+
+  @override
+  String get endLabel => 'Termina';
+
+  @override
+  String get locationLabel => 'Lugar (opcional)';
+
+  @override
+  String get recurrenceLabel => 'Se repite';
+
+  @override
+  String get recurNone => 'No se repite';
+
+  @override
+  String get recurDaily => 'Cada día';
+
+  @override
+  String get recurWeekly => 'Cada semana';
+
+  @override
+  String get recurMonthly => 'Cada mes';
+
+  @override
+  String get recurYearly => 'Cada año';
+
+  @override
+  String get reminderLabel => 'Recordatorio';
+
+  @override
+  String get reminderNone => 'Sin recordatorio';
+
+  @override
+  String get reminderAtTime => 'A la hora';
+
+  @override
+  String get reminder15m => '15 min antes';
+
+  @override
+  String get reminder1h => '1 hora antes';
+
+  @override
+  String get reminder1d => '1 día antes';
+
+  @override
+  String get reminderPreparedHint =>
+      'Los avisos llegarán cuando se activen las notificaciones.';
+
+  @override
+  String get attendeesLabel => 'Quién va';
+
+  @override
+  String get attendeesHint => 'Si no eliges a nadie, es para todo el hogar.';
+
+  @override
+  String get everyone => 'Todo el hogar';
+
+  @override
+  String get eventCatFamily => 'Familia';
+
+  @override
+  String get eventCatSchool => 'Colegio';
+
+  @override
+  String get eventCatHealth => 'Salud';
+
+  @override
+  String get eventCatWork => 'Trabajo';
+
+  @override
+  String get eventCatHome => 'Casa';
+
+  @override
+  String get eventCatSocial => 'Planes';
+
+  @override
+  String get eventCatOther => 'Otro';
+
+  @override
+  String get errorEventTitle => 'Escribe un título';
+
+  @override
+  String get errorEventEnd => 'La hora de fin debe ser posterior al inicio.';
+
+  @override
+  String get deleteEvent => 'Eliminar evento';
+
+  @override
+  String deleteEventConfirmTitle(String title) {
+    return '¿Eliminar «$title»?';
+  }
+
+  @override
+  String get deleteEventMessage => 'Esta acción no se puede deshacer.';
+
+  @override
+  String get deleteEventRecurringMessage =>
+      'Se eliminarán todas sus repeticiones.';
+
+  @override
+  String get calendarError =>
+      'No pudimos guardar el evento. Inténtalo de nuevo.';
+
+  @override
+  String timeZoneNote(String zone) {
+    return 'Horas en la zona horaria del hogar ($zone).';
+  }
+
+  @override
+  String eventCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count eventos',
+      one: '1 evento',
+      zero: 'Sin eventos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String daySemantics(String day, String events) {
+    return '$day, $events';
+  }
+
+  @override
+  String timeRange(String start, String end) {
+    return '$start – $end';
+  }
 }

@@ -413,4 +413,23 @@ void main() {
       route: AppRoutes.financeAccounts,
     ),
   );
+  testWidgets(
+    'agenda',
+    (t) => shot(
+      t,
+      name: 'agenda_light',
+      route: AppRoutes.agenda,
+      size: const Size(390, 1300),
+    ),
+  );
+  testWidgets(
+    'agenda oscuro',
+    (t) => shot(
+      t,
+      name: 'agenda_dark',
+      route: AppRoutes.agenda,
+      mode: ThemeMode.dark,
+      size: const Size(390, 1300),
+    ),
+  );
 }

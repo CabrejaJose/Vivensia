@@ -36,7 +36,7 @@ void main() {
 
       await tester.tap(navItem('Agenda'));
       await settle(tester);
-      expect(find.text('Aquí verás los eventos del hogar'), findsOneWidget);
+      expect(find.text('Nuevo evento'), findsOneWidget);
 
       await tester.tap(navItem('Más'));
       await settle(tester);
