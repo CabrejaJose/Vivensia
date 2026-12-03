@@ -16,7 +16,8 @@ Este archivo es de lectura obligatoria para cualquier agente de IA
 
 1. Inspeccionar antes de modificar. No asumir herramientas instaladas.
 2. Presentar un plan antes de implementar.
-3. Trabajar **solo en la fase/hito autorizado**. No avanzar automáticamente.
+3. Trabajar **solo en la fase/hito autorizado**. No avanzar automáticamente,
+   salvo el modo continuo autorizado el 2026-12-03 (ver `docs/product/roadmap.md`).
 4. Tareas pequeñas y commits pequeños y descriptivos (Conventional Commits:
    `feat:`, `fix:`, `docs:`, `chore:`, `test:`, `refactor:`, `ci:`).
 5. No modificar funcionalidades fuera del alcance.

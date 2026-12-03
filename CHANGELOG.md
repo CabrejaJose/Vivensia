@@ -6,6 +6,12 @@ y versionado [SemVer](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+### Added
+- Fase 03 · Hogares: invitaciones con código de un solo uso (migración + RLS + 21 pruebas SQL),
+  crear hogar, unirse con código, hogar activo persistente, selector de hogares y pantalla
+  Mi familia (roles, invitaciones, salir y eliminar). Componente `VivAvatar`.
+- Decisión: modo continuo para generar las funciones "Próximamente" en orden.
+
 ### Fixed
 - CI: la prueba en emulador tiene límite de tiempo y un reintento ante relanzamientos de la
   actividad del emulador (antes podía quedar colgada hasta el límite del job).

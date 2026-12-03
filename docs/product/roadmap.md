@@ -7,7 +7,7 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 00 | Fundación técnica | Entorno, repositorio, arquitectura, documentación | COMPLETADO (Sprint 01, aprobado 2026-11-24) |
 | 01 | Sistema de diseño | Tokens, temas, componentes, navegación, pantallas base | PENDIENTE |
 | 02 | Autenticación | Registro, login, recuperación, perfiles | EN PROGRESO ([detalle](../sprints/phase-02-auth.md)) |
-| 03 | Hogares | Creación, integrantes, invitaciones, roles y permisos | PENDIENTE |
+| 03 | Hogares | Creación, integrantes, invitaciones, roles y permisos | EN REVISIÓN ([detalle](../sprints/phase-03-households.md)) |
 | 04 | Inicio | Dashboard personalizado | PENDIENTE |
 | 05 | Limpieza | Habitaciones, tareas, frecuencias, responsables | PENDIENTE |
 | 06 | Compras | Listas colaborativas en tiempo real | PENDIENTE |
@@ -24,6 +24,16 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 17 | Optimización | Offline avanzado, rendimiento, seguridad, accesibilidad | PENDIENTE |
 | 18 | Beta | Pruebas con usuarios y dispositivos reales | PENDIENTE |
 | 19 | Publicación | App Store, Google Play, lanzamiento | PENDIENTE |
+
+## Modo de ejecución (decisión del responsable, 2026-12-03)
+
+Las funciones que mostraban "Próximamente" se generan **en orden y sin pausas de aprobación
+entre ellas**, cada una completa (migraciones + RLS + pruebas SQL, dominio, datos, aplicación,
+pantallas y pruebas), con un reporte breve por función. Orden: Hogares (03) → Limpieza (05) →
+Compras (06) → Finanzas (07) → Calendario (08) → Recetas y menús (09) → Despensa (10) →
+Mantenimiento (11) → Documentos (12) → Gamificación / Mi familia (13) → Configuración y
+notificaciones → Asistente (15). IA, push y almacenamiento de documentos se construyen
+**preparados para conectar** los servicios externos cuando existan las cuentas y claves.
 
 Nota: el Sprint 01 cubre la Fase 00 y adelanta la base de la Fase 01
 (tokens, temas y navegación) para tener una app ejecutable.
