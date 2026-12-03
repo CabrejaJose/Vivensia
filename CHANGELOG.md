@@ -7,6 +7,10 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 04 · Inicio: panel principal conectado con los datos reales del hogar activo (limpieza,
+  compras, eventos de hoy en la zona horaria del hogar, despensa, mantenimiento, documentos e
+  integrantes) mediante puente en `app/integrations/` (ADR 0009); eliminada la insignia
+  "Próximamente" del acceso al Asistente.
 - Configuración, Notificaciones y Fase 15 · Asistente: preferencias de notificaciones por
   usuario con horario de silencio (migración + RLS + pruebas SQL, preparado para push),
   pantalla de Configuración y Asistente local sin dependencia de IA con `AssistantGateway`

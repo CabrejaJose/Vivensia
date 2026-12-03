@@ -8,7 +8,7 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 01 | Sistema de diseño | Tokens, temas, componentes, navegación, pantallas base | PENDIENTE |
 | 02 | Autenticación | Registro, login, recuperación, perfiles | EN PROGRESO ([detalle](../sprints/phase-02-auth.md)) |
 | 03 | Hogares | Creación, integrantes, invitaciones, roles y permisos | EN REVISIÓN ([detalle](../sprints/phase-03-households.md)) |
-| 04 | Inicio | Dashboard personalizado | PENDIENTE |
+| 04 | Inicio | Dashboard personalizado | EN REVISIÓN ([detalle](../sprints/phase-04-dashboard.md)) |
 | 05 | Limpieza | Habitaciones, tareas, frecuencias, responsables | EN REVISIÓN ([detalle](../sprints/phase-05-cleaning.md)) |
 | 06 | Compras | Listas colaborativas en tiempo real | EN REVISIÓN ([detalle](../sprints/phase-06-shopping.md)) |
 | 07 | Finanzas | Ingresos, gastos, presupuestos, cuentas compartidas | EN REVISIÓN ([detalle](../sprints/phase-07-finances.md)) |
