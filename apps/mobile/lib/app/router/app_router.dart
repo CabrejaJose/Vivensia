@@ -24,6 +24,8 @@ import '../../features/profile/application/profile_providers.dart';
 import '../../features/profile/domain/entities/user_profile.dart';
 import '../../features/profile/presentation/screens/onboarding_screen.dart';
 import '../../features/profile/presentation/screens/profile_screen.dart';
+import '../../features/shopping/presentation/screens/loyalty_cards_screen.dart';
+import '../../features/shopping/presentation/screens/shopping_screen.dart';
 import '../dev/design_system_showcase_screen.dart';
 import '../navigation/app_module.dart';
 import '../navigation/app_shell.dart';
@@ -159,7 +161,18 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            routes: [tab(AppRoutes.shopping, const ShoppingTabScreen())],
+            routes: [
+              GoRoute(
+                path: AppRoutes.shopping,
+                builder: (context, state) => const ShoppingScreen(),
+                routes: [
+                  GoRoute(
+                    path: 'cards',
+                    builder: (context, state) => const LoyaltyCardsScreen(),
+                  ),
+                ],
+              ),
+            ],
           ),
           StatefulShellBranch(
             routes: [tab(AppRoutes.agenda, const AgendaTabScreen())],

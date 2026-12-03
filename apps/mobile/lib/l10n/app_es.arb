@@ -506,5 +506,94 @@
         "type": "int"
       }
     }
+  },
+  "shoppingTitle": "Compras",
+  "shoppingPending": "{count, plural, =0{Nada pendiente} =1{1 producto pendiente} other{{count} productos pendientes}}",
+  "shoppingEstimate": "Estimado: {amount}",
+  "shoppingEstimateUnknown": "Añade precios para estimar el coste",
+  "shoppingAddHint": "Añadir producto…",
+  "shoppingAddAction": "Añadir producto",
+  "shoppingFrequent": "Frecuentes",
+  "shoppingInCart": "En el carrito ({count})",
+  "shoppingClearChecked": "Quitar comprados",
+  "shoppingEmptyTitle": "Tu lista está vacía",
+  "shoppingEmptyMessage": "Añade lo que necesitas. Todo el hogar verá los cambios al instante.",
+  "shoppingNoListTitle": "Crea tu primera lista",
+  "shoppingNoListMessage": "Por ejemplo, Supermercado o Farmacia.",
+  "newList": "Nueva lista",
+  "renameList": "Renombrar lista",
+  "deleteList": "Eliminar lista",
+  "deleteListConfirmTitle": "¿Eliminar «{name}»?",
+  "deleteListConfirmMessage": "Se borrarán todos sus productos.",
+  "listNameLabel": "Nombre de la lista",
+  "listNameDefault": "Supermercado",
+  "listOptions": "Opciones de la lista",
+  "editItem": "Editar producto",
+  "deleteItem": "Eliminar producto",
+  "itemNameLabel": "Producto",
+  "itemQuantityLabel": "Cantidad",
+  "itemUnitLabel": "Unidad",
+  "itemPriceLabel": "Precio estimado ({currency})",
+  "itemNoteLabel": "Nota",
+  "itemAisleLabel": "Pasillo",
+  "errorPriceInvalid": "Escribe un importe válido",
+  "errorQuantityInvalid": "Escribe una cantidad mayor que 0",
+  "checkItem": "Marcar como comprado",
+  "uncheckItem": "Devolver a la lista",
+  "shoppingError": "No pudimos guardar el cambio. Inténtalo de nuevo.",
+  "loyaltyCards": "Tarjetas de fidelidad",
+  "loyaltyEmpty": "Guarda aquí las tarjetas de tus tiendas para tenerlas a mano.",
+  "addLoyaltyCard": "Añadir tarjeta",
+  "storeLabel": "Tienda",
+  "cardNumberLabel": "Número de tarjeta",
+  "holderLabel": "Titular (opcional)",
+  "cardCopied": "Número copiado",
+  "deleteCard": "Eliminar tarjeta",
+  "aisleProduce": "Frutas y verduras",
+  "aisleBakery": "Panadería",
+  "aisleDairy": "Lácteos y huevos",
+  "aisleMeat": "Carnes y pescados",
+  "aislePantry": "Despensa",
+  "aisleFrozen": "Congelados",
+  "aisleDrinks": "Bebidas",
+  "aisleCleaning": "Limpieza",
+  "aislePersonal": "Cuidado personal",
+  "aisleBaby": "Bebé",
+  "aislePets": "Mascotas",
+  "aisleOther": "Otros",
+  "@shoppingPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@shoppingEstimate": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@shoppingInCart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@deleteListConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@itemPriceLabel": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
   }
 }

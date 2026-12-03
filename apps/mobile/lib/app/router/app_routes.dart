@@ -6,6 +6,7 @@ abstract final class AppRoutes {
   static const cleaningHistory = '/tasks/history';
   static String cleaningRoom(String id) => '/tasks/room/$id';
   static const shopping = '/shopping';
+  static const loyaltyCards = '/shopping/cards';
   static const agenda = '/agenda';
   static const more = '/more';
 

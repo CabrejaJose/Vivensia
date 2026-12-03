@@ -2011,6 +2011,330 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'{count, plural, =0{Sin tareas} =1{1 tarea} other{{count} tareas}}'**
   String roomTaskCount(int count);
+
+  /// No description provided for @shoppingTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Compras'**
+  String get shoppingTitle;
+
+  /// No description provided for @shoppingPending.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Nada pendiente} =1{1 producto pendiente} other{{count} productos pendientes}}'**
+  String shoppingPending(int count);
+
+  /// No description provided for @shoppingEstimate.
+  ///
+  /// In es, this message translates to:
+  /// **'Estimado: {amount}'**
+  String shoppingEstimate(String amount);
+
+  /// No description provided for @shoppingEstimateUnknown.
+  ///
+  /// In es, this message translates to:
+  /// **'Añade precios para estimar el coste'**
+  String get shoppingEstimateUnknown;
+
+  /// No description provided for @shoppingAddHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir producto…'**
+  String get shoppingAddHint;
+
+  /// No description provided for @shoppingAddAction.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir producto'**
+  String get shoppingAddAction;
+
+  /// No description provided for @shoppingFrequent.
+  ///
+  /// In es, this message translates to:
+  /// **'Frecuentes'**
+  String get shoppingFrequent;
+
+  /// No description provided for @shoppingInCart.
+  ///
+  /// In es, this message translates to:
+  /// **'En el carrito ({count})'**
+  String shoppingInCart(int count);
+
+  /// No description provided for @shoppingClearChecked.
+  ///
+  /// In es, this message translates to:
+  /// **'Quitar comprados'**
+  String get shoppingClearChecked;
+
+  /// No description provided for @shoppingEmptyTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu lista está vacía'**
+  String get shoppingEmptyTitle;
+
+  /// No description provided for @shoppingEmptyMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Añade lo que necesitas. Todo el hogar verá los cambios al instante.'**
+  String get shoppingEmptyMessage;
+
+  /// No description provided for @shoppingNoListTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Crea tu primera lista'**
+  String get shoppingNoListTitle;
+
+  /// No description provided for @shoppingNoListMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Por ejemplo, Supermercado o Farmacia.'**
+  String get shoppingNoListMessage;
+
+  /// No description provided for @newList.
+  ///
+  /// In es, this message translates to:
+  /// **'Nueva lista'**
+  String get newList;
+
+  /// No description provided for @renameList.
+  ///
+  /// In es, this message translates to:
+  /// **'Renombrar lista'**
+  String get renameList;
+
+  /// No description provided for @deleteList.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar lista'**
+  String get deleteList;
+
+  /// No description provided for @deleteListConfirmTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar «{name}»?'**
+  String deleteListConfirmTitle(String name);
+
+  /// No description provided for @deleteListConfirmMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Se borrarán todos sus productos.'**
+  String get deleteListConfirmMessage;
+
+  /// No description provided for @listNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nombre de la lista'**
+  String get listNameLabel;
+
+  /// No description provided for @listNameDefault.
+  ///
+  /// In es, this message translates to:
+  /// **'Supermercado'**
+  String get listNameDefault;
+
+  /// No description provided for @listOptions.
+  ///
+  /// In es, this message translates to:
+  /// **'Opciones de la lista'**
+  String get listOptions;
+
+  /// No description provided for @editItem.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar producto'**
+  String get editItem;
+
+  /// No description provided for @deleteItem.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar producto'**
+  String get deleteItem;
+
+  /// No description provided for @itemNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Producto'**
+  String get itemNameLabel;
+
+  /// No description provided for @itemQuantityLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Cantidad'**
+  String get itemQuantityLabel;
+
+  /// No description provided for @itemUnitLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Unidad'**
+  String get itemUnitLabel;
+
+  /// No description provided for @itemPriceLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Precio estimado ({currency})'**
+  String itemPriceLabel(String currency);
+
+  /// No description provided for @itemNoteLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nota'**
+  String get itemNoteLabel;
+
+  /// No description provided for @itemAisleLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Pasillo'**
+  String get itemAisleLabel;
+
+  /// No description provided for @errorPriceInvalid.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe un importe válido'**
+  String get errorPriceInvalid;
+
+  /// No description provided for @errorQuantityInvalid.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe una cantidad mayor que 0'**
+  String get errorQuantityInvalid;
+
+  /// No description provided for @checkItem.
+  ///
+  /// In es, this message translates to:
+  /// **'Marcar como comprado'**
+  String get checkItem;
+
+  /// No description provided for @uncheckItem.
+  ///
+  /// In es, this message translates to:
+  /// **'Devolver a la lista'**
+  String get uncheckItem;
+
+  /// No description provided for @shoppingError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
+  String get shoppingError;
+
+  /// No description provided for @loyaltyCards.
+  ///
+  /// In es, this message translates to:
+  /// **'Tarjetas de fidelidad'**
+  String get loyaltyCards;
+
+  /// No description provided for @loyaltyEmpty.
+  ///
+  /// In es, this message translates to:
+  /// **'Guarda aquí las tarjetas de tus tiendas para tenerlas a mano.'**
+  String get loyaltyEmpty;
+
+  /// No description provided for @addLoyaltyCard.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir tarjeta'**
+  String get addLoyaltyCard;
+
+  /// No description provided for @storeLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Tienda'**
+  String get storeLabel;
+
+  /// No description provided for @cardNumberLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Número de tarjeta'**
+  String get cardNumberLabel;
+
+  /// No description provided for @holderLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Titular (opcional)'**
+  String get holderLabel;
+
+  /// No description provided for @cardCopied.
+  ///
+  /// In es, this message translates to:
+  /// **'Número copiado'**
+  String get cardCopied;
+
+  /// No description provided for @deleteCard.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar tarjeta'**
+  String get deleteCard;
+
+  /// No description provided for @aisleProduce.
+  ///
+  /// In es, this message translates to:
+  /// **'Frutas y verduras'**
+  String get aisleProduce;
+
+  /// No description provided for @aisleBakery.
+  ///
+  /// In es, this message translates to:
+  /// **'Panadería'**
+  String get aisleBakery;
+
+  /// No description provided for @aisleDairy.
+  ///
+  /// In es, this message translates to:
+  /// **'Lácteos y huevos'**
+  String get aisleDairy;
+
+  /// No description provided for @aisleMeat.
+  ///
+  /// In es, this message translates to:
+  /// **'Carnes y pescados'**
+  String get aisleMeat;
+
+  /// No description provided for @aislePantry.
+  ///
+  /// In es, this message translates to:
+  /// **'Despensa'**
+  String get aislePantry;
+
+  /// No description provided for @aisleFrozen.
+  ///
+  /// In es, this message translates to:
+  /// **'Congelados'**
+  String get aisleFrozen;
+
+  /// No description provided for @aisleDrinks.
+  ///
+  /// In es, this message translates to:
+  /// **'Bebidas'**
+  String get aisleDrinks;
+
+  /// No description provided for @aisleCleaning.
+  ///
+  /// In es, this message translates to:
+  /// **'Limpieza'**
+  String get aisleCleaning;
+
+  /// No description provided for @aislePersonal.
+  ///
+  /// In es, this message translates to:
+  /// **'Cuidado personal'**
+  String get aislePersonal;
+
+  /// No description provided for @aisleBaby.
+  ///
+  /// In es, this message translates to:
+  /// **'Bebé'**
+  String get aisleBaby;
+
+  /// No description provided for @aislePets.
+  ///
+  /// In es, this message translates to:
+  /// **'Mascotas'**
+  String get aislePets;
+
+  /// No description provided for @aisleOther.
+  ///
+  /// In es, this message translates to:
+  /// **'Otros'**
+  String get aisleOther;
 }
 
 class _AppLocalizationsDelegate

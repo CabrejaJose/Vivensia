@@ -14,6 +14,8 @@ import '../features/households/application/household_providers.dart';
 import '../features/households/data/repositories/supabase_household_repository.dart';
 import '../features/profile/application/profile_providers.dart';
 import '../features/profile/data/repositories/supabase_profile_repository.dart';
+import '../features/shopping/application/shopping_providers.dart';
+import '../features/shopping/data/repositories/supabase_shopping_repository.dart';
 import 'app.dart';
 import 'config/app_config.dart';
 
@@ -65,6 +67,9 @@ Future<void> bootstrap() async {
           ),
           cleaningRepositoryProvider.overrideWithValue(
             SupabaseCleaningRepository(supabase),
+          ),
+          shoppingRepositoryProvider.overrideWithValue(
+            SupabaseShoppingRepository(supabase),
           ),
         ],
       ],

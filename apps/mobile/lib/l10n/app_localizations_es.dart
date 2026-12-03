@@ -1093,4 +1093,186 @@ class AppLocalizationsEs extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get shoppingTitle => 'Compras';
+
+  @override
+  String shoppingPending(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count productos pendientes',
+      one: '1 producto pendiente',
+      zero: 'Nada pendiente',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String shoppingEstimate(String amount) {
+    return 'Estimado: $amount';
+  }
+
+  @override
+  String get shoppingEstimateUnknown => 'Añade precios para estimar el coste';
+
+  @override
+  String get shoppingAddHint => 'Añadir producto…';
+
+  @override
+  String get shoppingAddAction => 'Añadir producto';
+
+  @override
+  String get shoppingFrequent => 'Frecuentes';
+
+  @override
+  String shoppingInCart(int count) {
+    return 'En el carrito ($count)';
+  }
+
+  @override
+  String get shoppingClearChecked => 'Quitar comprados';
+
+  @override
+  String get shoppingEmptyTitle => 'Tu lista está vacía';
+
+  @override
+  String get shoppingEmptyMessage =>
+      'Añade lo que necesitas. Todo el hogar verá los cambios al instante.';
+
+  @override
+  String get shoppingNoListTitle => 'Crea tu primera lista';
+
+  @override
+  String get shoppingNoListMessage => 'Por ejemplo, Supermercado o Farmacia.';
+
+  @override
+  String get newList => 'Nueva lista';
+
+  @override
+  String get renameList => 'Renombrar lista';
+
+  @override
+  String get deleteList => 'Eliminar lista';
+
+  @override
+  String deleteListConfirmTitle(String name) {
+    return '¿Eliminar «$name»?';
+  }
+
+  @override
+  String get deleteListConfirmMessage => 'Se borrarán todos sus productos.';
+
+  @override
+  String get listNameLabel => 'Nombre de la lista';
+
+  @override
+  String get listNameDefault => 'Supermercado';
+
+  @override
+  String get listOptions => 'Opciones de la lista';
+
+  @override
+  String get editItem => 'Editar producto';
+
+  @override
+  String get deleteItem => 'Eliminar producto';
+
+  @override
+  String get itemNameLabel => 'Producto';
+
+  @override
+  String get itemQuantityLabel => 'Cantidad';
+
+  @override
+  String get itemUnitLabel => 'Unidad';
+
+  @override
+  String itemPriceLabel(String currency) {
+    return 'Precio estimado ($currency)';
+  }
+
+  @override
+  String get itemNoteLabel => 'Nota';
+
+  @override
+  String get itemAisleLabel => 'Pasillo';
+
+  @override
+  String get errorPriceInvalid => 'Escribe un importe válido';
+
+  @override
+  String get errorQuantityInvalid => 'Escribe una cantidad mayor que 0';
+
+  @override
+  String get checkItem => 'Marcar como comprado';
+
+  @override
+  String get uncheckItem => 'Devolver a la lista';
+
+  @override
+  String get shoppingError =>
+      'No pudimos guardar el cambio. Inténtalo de nuevo.';
+
+  @override
+  String get loyaltyCards => 'Tarjetas de fidelidad';
+
+  @override
+  String get loyaltyEmpty =>
+      'Guarda aquí las tarjetas de tus tiendas para tenerlas a mano.';
+
+  @override
+  String get addLoyaltyCard => 'Añadir tarjeta';
+
+  @override
+  String get storeLabel => 'Tienda';
+
+  @override
+  String get cardNumberLabel => 'Número de tarjeta';
+
+  @override
+  String get holderLabel => 'Titular (opcional)';
+
+  @override
+  String get cardCopied => 'Número copiado';
+
+  @override
+  String get deleteCard => 'Eliminar tarjeta';
+
+  @override
+  String get aisleProduce => 'Frutas y verduras';
+
+  @override
+  String get aisleBakery => 'Panadería';
+
+  @override
+  String get aisleDairy => 'Lácteos y huevos';
+
+  @override
+  String get aisleMeat => 'Carnes y pescados';
+
+  @override
+  String get aislePantry => 'Despensa';
+
+  @override
+  String get aisleFrozen => 'Congelados';
+
+  @override
+  String get aisleDrinks => 'Bebidas';
+
+  @override
+  String get aisleCleaning => 'Limpieza';
+
+  @override
+  String get aislePersonal => 'Cuidado personal';
+
+  @override
+  String get aisleBaby => 'Bebé';
+
+  @override
+  String get aislePets => 'Mascotas';
+
+  @override
+  String get aisleOther => 'Otros';
 }

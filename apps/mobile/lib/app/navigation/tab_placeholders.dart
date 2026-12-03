@@ -33,20 +33,6 @@ class _TabPlaceholder extends StatelessWidget {
   }
 }
 
-class ShoppingTabScreen extends StatelessWidget {
-  const ShoppingTabScreen({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    return _TabPlaceholder(
-      title: l10n.navShopping,
-      message: l10n.shoppingPlaceholderTitle,
-      icon: LucideIcons.shoppingCart,
-    );
-  }
-}
-
 class AgendaTabScreen extends StatelessWidget {
   const AgendaTabScreen({super.key});
 

@@ -1093,4 +1093,185 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get shoppingTitle => 'Shopping';
+
+  @override
+  String shoppingPending(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items pending',
+      one: '1 item pending',
+      zero: 'Nothing pending',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String shoppingEstimate(String amount) {
+    return 'Estimated: $amount';
+  }
+
+  @override
+  String get shoppingEstimateUnknown => 'Add prices to estimate the cost';
+
+  @override
+  String get shoppingAddHint => 'Add an item…';
+
+  @override
+  String get shoppingAddAction => 'Add item';
+
+  @override
+  String get shoppingFrequent => 'Frequent';
+
+  @override
+  String shoppingInCart(int count) {
+    return 'In the cart ($count)';
+  }
+
+  @override
+  String get shoppingClearChecked => 'Remove bought items';
+
+  @override
+  String get shoppingEmptyTitle => 'Your list is empty';
+
+  @override
+  String get shoppingEmptyMessage =>
+      'Add what you need. Everyone at home sees changes instantly.';
+
+  @override
+  String get shoppingNoListTitle => 'Create your first list';
+
+  @override
+  String get shoppingNoListMessage => 'For example, Supermarket or Pharmacy.';
+
+  @override
+  String get newList => 'New list';
+
+  @override
+  String get renameList => 'Rename list';
+
+  @override
+  String get deleteList => 'Delete list';
+
+  @override
+  String deleteListConfirmTitle(String name) {
+    return 'Delete “$name”?';
+  }
+
+  @override
+  String get deleteListConfirmMessage => 'All its items will be deleted.';
+
+  @override
+  String get listNameLabel => 'List name';
+
+  @override
+  String get listNameDefault => 'Supermarket';
+
+  @override
+  String get listOptions => 'List options';
+
+  @override
+  String get editItem => 'Edit item';
+
+  @override
+  String get deleteItem => 'Delete item';
+
+  @override
+  String get itemNameLabel => 'Item';
+
+  @override
+  String get itemQuantityLabel => 'Quantity';
+
+  @override
+  String get itemUnitLabel => 'Unit';
+
+  @override
+  String itemPriceLabel(String currency) {
+    return 'Estimated price ($currency)';
+  }
+
+  @override
+  String get itemNoteLabel => 'Note';
+
+  @override
+  String get itemAisleLabel => 'Aisle';
+
+  @override
+  String get errorPriceInvalid => 'Enter a valid amount';
+
+  @override
+  String get errorQuantityInvalid => 'Enter a quantity above 0';
+
+  @override
+  String get checkItem => 'Mark as bought';
+
+  @override
+  String get uncheckItem => 'Move back to list';
+
+  @override
+  String get shoppingError => 'We couldn\'t save the change. Please try again.';
+
+  @override
+  String get loyaltyCards => 'Loyalty cards';
+
+  @override
+  String get loyaltyEmpty =>
+      'Keep your store cards here so they\'re always at hand.';
+
+  @override
+  String get addLoyaltyCard => 'Add card';
+
+  @override
+  String get storeLabel => 'Store';
+
+  @override
+  String get cardNumberLabel => 'Card number';
+
+  @override
+  String get holderLabel => 'Holder (optional)';
+
+  @override
+  String get cardCopied => 'Number copied';
+
+  @override
+  String get deleteCard => 'Delete card';
+
+  @override
+  String get aisleProduce => 'Produce';
+
+  @override
+  String get aisleBakery => 'Bakery';
+
+  @override
+  String get aisleDairy => 'Dairy & eggs';
+
+  @override
+  String get aisleMeat => 'Meat & fish';
+
+  @override
+  String get aislePantry => 'Pantry';
+
+  @override
+  String get aisleFrozen => 'Frozen';
+
+  @override
+  String get aisleDrinks => 'Drinks';
+
+  @override
+  String get aisleCleaning => 'Cleaning';
+
+  @override
+  String get aislePersonal => 'Personal care';
+
+  @override
+  String get aisleBaby => 'Baby';
+
+  @override
+  String get aislePets => 'Pets';
+
+  @override
+  String get aisleOther => 'Other';
 }
