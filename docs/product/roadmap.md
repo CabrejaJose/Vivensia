@@ -17,7 +17,7 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 10 | Despensa | Inventario, cantidades, caducidad, movimientos | EN REVISIÓN ([detalle](../sprints/phase-09-10-recipes-pantry.md)) |
 | 11 | Mantenimiento | Activos, revisiones, garantías | EN REVISIÓN ([detalle](../sprints/phase-11-maintenance.md)) |
 | 12 | Documentos | Almacenamiento privado/compartido (requiere modelo de amenazas) | EN REVISIÓN ([detalle](../sprints/phase-12-documents.md)) |
-| 13 | Gamificación | Puntos, logros, mascota, carga doméstica | PENDIENTE |
+| 13 | Gamificación | Puntos, logros, mascota, carga doméstica | EN REVISIÓN ([detalle](../sprints/phase-13-gamification.md)) |
 | 14 | Automatizaciones | Conexión entre módulos | PENDIENTE |
 | 15 | IA | Asistente, voz, OCR, sugerencias | PENDIENTE |
 | 16 | Monetización | Planes, suscripciones, entitlements | PENDIENTE |

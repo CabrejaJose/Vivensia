@@ -7,6 +7,9 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 13 · Gamificación / Mi familia: planta colaborativa del hogar con meta semanal, reparto
+  de carga doméstica entre integrantes, racha, logros y registro de puntos con deshacer desde
+  *Mi familia*. Migración + RLS + pruebas SQL.
 - Fase 12 · Documentos: documentos compartidos y privados del hogar con modelo de amenazas y
   ADR 0010, control de caducidades, búsqueda/filtros y metadatos de adjuntos preparados para
   bucket privado (lista blanca MIME, máx. 20 MB). Migración + RLS estricto + pruebas SQL.
