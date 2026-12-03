@@ -7,6 +7,12 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 05 · Limpieza: habitaciones, tareas recurrentes con indicador de necesidad, responsable y
+  rotación circular, completar con deshacer (idempotente) e historial. Migración + RLS + 22
+  pruebas SQL. Pestaña Tareas real.
+
+### Fixed
+- `VivProgressBar` ya no desborda con texto grande; botón flotante con estilo del sistema.
 - Fase 03 · Hogares: invitaciones con código de un solo uso (migración + RLS + 21 pruebas SQL),
   crear hogar, unirse con código, hogar activo persistente, selector de hogares y pantalla
   Mi familia (roles, invitaciones, salir y eliminar). Componente `VivAvatar`.

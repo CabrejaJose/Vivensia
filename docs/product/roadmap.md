@@ -9,7 +9,7 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 02 | Autenticación | Registro, login, recuperación, perfiles | EN PROGRESO ([detalle](../sprints/phase-02-auth.md)) |
 | 03 | Hogares | Creación, integrantes, invitaciones, roles y permisos | EN REVISIÓN ([detalle](../sprints/phase-03-households.md)) |
 | 04 | Inicio | Dashboard personalizado | PENDIENTE |
-| 05 | Limpieza | Habitaciones, tareas, frecuencias, responsables | PENDIENTE |
+| 05 | Limpieza | Habitaciones, tareas, frecuencias, responsables | EN REVISIÓN ([detalle](../sprints/phase-05-cleaning.md)) |
 | 06 | Compras | Listas colaborativas en tiempo real | PENDIENTE |
 | 07 | Finanzas | Ingresos, gastos, presupuestos, cuentas compartidas | PENDIENTE |
 | 08 | Calendario | Eventos, recordatorios, calendarios familiares | PENDIENTE |
