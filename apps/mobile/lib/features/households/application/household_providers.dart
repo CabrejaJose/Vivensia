@@ -63,6 +63,13 @@ final householdMembersProvider =
       retry: (retryCount, error) => null,
     );
 
+/// Integrantes del hogar activo (vacío si no hay hogar).
+final activeMembersProvider = Provider<List<HouseholdMember>>((ref) {
+  final household = ref.watch(activeHouseholdProvider);
+  if (household == null) return const [];
+  return ref.watch(householdMembersProvider(household.id)).value ?? const [];
+});
+
 final householdInvitationsProvider =
     FutureProvider.family<List<HouseholdInvitation>, String>(
       (ref, householdId) =>

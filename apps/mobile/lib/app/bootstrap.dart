@@ -8,6 +8,8 @@ import '../core/storage/key_value_store.dart';
 import '../core/utils/device_defaults.dart';
 import '../features/auth/application/auth_providers.dart';
 import '../features/auth/data/repositories/supabase_auth_repository.dart';
+import '../features/cleaning/application/cleaning_providers.dart';
+import '../features/cleaning/data/repositories/supabase_cleaning_repository.dart';
 import '../features/households/application/household_providers.dart';
 import '../features/households/data/repositories/supabase_household_repository.dart';
 import '../features/profile/application/profile_providers.dart';
@@ -60,6 +62,9 @@ Future<void> bootstrap() async {
           ),
           householdRepositoryProvider.overrideWithValue(
             SupabaseHouseholdRepository(supabase),
+          ),
+          cleaningRepositoryProvider.overrideWithValue(
+            SupabaseCleaningRepository(supabase),
           ),
         ],
       ],

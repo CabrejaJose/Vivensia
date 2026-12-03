@@ -30,15 +30,19 @@ class VivProgressBar extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             if (label != null || valueLabel != null) ...[
-              Row(
+              // Etiqueta a la izquierda y valor a la derecha; con texto grande
+              // el valor pasa a la línea siguiente en lugar de desbordar.
+              Wrap(
+                alignment: WrapAlignment.spaceBetween,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                spacing: VivSpacing.sm,
+                runSpacing: VivSpacing.xs,
                 children: [
                   if (label != null)
-                    Expanded(
-                      child: Text(
-                        label!,
-                        style: text.labelMedium?.copyWith(
-                          color: viv.textSecondary,
-                        ),
+                    Text(
+                      label!,
+                      style: text.labelMedium?.copyWith(
+                        color: viv.textSecondary,
                       ),
                     ),
                   if (valueLabel != null)

@@ -10,6 +10,9 @@ import '../../features/auth/presentation/screens/sign_in_screen.dart';
 import '../../features/auth/presentation/screens/sign_up_screen.dart';
 import '../../features/auth/presentation/screens/splash_screen.dart';
 import '../../features/auth/presentation/screens/welcome_screen.dart';
+import '../../features/cleaning/presentation/screens/cleaning_history_screen.dart';
+import '../../features/cleaning/presentation/screens/cleaning_screen.dart';
+import '../../features/cleaning/presentation/screens/room_screen.dart';
 import '../../features/dashboard/presentation/screens/dashboard_screen.dart';
 import '../../features/households/application/household_providers.dart';
 import '../../features/households/domain/entities/household.dart';
@@ -137,7 +140,23 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [tab(AppRoutes.home, const DashboardScreen())],
           ),
           StatefulShellBranch(
-            routes: [tab(AppRoutes.tasks, const TasksTabScreen())],
+            routes: [
+              GoRoute(
+                path: AppRoutes.tasks,
+                builder: (context, state) => const CleaningScreen(),
+                routes: [
+                  GoRoute(
+                    path: 'history',
+                    builder: (context, state) => const CleaningHistoryScreen(),
+                  ),
+                  GoRoute(
+                    path: 'room/:roomId',
+                    builder: (context, state) =>
+                        RoomScreen(roomId: state.pathParameters['roomId']!),
+                  ),
+                ],
+              ),
+            ],
           ),
           StatefulShellBranch(
             routes: [tab(AppRoutes.shopping, const ShoppingTabScreen())],

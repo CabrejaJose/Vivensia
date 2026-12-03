@@ -1639,6 +1639,378 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Tú'**
   String get memberYou;
+
+  /// No description provided for @cleaningTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Tareas'**
+  String get cleaningTitle;
+
+  /// No description provided for @cleaningSummaryTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Limpieza del hogar'**
+  String get cleaningSummaryTitle;
+
+  /// No description provided for @cleaningPercent.
+  ///
+  /// In es, this message translates to:
+  /// **'{percent} % en orden'**
+  String cleaningPercent(int percent);
+
+  /// No description provided for @cleaningDueToday.
+  ///
+  /// In es, this message translates to:
+  /// **'Para hoy'**
+  String get cleaningDueToday;
+
+  /// No description provided for @cleaningUpcoming.
+  ///
+  /// In es, this message translates to:
+  /// **'Próximas'**
+  String get cleaningUpcoming;
+
+  /// No description provided for @cleaningRooms.
+  ///
+  /// In es, this message translates to:
+  /// **'Habitaciones'**
+  String get cleaningRooms;
+
+  /// No description provided for @cleaningAllDone.
+  ///
+  /// In es, this message translates to:
+  /// **'Todo al día. ¡Buen trabajo!'**
+  String get cleaningAllDone;
+
+  /// No description provided for @cleaningEmptyTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Empieza por una habitación'**
+  String get cleaningEmptyTitle;
+
+  /// No description provided for @cleaningEmptyMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Crea las habitaciones de tu hogar y añade tareas con la frecuencia que necesiten.'**
+  String get cleaningEmptyMessage;
+
+  /// No description provided for @addRoom.
+  ///
+  /// In es, this message translates to:
+  /// **'Nueva habitación'**
+  String get addRoom;
+
+  /// No description provided for @addTask.
+  ///
+  /// In es, this message translates to:
+  /// **'Nueva tarea'**
+  String get addTask;
+
+  /// No description provided for @add.
+  ///
+  /// In es, this message translates to:
+  /// **'Añadir'**
+  String get add;
+
+  /// No description provided for @editRoom.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar habitación'**
+  String get editRoom;
+
+  /// No description provided for @deleteRoom.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar habitación'**
+  String get deleteRoom;
+
+  /// No description provided for @deleteRoomConfirmTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'¿Eliminar {name}?'**
+  String deleteRoomConfirmTitle(String name);
+
+  /// No description provided for @deleteRoomConfirmMessage.
+  ///
+  /// In es, this message translates to:
+  /// **'Se borrarán también sus tareas y su historial.'**
+  String get deleteRoomConfirmMessage;
+
+  /// No description provided for @roomNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Nombre de la habitación'**
+  String get roomNameLabel;
+
+  /// No description provided for @roomIconLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Tipo'**
+  String get roomIconLabel;
+
+  /// No description provided for @editTask.
+  ///
+  /// In es, this message translates to:
+  /// **'Editar tarea'**
+  String get editTask;
+
+  /// No description provided for @deleteTask.
+  ///
+  /// In es, this message translates to:
+  /// **'Eliminar tarea'**
+  String get deleteTask;
+
+  /// No description provided for @taskNameLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Tarea'**
+  String get taskNameLabel;
+
+  /// No description provided for @taskNameHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Aspirar la alfombra'**
+  String get taskNameHint;
+
+  /// No description provided for @taskRoomLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Habitación'**
+  String get taskRoomLabel;
+
+  /// No description provided for @taskFrequencyLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Frecuencia'**
+  String get taskFrequencyLabel;
+
+  /// No description provided for @taskEffortLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Esfuerzo'**
+  String get taskEffortLabel;
+
+  /// No description provided for @effortLight.
+  ///
+  /// In es, this message translates to:
+  /// **'Ligero'**
+  String get effortLight;
+
+  /// No description provided for @effortMedium.
+  ///
+  /// In es, this message translates to:
+  /// **'Medio'**
+  String get effortMedium;
+
+  /// No description provided for @effortHeavy.
+  ///
+  /// In es, this message translates to:
+  /// **'Pesado'**
+  String get effortHeavy;
+
+  /// No description provided for @taskAssigneeLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Responsable'**
+  String get taskAssigneeLabel;
+
+  /// No description provided for @assigneeNobody.
+  ///
+  /// In es, this message translates to:
+  /// **'Cualquiera'**
+  String get assigneeNobody;
+
+  /// No description provided for @taskRotateLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Rotar entre integrantes'**
+  String get taskRotateLabel;
+
+  /// No description provided for @taskRotateHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Al completarla pasa a la siguiente persona.'**
+  String get taskRotateHint;
+
+  /// No description provided for @errorNameRequired2.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe un nombre'**
+  String get errorNameRequired2;
+
+  /// No description provided for @frequencyDaily.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada día'**
+  String get frequencyDaily;
+
+  /// No description provided for @frequencyWeekly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada semana'**
+  String get frequencyWeekly;
+
+  /// No description provided for @frequencyBiweekly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada 2 semanas'**
+  String get frequencyBiweekly;
+
+  /// No description provided for @frequencyMonthly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada mes'**
+  String get frequencyMonthly;
+
+  /// No description provided for @frequencyQuarterly.
+  ///
+  /// In es, this message translates to:
+  /// **'Cada 3 meses'**
+  String get frequencyQuarterly;
+
+  /// No description provided for @frequencyEveryDays.
+  ///
+  /// In es, this message translates to:
+  /// **'{days, plural, =1{Cada día} other{Cada {days} días}}'**
+  String frequencyEveryDays(int days);
+
+  /// No description provided for @levelFresh.
+  ///
+  /// In es, this message translates to:
+  /// **'Al día'**
+  String get levelFresh;
+
+  /// No description provided for @levelSoon.
+  ///
+  /// In es, this message translates to:
+  /// **'Pronto'**
+  String get levelSoon;
+
+  /// No description provided for @levelDue.
+  ///
+  /// In es, this message translates to:
+  /// **'Toca hoy'**
+  String get levelDue;
+
+  /// No description provided for @levelOverdue.
+  ///
+  /// In es, this message translates to:
+  /// **'Atrasada'**
+  String get levelOverdue;
+
+  /// No description provided for @completeTask.
+  ///
+  /// In es, this message translates to:
+  /// **'Marcar como hecha'**
+  String get completeTask;
+
+  /// No description provided for @taskCompleted.
+  ///
+  /// In es, this message translates to:
+  /// **'«{name}» hecha'**
+  String taskCompleted(String name);
+
+  /// No description provided for @undo.
+  ///
+  /// In es, this message translates to:
+  /// **'Deshacer'**
+  String get undo;
+
+  /// No description provided for @cleaningHistory.
+  ///
+  /// In es, this message translates to:
+  /// **'Historial'**
+  String get cleaningHistory;
+
+  /// No description provided for @historyEmpty.
+  ///
+  /// In es, this message translates to:
+  /// **'Aún no hay tareas completadas.'**
+  String get historyEmpty;
+
+  /// No description provided for @completedBy.
+  ///
+  /// In es, this message translates to:
+  /// **'{name} · {date}'**
+  String completedBy(String name, String date);
+
+  /// No description provided for @cleaningError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
+  String get cleaningError;
+
+  /// No description provided for @roomKitchenType.
+  ///
+  /// In es, this message translates to:
+  /// **'Cocina'**
+  String get roomKitchenType;
+
+  /// No description provided for @roomBathroomType.
+  ///
+  /// In es, this message translates to:
+  /// **'Baño'**
+  String get roomBathroomType;
+
+  /// No description provided for @roomLivingType.
+  ///
+  /// In es, this message translates to:
+  /// **'Sala'**
+  String get roomLivingType;
+
+  /// No description provided for @roomBedroomType.
+  ///
+  /// In es, this message translates to:
+  /// **'Dormitorio'**
+  String get roomBedroomType;
+
+  /// No description provided for @roomLaundryType.
+  ///
+  /// In es, this message translates to:
+  /// **'Lavandería'**
+  String get roomLaundryType;
+
+  /// No description provided for @roomGardenType.
+  ///
+  /// In es, this message translates to:
+  /// **'Jardín'**
+  String get roomGardenType;
+
+  /// No description provided for @roomOfficeType.
+  ///
+  /// In es, this message translates to:
+  /// **'Oficina'**
+  String get roomOfficeType;
+
+  /// No description provided for @roomGarageType.
+  ///
+  /// In es, this message translates to:
+  /// **'Garaje'**
+  String get roomGarageType;
+
+  /// No description provided for @roomKidsType.
+  ///
+  /// In es, this message translates to:
+  /// **'Infantil'**
+  String get roomKidsType;
+
+  /// No description provided for @roomPetsType.
+  ///
+  /// In es, this message translates to:
+  /// **'Mascotas'**
+  String get roomPetsType;
+
+  /// No description provided for @roomOtherType.
+  ///
+  /// In es, this message translates to:
+  /// **'Otra'**
+  String get roomOtherType;
+
+  /// No description provided for @roomTaskCount.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =0{Sin tareas} =1{1 tarea} other{{count} tareas}}'**
+  String roomTaskCount(int count);
 }
 
 class _AppLocalizationsDelegate

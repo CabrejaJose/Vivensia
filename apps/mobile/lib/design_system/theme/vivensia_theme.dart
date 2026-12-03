@@ -98,6 +98,17 @@ abstract final class VivensiaTheme {
           foregroundColor: viv.textPrimary,
         ),
       ),
+      floatingActionButtonTheme: FloatingActionButtonThemeData(
+        backgroundColor: scheme.primary,
+        foregroundColor: scheme.onPrimary,
+        // Diseño plano: sin sombra, como el resto de superficies.
+        elevation: 0,
+        focusElevation: 0,
+        hoverElevation: 0,
+        highlightElevation: 0,
+        shape: const RoundedRectangleBorder(borderRadius: VivRadius.lgAll),
+        extendedTextStyle: text.labelLarge,
+      ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
         fillColor: isDark ? scheme.surfaceContainerHigh : scheme.surface,

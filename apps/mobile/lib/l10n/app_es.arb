@@ -399,5 +399,112 @@
       }
     }
   },
-  "memberYou": "Tú"
+  "memberYou": "Tú",
+  "cleaningTitle": "Tareas",
+  "cleaningSummaryTitle": "Limpieza del hogar",
+  "cleaningPercent": "{percent} % en orden",
+  "cleaningDueToday": "Para hoy",
+  "cleaningUpcoming": "Próximas",
+  "cleaningRooms": "Habitaciones",
+  "cleaningAllDone": "Todo al día. ¡Buen trabajo!",
+  "cleaningEmptyTitle": "Empieza por una habitación",
+  "cleaningEmptyMessage": "Crea las habitaciones de tu hogar y añade tareas con la frecuencia que necesiten.",
+  "addRoom": "Nueva habitación",
+  "addTask": "Nueva tarea",
+  "add": "Añadir",
+  "editRoom": "Editar habitación",
+  "deleteRoom": "Eliminar habitación",
+  "deleteRoomConfirmTitle": "¿Eliminar {name}?",
+  "deleteRoomConfirmMessage": "Se borrarán también sus tareas y su historial.",
+  "roomNameLabel": "Nombre de la habitación",
+  "roomIconLabel": "Tipo",
+  "editTask": "Editar tarea",
+  "deleteTask": "Eliminar tarea",
+  "taskNameLabel": "Tarea",
+  "taskNameHint": "Aspirar la alfombra",
+  "taskRoomLabel": "Habitación",
+  "taskFrequencyLabel": "Frecuencia",
+  "taskEffortLabel": "Esfuerzo",
+  "effortLight": "Ligero",
+  "effortMedium": "Medio",
+  "effortHeavy": "Pesado",
+  "taskAssigneeLabel": "Responsable",
+  "assigneeNobody": "Cualquiera",
+  "taskRotateLabel": "Rotar entre integrantes",
+  "taskRotateHint": "Al completarla pasa a la siguiente persona.",
+  "errorNameRequired2": "Escribe un nombre",
+  "frequencyDaily": "Cada día",
+  "frequencyWeekly": "Cada semana",
+  "frequencyBiweekly": "Cada 2 semanas",
+  "frequencyMonthly": "Cada mes",
+  "frequencyQuarterly": "Cada 3 meses",
+  "frequencyEveryDays": "{days, plural, =1{Cada día} other{Cada {days} días}}",
+  "levelFresh": "Al día",
+  "levelSoon": "Pronto",
+  "levelDue": "Toca hoy",
+  "levelOverdue": "Atrasada",
+  "completeTask": "Marcar como hecha",
+  "taskCompleted": "«{name}» hecha",
+  "undo": "Deshacer",
+  "cleaningHistory": "Historial",
+  "historyEmpty": "Aún no hay tareas completadas.",
+  "completedBy": "{name} · {date}",
+  "cleaningError": "No pudimos guardar el cambio. Inténtalo de nuevo.",
+  "roomKitchenType": "Cocina",
+  "roomBathroomType": "Baño",
+  "roomLivingType": "Sala",
+  "roomBedroomType": "Dormitorio",
+  "roomLaundryType": "Lavandería",
+  "roomGardenType": "Jardín",
+  "roomOfficeType": "Oficina",
+  "roomGarageType": "Garaje",
+  "roomKidsType": "Infantil",
+  "roomPetsType": "Mascotas",
+  "roomOtherType": "Otra",
+  "roomTaskCount": "{count, plural, =0{Sin tareas} =1{1 tarea} other{{count} tareas}}",
+  "@cleaningPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@deleteRoomConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@frequencyEveryDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@taskCompleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@completedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@roomTaskCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

@@ -3,6 +3,8 @@ abstract final class AppRoutes {
   // Pestañas de la barra inferior.
   static const home = '/';
   static const tasks = '/tasks';
+  static const cleaningHistory = '/tasks/history';
+  static String cleaningRoom(String id) => '/tasks/room/$id';
   static const shopping = '/shopping';
   static const agenda = '/agenda';
   static const more = '/more';

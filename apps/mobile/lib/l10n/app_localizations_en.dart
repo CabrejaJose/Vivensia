@@ -880,4 +880,217 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get memberYou => 'You';
+
+  @override
+  String get cleaningTitle => 'Tasks';
+
+  @override
+  String get cleaningSummaryTitle => 'Home cleanliness';
+
+  @override
+  String cleaningPercent(int percent) {
+    return '$percent% in order';
+  }
+
+  @override
+  String get cleaningDueToday => 'Due today';
+
+  @override
+  String get cleaningUpcoming => 'Upcoming';
+
+  @override
+  String get cleaningRooms => 'Rooms';
+
+  @override
+  String get cleaningAllDone => 'All caught up. Nice work!';
+
+  @override
+  String get cleaningEmptyTitle => 'Start with a room';
+
+  @override
+  String get cleaningEmptyMessage =>
+      'Create your home\'s rooms and add tasks with the frequency they need.';
+
+  @override
+  String get addRoom => 'New room';
+
+  @override
+  String get addTask => 'New task';
+
+  @override
+  String get add => 'Add';
+
+  @override
+  String get editRoom => 'Edit room';
+
+  @override
+  String get deleteRoom => 'Delete room';
+
+  @override
+  String deleteRoomConfirmTitle(String name) {
+    return 'Delete $name?';
+  }
+
+  @override
+  String get deleteRoomConfirmMessage =>
+      'Its tasks and history will be deleted too.';
+
+  @override
+  String get roomNameLabel => 'Room name';
+
+  @override
+  String get roomIconLabel => 'Type';
+
+  @override
+  String get editTask => 'Edit task';
+
+  @override
+  String get deleteTask => 'Delete task';
+
+  @override
+  String get taskNameLabel => 'Task';
+
+  @override
+  String get taskNameHint => 'Vacuum the rug';
+
+  @override
+  String get taskRoomLabel => 'Room';
+
+  @override
+  String get taskFrequencyLabel => 'Frequency';
+
+  @override
+  String get taskEffortLabel => 'Effort';
+
+  @override
+  String get effortLight => 'Light';
+
+  @override
+  String get effortMedium => 'Medium';
+
+  @override
+  String get effortHeavy => 'Heavy';
+
+  @override
+  String get taskAssigneeLabel => 'Assignee';
+
+  @override
+  String get assigneeNobody => 'Anyone';
+
+  @override
+  String get taskRotateLabel => 'Rotate among members';
+
+  @override
+  String get taskRotateHint => 'When done, it moves to the next person.';
+
+  @override
+  String get errorNameRequired2 => 'Enter a name';
+
+  @override
+  String get frequencyDaily => 'Every day';
+
+  @override
+  String get frequencyWeekly => 'Every week';
+
+  @override
+  String get frequencyBiweekly => 'Every 2 weeks';
+
+  @override
+  String get frequencyMonthly => 'Every month';
+
+  @override
+  String get frequencyQuarterly => 'Every 3 months';
+
+  @override
+  String frequencyEveryDays(int days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'Every $days days',
+      one: 'Every day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get levelFresh => 'Fresh';
+
+  @override
+  String get levelSoon => 'Soon';
+
+  @override
+  String get levelDue => 'Due';
+
+  @override
+  String get levelOverdue => 'Overdue';
+
+  @override
+  String get completeTask => 'Mark as done';
+
+  @override
+  String taskCompleted(String name) {
+    return '“$name” done';
+  }
+
+  @override
+  String get undo => 'Undo';
+
+  @override
+  String get cleaningHistory => 'History';
+
+  @override
+  String get historyEmpty => 'No completed tasks yet.';
+
+  @override
+  String completedBy(String name, String date) {
+    return '$name · $date';
+  }
+
+  @override
+  String get cleaningError => 'We couldn\'t save the change. Please try again.';
+
+  @override
+  String get roomKitchenType => 'Kitchen';
+
+  @override
+  String get roomBathroomType => 'Bathroom';
+
+  @override
+  String get roomLivingType => 'Living room';
+
+  @override
+  String get roomBedroomType => 'Bedroom';
+
+  @override
+  String get roomLaundryType => 'Laundry';
+
+  @override
+  String get roomGardenType => 'Garden';
+
+  @override
+  String get roomOfficeType => 'Office';
+
+  @override
+  String get roomGarageType => 'Garage';
+
+  @override
+  String get roomKidsType => 'Kids';
+
+  @override
+  String get roomPetsType => 'Pets';
+
+  @override
+  String get roomOtherType => 'Other';
+
+  @override
+  String roomTaskCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tasks',
+      one: '1 task',
+      zero: 'No tasks',
+    );
+    return '$_temp0';
+  }
 }
