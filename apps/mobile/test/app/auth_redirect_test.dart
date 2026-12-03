@@ -87,4 +87,57 @@ void main() {
     expect(authRedirect(demo, AppRoutes.onboarding), AppRoutes.home);
     expect(authRedirect(demo, AppRoutes.profile), AppRoutes.home);
   });
+
+  group('hogares (con sesión y perfil completo)', () {
+    test('cargando → carga; sin hogar → crear o unirse', () {
+      expect(
+        authRedirect(
+          signedIn,
+          AppRoutes.home,
+          household: HouseholdGate.loading,
+        ),
+        AppRoutes.splash,
+      );
+      expect(
+        authRedirect(signedIn, AppRoutes.tasks, household: HouseholdGate.none),
+        AppRoutes.householdSetup,
+      );
+      for (final r in [
+        AppRoutes.householdSetup,
+        AppRoutes.householdCreate,
+        AppRoutes.householdJoin,
+      ]) {
+        expect(
+          authRedirect(signedIn, r, household: HouseholdGate.none),
+          isNull,
+          reason: r,
+        );
+      }
+    });
+
+    test(
+      'con hogar: configuración lleva a Inicio; crear/unirse sigue disponible',
+      () {
+        expect(
+          authRedirect(signedIn, AppRoutes.householdSetup),
+          AppRoutes.home,
+        );
+        expect(authRedirect(signedIn, AppRoutes.householdCreate), isNull);
+        expect(authRedirect(signedIn, AppRoutes.householdJoin), isNull);
+        expect(authRedirect(signedIn, AppRoutes.family), isNull);
+      },
+    );
+
+    test('el onboarding tiene prioridad sobre el hogar', () {
+      expect(
+        authRedirect(
+          signedIn,
+          AppRoutes.home,
+          profile: ProfileGate.incomplete,
+          household: HouseholdGate.none,
+        ),
+        AppRoutes.onboarding,
+      );
+    });
+  });
 }

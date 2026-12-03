@@ -7,6 +7,9 @@ import 'package:vivensia/features/dashboard/domain/entities/home_summary.dart';
 import 'package:vivensia/features/dashboard/domain/greeting_period.dart';
 import 'package:vivensia/features/dashboard/domain/repositories/home_summary_repository.dart';
 import 'package:vivensia/features/dashboard/presentation/screens/dashboard_screen.dart';
+import 'package:vivensia/features/households/application/household_providers.dart';
+import 'package:vivensia/features/households/data/repositories/in_memory_household_repository.dart';
+import 'package:vivensia/features/households/domain/entities/household.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -24,7 +27,6 @@ class _FakeRepository implements HomeSummaryRepository {
 }
 
 const _realSummary = HomeSummary(
-  householdName: 'Casa Pérez',
   pendingTasks: 0,
   shoppingItems: 5,
   upcomingEvents: 1,
@@ -83,7 +85,7 @@ void main() {
   });
 
   group('Datos reales', () {
-    testWidgets('sin etiqueta de ejemplo y con el nombre del hogar', (
+    testWidgets('sin etiqueta de ejemplo y con el nombre del hogar activo', (
       tester,
     ) async {
       await pumpVivensiaApp(
@@ -91,6 +93,28 @@ void main() {
         overrides: [
           homeSummaryRepositoryProvider.overrideWithValue(
             _FakeRepository(() async => _realSummary),
+          ),
+          householdRepositoryProvider.overrideWithValue(
+            InMemoryHouseholdRepository(
+              households: const [
+                Household(
+                  id: 'h1',
+                  name: 'Casa Pérez',
+                  currencyCode: 'DOP',
+                  timeZone: 'America/Santo_Domingo',
+                  myRole: HouseholdRole.owner,
+                ),
+              ],
+              members: {
+                'h1': [
+                  HouseholdMember(
+                    userId: 'demo-user',
+                    role: HouseholdRole.owner,
+                    joinedAt: DateTime(2026),
+                  ),
+                ],
+              },
+            ),
           ),
         ],
       );
@@ -131,7 +155,7 @@ void main() {
       fail = false;
       await tester.tap(find.text('Reintentar'));
       await settle(tester);
-      expect(find.text('Casa Pérez'), findsOneWidget);
+      expect(find.text('Organiza tu hogar'), findsOneWidget);
     });
   });
 

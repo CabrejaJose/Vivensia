@@ -107,7 +107,9 @@ void main() {
     ) async {
       await pumpVivensiaApp(tester);
       final router = containerOf(tester).read(appRouterProvider);
-      for (final m in AppModule.values.where((m) => m.tabRoute == null)) {
+      for (final m in AppModule.values.where(
+        (m) => m.tabRoute == null && m.screenRoute == null,
+      )) {
         router.go(AppRoutes.module(m.id));
         await settle(tester);
         expect(find.text('Próximamente'), findsOneWidget, reason: m.id);

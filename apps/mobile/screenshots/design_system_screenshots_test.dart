@@ -288,4 +288,36 @@ void main() {
       matchesGoldenFile('goldens/profile_edit_dark.png'),
     );
   });
+  testWidgets(
+    'mi familia',
+    (t) => shot(
+      t,
+      name: 'family_light',
+      route: AppRoutes.family,
+      size: const Size(390, 1150),
+    ),
+  );
+  testWidgets(
+    'mi familia oscuro',
+    (t) => shot(
+      t,
+      name: 'family_dark',
+      route: AppRoutes.family,
+      mode: ThemeMode.dark,
+      size: const Size(390, 1150),
+    ),
+  );
+  testWidgets(
+    'nuevo hogar',
+    (t) => shot(
+      t,
+      name: 'household_create_light',
+      route: AppRoutes.householdCreate,
+    ),
+  );
+  testWidgets(
+    'unirse a un hogar',
+    (t) =>
+        shot(t, name: 'household_join_light', route: AppRoutes.householdJoin),
+  );
 }

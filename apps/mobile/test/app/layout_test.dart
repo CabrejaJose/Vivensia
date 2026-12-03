@@ -6,6 +6,8 @@ import 'package:vivensia/app/router/app_router.dart';
 import 'package:vivensia/app/router/app_routes.dart';
 import 'package:vivensia/design_system/design_system.dart';
 import 'package:vivensia/features/auth/domain/entities/auth_user.dart';
+import 'package:vivensia/features/households/application/household_providers.dart';
+import 'package:vivensia/features/households/data/repositories/in_memory_household_repository.dart';
 import 'package:vivensia/features/profile/application/profile_providers.dart';
 
 import '../helpers/fake_auth_repository.dart';
@@ -113,6 +115,48 @@ void main() {
       await settle(tester);
       await scrollAll(tester);
       expect(tester.takeException(), isNull, reason: 'perfil');
+    });
+  }
+
+  for (final (name, size, scale) in sizes) {
+    testWidgets('hogares sin desbordamientos · $name', (tester) async {
+      await pumpVivensiaApp(
+        tester,
+        size: size,
+        textScale: scale,
+        authRepository: FakeAuthRepository(
+          signedInAs: const AuthUser(id: 'demo-user', email: 'ana@example.com'),
+        ),
+        profileRepository: FakeProfileRepository(
+          displayName: 'Ana María Pérez',
+        ),
+        overrides: [
+          householdRepositoryProvider.overrideWithValue(
+            InMemoryHouseholdRepository(userId: 'demo-user'),
+          ),
+        ],
+      );
+      final router = containerOf(tester).read(appRouterProvider);
+      for (final route in [
+        AppRoutes.householdSetup,
+        AppRoutes.householdCreate,
+        AppRoutes.householdJoin,
+      ]) {
+        router.go(route);
+        await settle(tester);
+        await scrollAll(tester);
+        expect(tester.takeException(), isNull, reason: route);
+      }
+    });
+
+    testWidgets('Mi familia sin desbordamientos · $name', (tester) async {
+      await pumpVivensiaApp(tester, size: size, textScale: scale);
+      unawaited(
+        containerOf(tester).read(appRouterProvider).push(AppRoutes.family),
+      );
+      await settle(tester);
+      await scrollAll(tester);
+      expect(tester.takeException(), isNull);
     });
   }
 }
