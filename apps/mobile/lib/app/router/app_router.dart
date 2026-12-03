@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../features/assistant/presentation/screens/assistant_screen.dart';
 import '../../features/auth/application/auth_providers.dart';
 import '../../features/auth/domain/auth_status.dart';
 import '../../features/auth/presentation/screens/forgot_password_screen.dart';
@@ -36,6 +37,8 @@ import '../../features/profile/application/profile_providers.dart';
 import '../../features/profile/domain/entities/user_profile.dart';
 import '../../features/profile/presentation/screens/onboarding_screen.dart';
 import '../../features/profile/presentation/screens/profile_screen.dart';
+import '../../features/settings/presentation/screens/notifications_screen.dart';
+import '../../features/settings/presentation/screens/settings_screen.dart';
 import '../../features/shopping/presentation/screens/loyalty_cards_screen.dart';
 import '../../features/shopping/presentation/screens/shopping_screen.dart';
 import '../dev/design_system_showcase_screen.dart';
@@ -193,6 +196,18 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             ),
           ),
         ],
+      ),
+      GoRoute(
+        path: AppRoutes.settings,
+        builder: (context, state) => const SettingsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.notifications,
+        builder: (context, state) => const NotificationsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.assistant,
+        builder: (context, state) => const AssistantScreen(),
       ),
       GoRoute(
         path: AppRoutes.finances,

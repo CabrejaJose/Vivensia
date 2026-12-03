@@ -26,6 +26,8 @@ import '../features/maintenance/application/maintenance_providers.dart';
 import '../features/maintenance/data/repositories/supabase_maintenance_repository.dart';
 import '../features/profile/application/profile_providers.dart';
 import '../features/profile/data/repositories/supabase_profile_repository.dart';
+import '../features/settings/application/settings_providers.dart';
+import '../features/settings/data/repositories/supabase_settings_repository.dart';
 import '../features/shopping/application/shopping_providers.dart';
 import '../features/shopping/data/repositories/supabase_shopping_repository.dart';
 import 'app.dart';
@@ -100,6 +102,9 @@ Future<void> bootstrap() async {
           ),
           gamificationRepositoryProvider.overrideWithValue(
             SupabaseGamificationRepository(supabase),
+          ),
+          settingsRepositoryProvider.overrideWithValue(
+            SupabaseSettingsRepository(supabase),
           ),
         ],
       ],

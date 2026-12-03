@@ -4369,6 +4369,252 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'No pudimos guardar el cambio. Inténtalo de nuevo.'**
   String get gamificationError;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Configuración'**
+  String get settingsTitle;
+
+  /// No description provided for @settingsGeneralSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Preferencias'**
+  String get settingsGeneralSection;
+
+  /// No description provided for @settingsNotificationsSubtitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Recordatorios y horario de silencio'**
+  String get settingsNotificationsSubtitle;
+
+  /// No description provided for @settingsHouseholdSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Hogar activo'**
+  String get settingsHouseholdSection;
+
+  /// No description provided for @settingsAboutSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Acerca de Vivensia'**
+  String get settingsAboutSection;
+
+  /// No description provided for @settingsVersionLabel.
+  ///
+  /// In es, this message translates to:
+  /// **'Versión'**
+  String get settingsVersionLabel;
+
+  /// No description provided for @settingsBackendDemo.
+  ///
+  /// In es, this message translates to:
+  /// **'Modo demostración (sin servidor)'**
+  String get settingsBackendDemo;
+
+  /// No description provided for @settingsBackendConnected.
+  ///
+  /// In es, this message translates to:
+  /// **'Conectado al servidor'**
+  String get settingsBackendConnected;
+
+  /// No description provided for @notificationsTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Notificaciones'**
+  String get notificationsTitle;
+
+  /// No description provided for @notificationsPushNotice.
+  ///
+  /// In es, this message translates to:
+  /// **'Tus preferencias ya se guardan. Los avisos push se enviarán al conectar el servicio en el servidor.'**
+  String get notificationsPushNotice;
+
+  /// No description provided for @notificationsCategoriesSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Categorías de avisos'**
+  String get notificationsCategoriesSection;
+
+  /// No description provided for @notifCleaning.
+  ///
+  /// In es, this message translates to:
+  /// **'Tareas de limpieza'**
+  String get notifCleaning;
+
+  /// No description provided for @notifCalendar.
+  ///
+  /// In es, this message translates to:
+  /// **'Eventos de la agenda'**
+  String get notifCalendar;
+
+  /// No description provided for @notifPantry.
+  ///
+  /// In es, this message translates to:
+  /// **'Caducidad de la despensa'**
+  String get notifPantry;
+
+  /// No description provided for @notifMaintenance.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisiones de mantenimiento'**
+  String get notifMaintenance;
+
+  /// No description provided for @notifDocuments.
+  ///
+  /// In es, this message translates to:
+  /// **'Caducidad de documentos'**
+  String get notifDocuments;
+
+  /// No description provided for @quietHoursSection.
+  ///
+  /// In es, this message translates to:
+  /// **'Horario de silencio'**
+  String get quietHoursSection;
+
+  /// No description provided for @quietHoursOff.
+  ///
+  /// In es, this message translates to:
+  /// **'Sin silencio'**
+  String get quietHoursOff;
+
+  /// No description provided for @quietHoursPreset22.
+  ///
+  /// In es, this message translates to:
+  /// **'22:00 – 08:00'**
+  String get quietHoursPreset22;
+
+  /// No description provided for @quietHoursPreset23.
+  ///
+  /// In es, this message translates to:
+  /// **'23:00 – 07:00'**
+  String get quietHoursPreset23;
+
+  /// No description provided for @settingsSaved.
+  ///
+  /// In es, this message translates to:
+  /// **'Preferencias guardadas'**
+  String get settingsSaved;
+
+  /// No description provided for @settingsError.
+  ///
+  /// In es, this message translates to:
+  /// **'No pudimos guardar las preferencias.'**
+  String get settingsError;
+
+  /// No description provided for @assistantTitle.
+  ///
+  /// In es, this message translates to:
+  /// **'Asistente'**
+  String get assistantTitle;
+
+  /// No description provided for @assistantOfflineNotice.
+  ///
+  /// In es, this message translates to:
+  /// **'Funciona sin depender de IA. Cuando se conecte un proveedor en el servidor, ampliará sus respuestas.'**
+  String get assistantOfflineNotice;
+
+  /// No description provided for @assistantWelcome.
+  ///
+  /// In es, this message translates to:
+  /// **'Hola. Pregúntame qué necesitas organizar hoy o elige un acceso rápido.'**
+  String get assistantWelcome;
+
+  /// No description provided for @assistantInputHint.
+  ///
+  /// In es, this message translates to:
+  /// **'Escribe tu consulta del hogar'**
+  String get assistantInputHint;
+
+  /// No description provided for @assistantSend.
+  ///
+  /// In es, this message translates to:
+  /// **'Enviar'**
+  String get assistantSend;
+
+  /// No description provided for @assistantQuickToday.
+  ///
+  /// In es, this message translates to:
+  /// **'Resumen de hoy'**
+  String get assistantQuickToday;
+
+  /// No description provided for @assistantQuickShopping.
+  ///
+  /// In es, this message translates to:
+  /// **'Lista de compras'**
+  String get assistantQuickShopping;
+
+  /// No description provided for @assistantQuickCleaning.
+  ///
+  /// In es, this message translates to:
+  /// **'Limpieza'**
+  String get assistantQuickCleaning;
+
+  /// No description provided for @assistantQuickKitchen.
+  ///
+  /// In es, this message translates to:
+  /// **'Menú y despensa'**
+  String get assistantQuickKitchen;
+
+  /// No description provided for @assistantQuickMaintenance.
+  ///
+  /// In es, this message translates to:
+  /// **'Mantenimiento'**
+  String get assistantQuickMaintenance;
+
+  /// No description provided for @assistantReplyCleaning.
+  ///
+  /// In es, this message translates to:
+  /// **'Puedes revisar las tareas pendientes, quién tiene el turno y marcar lo completado en Tareas.'**
+  String get assistantReplyCleaning;
+
+  /// No description provided for @assistantReplyShopping.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu lista colaborativa ordena los productos por pasillo y estima el total en Compras.'**
+  String get assistantReplyShopping;
+
+  /// No description provided for @assistantReplyFinances.
+  ///
+  /// In es, this message translates to:
+  /// **'Consulta presupuestos mensuales, gastos recurrentes y saldos entre integrantes en Finanzas.'**
+  String get assistantReplyFinances;
+
+  /// No description provided for @assistantReplyCalendar.
+  ///
+  /// In es, this message translates to:
+  /// **'Revisa eventos del hogar, asistentes y recordatorios en la pestaña Agenda.'**
+  String get assistantReplyCalendar;
+
+  /// No description provided for @assistantReplyKitchen.
+  ///
+  /// In es, this message translates to:
+  /// **'Organiza recetas con raciones ajustables, el menú semanal y lo que falta en la despensa.'**
+  String get assistantReplyKitchen;
+
+  /// No description provided for @assistantReplyMaintenance.
+  ///
+  /// In es, this message translates to:
+  /// **'Vigila revisiones vencidas, próximas fechas y garantías de equipos en Mantenimiento.'**
+  String get assistantReplyMaintenance;
+
+  /// No description provided for @assistantReplyDocuments.
+  ///
+  /// In es, this message translates to:
+  /// **'Consulta tus documentos compartidos y privados con avisos de caducidad en Documentos.'**
+  String get assistantReplyDocuments;
+
+  /// No description provided for @assistantReplyGeneral.
+  ///
+  /// In es, this message translates to:
+  /// **'Vivensia reúne tareas, compras, finanzas, agenda, cocina, mantenimiento y documentos. Usa un acceso rápido o pregúntame por cualquier módulo.'**
+  String get assistantReplyGeneral;
+
+  /// No description provided for @assistantOpenAction.
+  ///
+  /// In es, this message translates to:
+  /// **'Abrir {module}'**
+  String assistantOpenAction(String module);
 }
 
 class _AppLocalizationsDelegate

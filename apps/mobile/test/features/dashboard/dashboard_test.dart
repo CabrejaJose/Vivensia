@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vivensia/design_system/design_system.dart';
+import 'package:vivensia/features/assistant/presentation/screens/assistant_screen.dart';
 import 'package:vivensia/features/dashboard/data/repositories/demo_home_summary_repository.dart';
 import 'package:vivensia/features/dashboard/domain/entities/home_summary.dart';
 import 'package:vivensia/features/dashboard/domain/greeting_period.dart';
@@ -11,6 +12,7 @@ import 'package:vivensia/features/finances/presentation/screens/finances_screen.
 import 'package:vivensia/features/households/application/household_providers.dart';
 import 'package:vivensia/features/households/data/repositories/in_memory_household_repository.dart';
 import 'package:vivensia/features/households/domain/entities/household.dart';
+import 'package:vivensia/features/settings/presentation/screens/notifications_screen.dart';
 
 import '../../helpers/pump_app.dart';
 
@@ -181,18 +183,23 @@ void main() {
       expect(find.text('8 productos pendientes'), findsOneWidget);
     });
 
-    testWidgets('asistente abre "Próximamente"', (tester) async {
+    testWidgets('asistente abre el Asistente (ya no es "Próximamente")', (
+      tester,
+    ) async {
       await pumpVivensiaApp(tester);
       await tapInScreen<DashboardScreen>(tester, 'Asistente inteligente');
-      expect(find.text('Próximamente'), findsOneWidget);
+      expect(find.byType(AssistantScreen), findsOneWidget);
+      expect(find.text('Próximamente'), findsNothing);
     });
 
-    testWidgets('notificaciones abre "Próximamente"', (tester) async {
+    testWidgets('notificaciones abre Notificaciones (ya no es "Próximamente")', (
+      tester,
+    ) async {
       await pumpVivensiaApp(tester);
       await tester.tap(find.byTooltip('Notificaciones'));
       await settle(tester);
-      expect(find.text('Notificaciones'), findsWidgets);
-      expect(find.text('Próximamente'), findsOneWidget);
+      expect(find.byType(NotificationsScreen), findsOneWidget);
+      expect(find.text('Próximamente'), findsNothing);
     });
 
     testWidgets('selector de hogar abre la hoja de hogares', (tester) async {

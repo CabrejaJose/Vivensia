@@ -62,6 +62,9 @@ enum AppModule {
     pantry => AppRoutes.pantry,
     maintenance => AppRoutes.maintenance,
     documents => AppRoutes.documents,
+    settings => AppRoutes.settings,
+    notifications => AppRoutes.notifications,
+    assistant => AppRoutes.assistant,
     _ => null,
   };
 

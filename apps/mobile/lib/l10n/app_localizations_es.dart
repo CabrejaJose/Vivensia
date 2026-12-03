@@ -2491,4 +2491,141 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get gamificationError =>
       'No pudimos guardar el cambio. Inténtalo de nuevo.';
+
+  @override
+  String get settingsTitle => 'Configuración';
+
+  @override
+  String get settingsGeneralSection => 'Preferencias';
+
+  @override
+  String get settingsNotificationsSubtitle =>
+      'Recordatorios y horario de silencio';
+
+  @override
+  String get settingsHouseholdSection => 'Hogar activo';
+
+  @override
+  String get settingsAboutSection => 'Acerca de Vivensia';
+
+  @override
+  String get settingsVersionLabel => 'Versión';
+
+  @override
+  String get settingsBackendDemo => 'Modo demostración (sin servidor)';
+
+  @override
+  String get settingsBackendConnected => 'Conectado al servidor';
+
+  @override
+  String get notificationsTitle => 'Notificaciones';
+
+  @override
+  String get notificationsPushNotice =>
+      'Tus preferencias ya se guardan. Los avisos push se enviarán al conectar el servicio en el servidor.';
+
+  @override
+  String get notificationsCategoriesSection => 'Categorías de avisos';
+
+  @override
+  String get notifCleaning => 'Tareas de limpieza';
+
+  @override
+  String get notifCalendar => 'Eventos de la agenda';
+
+  @override
+  String get notifPantry => 'Caducidad de la despensa';
+
+  @override
+  String get notifMaintenance => 'Revisiones de mantenimiento';
+
+  @override
+  String get notifDocuments => 'Caducidad de documentos';
+
+  @override
+  String get quietHoursSection => 'Horario de silencio';
+
+  @override
+  String get quietHoursOff => 'Sin silencio';
+
+  @override
+  String get quietHoursPreset22 => '22:00 – 08:00';
+
+  @override
+  String get quietHoursPreset23 => '23:00 – 07:00';
+
+  @override
+  String get settingsSaved => 'Preferencias guardadas';
+
+  @override
+  String get settingsError => 'No pudimos guardar las preferencias.';
+
+  @override
+  String get assistantTitle => 'Asistente';
+
+  @override
+  String get assistantOfflineNotice =>
+      'Funciona sin depender de IA. Cuando se conecte un proveedor en el servidor, ampliará sus respuestas.';
+
+  @override
+  String get assistantWelcome =>
+      'Hola. Pregúntame qué necesitas organizar hoy o elige un acceso rápido.';
+
+  @override
+  String get assistantInputHint => 'Escribe tu consulta del hogar';
+
+  @override
+  String get assistantSend => 'Enviar';
+
+  @override
+  String get assistantQuickToday => 'Resumen de hoy';
+
+  @override
+  String get assistantQuickShopping => 'Lista de compras';
+
+  @override
+  String get assistantQuickCleaning => 'Limpieza';
+
+  @override
+  String get assistantQuickKitchen => 'Menú y despensa';
+
+  @override
+  String get assistantQuickMaintenance => 'Mantenimiento';
+
+  @override
+  String get assistantReplyCleaning =>
+      'Puedes revisar las tareas pendientes, quién tiene el turno y marcar lo completado en Tareas.';
+
+  @override
+  String get assistantReplyShopping =>
+      'Tu lista colaborativa ordena los productos por pasillo y estima el total en Compras.';
+
+  @override
+  String get assistantReplyFinances =>
+      'Consulta presupuestos mensuales, gastos recurrentes y saldos entre integrantes en Finanzas.';
+
+  @override
+  String get assistantReplyCalendar =>
+      'Revisa eventos del hogar, asistentes y recordatorios en la pestaña Agenda.';
+
+  @override
+  String get assistantReplyKitchen =>
+      'Organiza recetas con raciones ajustables, el menú semanal y lo que falta en la despensa.';
+
+  @override
+  String get assistantReplyMaintenance =>
+      'Vigila revisiones vencidas, próximas fechas y garantías de equipos en Mantenimiento.';
+
+  @override
+  String get assistantReplyDocuments =>
+      'Consulta tus documentos compartidos y privados con avisos de caducidad en Documentos.';
+
+  @override
+  String get assistantReplyGeneral =>
+      'Vivensia reúne tareas, compras, finanzas, agenda, cocina, mantenimiento y documentos. Usa un acceso rápido o pregúntame por cualquier módulo.';
+
+  @override
+  String assistantOpenAction(String module) {
+    return 'Abrir $module';
+  }
 }

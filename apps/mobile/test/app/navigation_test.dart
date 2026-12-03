@@ -57,7 +57,7 @@ void main() {
   });
 
   group('Más', () {
-    testWidgets('abre una función futura como "Próximamente" y vuelve', (
+    testWidgets('abre Configuración y vuelve a Más', (
       tester,
     ) async {
       await pumpVivensiaApp(tester);
@@ -65,7 +65,7 @@ void main() {
       await settle(tester);
 
       await tapInScreen<MoreScreen>(tester, 'Configuración');
-      expect(find.text('Próximamente'), findsOneWidget);
+      expect(find.text('Notificaciones'), findsOneWidget);
       expect(find.byType(NavigationBar), findsNothing);
 
       await tester.tap(find.byType(BackButton));
@@ -135,15 +135,13 @@ void main() {
       }
     });
 
-    testWidgets('enlace directo a una función permite volver a Inicio', (
+    testWidgets('enlace antiguo /module/settings redirige a Configuración', (
       tester,
     ) async {
       await pumpVivensiaApp(tester);
       containerOf(tester).read(appRouterProvider).go('/module/settings');
       await settle(tester);
-      await tester.tap(find.byTooltip('Ir al inicio'));
-      await settle(tester);
-      expect(find.text('Buenos días'), findsOneWidget);
+      expect(find.text('Notificaciones'), findsOneWidget);
     });
 
     testWidgets('función inexistente muestra error', (tester) async {

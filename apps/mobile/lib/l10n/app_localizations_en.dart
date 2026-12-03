@@ -2488,4 +2488,140 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get gamificationError =>
       'We couldn\'t save the change. Please try again.';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get settingsGeneralSection => 'Preferences';
+
+  @override
+  String get settingsNotificationsSubtitle => 'Reminders and quiet hours';
+
+  @override
+  String get settingsHouseholdSection => 'Active household';
+
+  @override
+  String get settingsAboutSection => 'About Vivensia';
+
+  @override
+  String get settingsVersionLabel => 'Version';
+
+  @override
+  String get settingsBackendDemo => 'Demo mode (no server)';
+
+  @override
+  String get settingsBackendConnected => 'Connected to server';
+
+  @override
+  String get notificationsTitle => 'Notifications';
+
+  @override
+  String get notificationsPushNotice =>
+      'Your preferences are saved. Push alerts will be delivered once the server push service is connected.';
+
+  @override
+  String get notificationsCategoriesSection => 'Alert categories';
+
+  @override
+  String get notifCleaning => 'Cleaning tasks';
+
+  @override
+  String get notifCalendar => 'Calendar events';
+
+  @override
+  String get notifPantry => 'Pantry expiry';
+
+  @override
+  String get notifMaintenance => 'Maintenance checkups';
+
+  @override
+  String get notifDocuments => 'Document expiry';
+
+  @override
+  String get quietHoursSection => 'Quiet hours';
+
+  @override
+  String get quietHoursOff => 'No quiet hours';
+
+  @override
+  String get quietHoursPreset22 => '22:00 – 08:00';
+
+  @override
+  String get quietHoursPreset23 => '23:00 – 07:00';
+
+  @override
+  String get settingsSaved => 'Preferences saved';
+
+  @override
+  String get settingsError => 'We couldn\'t save your preferences.';
+
+  @override
+  String get assistantTitle => 'Assistant';
+
+  @override
+  String get assistantOfflineNotice =>
+      'Works without relying on AI. When a server-side provider is connected, responses will expand.';
+
+  @override
+  String get assistantWelcome =>
+      'Hi! Ask me what you need to organize today or pick a quick action.';
+
+  @override
+  String get assistantInputHint => 'Ask about your home';
+
+  @override
+  String get assistantSend => 'Send';
+
+  @override
+  String get assistantQuickToday => 'Today\'s overview';
+
+  @override
+  String get assistantQuickShopping => 'Shopping list';
+
+  @override
+  String get assistantQuickCleaning => 'Cleaning';
+
+  @override
+  String get assistantQuickKitchen => 'Menu & pantry';
+
+  @override
+  String get assistantQuickMaintenance => 'Maintenance';
+
+  @override
+  String get assistantReplyCleaning =>
+      'Check due chores, rotation turns, and log completions in Tasks.';
+
+  @override
+  String get assistantReplyShopping =>
+      'Your shared list groups items by aisle and estimates totals in Shopping.';
+
+  @override
+  String get assistantReplyFinances =>
+      'Review monthly budgets, recurring expenses, and balances in Finances.';
+
+  @override
+  String get assistantReplyCalendar =>
+      'Check household events, attendees, and reminders in the Agenda tab.';
+
+  @override
+  String get assistantReplyKitchen =>
+      'Plan recipes with adjustable servings, weekly menus, and pantry stock.';
+
+  @override
+  String get assistantReplyMaintenance =>
+      'Track overdue checkups, upcoming dates, and warranties in Maintenance.';
+
+  @override
+  String get assistantReplyDocuments =>
+      'Access shared and private household documents with expiry alerts in Documents.';
+
+  @override
+  String get assistantReplyGeneral =>
+      'Vivensia brings together tasks, shopping, finances, agenda, kitchen, maintenance, and documents. Pick a shortcut or ask about any area.';
+
+  @override
+  String assistantOpenAction(String module) {
+    return 'Open $module';
+  }
 }

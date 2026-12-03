@@ -100,9 +100,9 @@ void main() {
     await tester.tap(find.byType(BackButton));
     await settle(tester);
 
-    // Una función todavía no implementada abre "Próximamente".
+    // Configuración y Notificaciones ya están implementadas.
     await tapInMore(tester, 'Configuración');
-    expect(find.text('Próximamente'), findsOneWidget);
+    expect(find.text('Notificaciones'), findsOneWidget);
     await shot(tester, '07_proximamente');
     await tester.tap(find.byType(BackButton));
     await settle(tester);
