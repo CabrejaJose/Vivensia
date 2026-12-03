@@ -132,6 +132,14 @@
   "notifications": "Notificaciones",
   "todayEyebrow": "Tu hogar hoy",
   "todayAllGood": "Todo bajo control",
+  "todayAttentionNeeded": "{count, plural, =1{1 pendiente para hoy} other{{count} pendientes para hoy}}",
+  "@todayAttentionNeeded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "statTasks": "Tareas",
   "statShopping": "Compras",
   "statEvents": "Eventos",

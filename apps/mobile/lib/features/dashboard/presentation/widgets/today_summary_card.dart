@@ -17,6 +17,10 @@ class TodaySummaryCard extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
+    final focusCount =
+        summary.pendingTasks +
+        summary.upcomingEvents +
+        summary.upcomingMaintenance;
 
     return VivCard(
       tone: VivCardTone.tonal,
@@ -30,7 +34,9 @@ class TodaySummaryCard extends StatelessWidget {
           ),
           const SizedBox(height: VivSpacing.xs),
           Text(
-            l10n.todayAllGood,
+            focusCount == 0
+                ? l10n.todayAllGood
+                : l10n.todayAttentionNeeded(focusCount),
             style: text.headlineSmall?.copyWith(
               color: scheme.onPrimaryContainer,
             ),

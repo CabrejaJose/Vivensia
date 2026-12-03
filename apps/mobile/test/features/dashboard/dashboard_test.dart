@@ -1,13 +1,18 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:vivensia/design_system/design_system.dart';
 import 'package:vivensia/features/assistant/presentation/screens/assistant_screen.dart';
+import 'package:vivensia/features/cleaning/application/cleaning_providers.dart';
+import 'package:vivensia/features/cleaning/data/repositories/in_memory_cleaning_repository.dart';
+import 'package:vivensia/features/dashboard/application/home_summary_provider.dart';
 import 'package:vivensia/features/dashboard/data/repositories/demo_home_summary_repository.dart';
 import 'package:vivensia/features/dashboard/domain/entities/home_summary.dart';
 import 'package:vivensia/features/dashboard/domain/greeting_period.dart';
 import 'package:vivensia/features/dashboard/domain/repositories/home_summary_repository.dart';
 import 'package:vivensia/features/dashboard/presentation/screens/dashboard_screen.dart';
+import 'package:vivensia/features/dashboard/presentation/widgets/module_grid.dart';
 import 'package:vivensia/features/finances/presentation/screens/finances_screen.dart';
 import 'package:vivensia/features/households/application/household_providers.dart';
 import 'package:vivensia/features/households/data/repositories/in_memory_household_repository.dart';
@@ -74,11 +79,35 @@ void main() {
       expect(find.text('Hogar de ejemplo'), findsOneWidget);
     });
 
-    testWidgets('muestra los contadores del resumen', (tester) async {
+    testWidgets('muestra los contadores reales del resumen en modo demo', (
+      tester,
+    ) async {
       await pumpVivensiaApp(tester);
       expect(find.bySemanticsLabel('Tareas: 3'), findsOneWidget);
       expect(find.bySemanticsLabel('Compras: 8'), findsOneWidget);
-      expect(find.bySemanticsLabel('Eventos: 2'), findsOneWidget);
+      expect(find.bySemanticsLabel('Eventos: 1'), findsOneWidget);
+      expect(find.text('6 pendientes para hoy'), findsOneWidget);
+    });
+
+    testWidgets('completar una tarea actualiza el resumen en Inicio al instante', (
+      tester,
+    ) async {
+      final cleaning = InMemoryCleaningRepository.demo(
+        clock: () => fixedMorning,
+      );
+      await pumpVivensiaApp(
+        tester,
+        overrides: [cleaningRepositoryProvider.overrideWithValue(cleaning)],
+      );
+      expect(find.bySemanticsLabel('Tareas: 3'), findsOneWidget);
+
+      final tasks = await cleaning.fetchTasks('demo-household');
+      await containerOf(tester).read(cleaningActionsProvider).complete(
+            tasks.firstWhere((t) => t.id == 't1'),
+          );
+      await settle(tester);
+
+      expect(find.bySemanticsLabel('Tareas: 2'), findsOneWidget);
     });
 
     testWidgets('el repositorio demo marca isDemo', (tester) async {
@@ -179,7 +208,21 @@ void main() {
 
     testWidgets('tarjeta Compras abre la pestaña Compras', (tester) async {
       await pumpVivensiaApp(tester);
-      await tapInScreen<DashboardScreen>(tester, '8 productos');
+      final card = find.descendant(
+        of: find.byType(ModuleGrid),
+        matching: find.text('Compras'),
+      );
+      final scrollable = find
+          .descendant(
+            of: find.byType(DashboardScreen),
+            matching: find.byType(Scrollable),
+          )
+          .first;
+      await tester.scrollUntilVisible(card, 150, scrollable: scrollable);
+      await tester.ensureVisible(card);
+      await tester.pump();
+      await tester.tap(card);
+      await settle(tester);
       expect(find.text('8 productos pendientes'), findsOneWidget);
     });
 

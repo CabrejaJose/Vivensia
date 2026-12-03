@@ -674,6 +674,12 @@ abstract class AppLocalizations {
   /// **'Todo bajo control'**
   String get todayAllGood;
 
+  /// No description provided for @todayAttentionNeeded.
+  ///
+  /// In es, this message translates to:
+  /// **'{count, plural, =1{1 pendiente para hoy} other{{count} pendientes para hoy}}'**
+  String todayAttentionNeeded(int count);
+
   /// No description provided for @statTasks.
   ///
   /// In es, this message translates to:

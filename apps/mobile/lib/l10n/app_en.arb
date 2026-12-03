@@ -96,6 +96,7 @@
   "notifications": "Notifications",
   "todayEyebrow": "Your home today",
   "todayAllGood": "Everything under control",
+  "todayAttentionNeeded": "{count, plural, =1{1 item for today} other{{count} items for today}}",
   "statTasks": "Tasks",
   "statShopping": "Shopping",
   "statEvents": "Events",

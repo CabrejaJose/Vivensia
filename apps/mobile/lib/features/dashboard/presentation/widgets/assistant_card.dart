@@ -1,11 +1,12 @@
 import 'package:go_router/go_router.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../app/navigation/app_module.dart';
 import '../../../../design_system/design_system.dart';
 import '../../../../l10n/app_localizations.dart';
 
-/// Acceso al asistente inteligente (Fase 15). Hoy abre "Próximamente".
+/// Acceso directo al asistente inteligente del hogar.
 class AssistantCard extends StatelessWidget {
   const AssistantCard({super.key});
 
@@ -45,11 +46,11 @@ class AssistantCard extends StatelessWidget {
                     color: scheme.onTertiaryContainer,
                   ),
                 ),
-                const SizedBox(height: VivSpacing.sm),
-                VivBadge(label: l10n.comingSoon, tone: VivBadgeTone.neutral),
               ],
             ),
           ),
+          const SizedBox(width: VivSpacing.sm),
+          Icon(LucideIcons.chevronRight, color: scheme.onTertiaryContainer),
         ],
       ),
     );

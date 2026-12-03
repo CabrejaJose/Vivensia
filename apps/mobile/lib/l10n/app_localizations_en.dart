@@ -321,6 +321,17 @@ class AppLocalizationsEn extends AppLocalizations {
   String get todayAllGood => 'Everything under control';
 
   @override
+  String todayAttentionNeeded(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items for today',
+      one: '1 item for today',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get statTasks => 'Tasks';
 
   @override

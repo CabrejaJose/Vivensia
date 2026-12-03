@@ -1,9 +1,7 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
-
 import '../../domain/entities/home_summary.dart';
 import '../../domain/repositories/home_summary_repository.dart';
 
-/// Datos ficticios para el dashboard conceptual. Siempre marcados `isDemo`.
+/// Datos ficticios para pruebas o respaldo del dashboard. Siempre marca `isDemo`.
 class DemoHomeSummaryRepository implements HomeSummaryRepository {
   const DemoHomeSummaryRepository();
 
@@ -18,7 +16,3 @@ class DemoHomeSummaryRepository implements HomeSummaryRepository {
     isDemo: true,
   );
 }
-
-final homeSummaryRepositoryProvider = Provider<HomeSummaryRepository>(
-  (ref) => const DemoHomeSummaryRepository(),
-);

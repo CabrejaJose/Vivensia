@@ -321,6 +321,17 @@ class AppLocalizationsEs extends AppLocalizations {
   String get todayAllGood => 'Todo bajo control';
 
   @override
+  String todayAttentionNeeded(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pendientes para hoy',
+      one: '1 pendiente para hoy',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get statTasks => 'Tareas';
 
   @override
