@@ -12,7 +12,7 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 05 | Limpieza | Habitaciones, tareas, frecuencias, responsables | EN REVISIÓN ([detalle](../sprints/phase-05-cleaning.md)) |
 | 06 | Compras | Listas colaborativas en tiempo real | EN REVISIÓN ([detalle](../sprints/phase-06-shopping.md)) |
 | 07 | Finanzas | Ingresos, gastos, presupuestos, cuentas compartidas | EN REVISIÓN ([detalle](../sprints/phase-07-finances.md)) |
-| 08 | Calendario | Eventos, recordatorios, calendarios familiares | PENDIENTE |
+| 08 | Calendario | Eventos, recordatorios, calendarios familiares | EN REVISIÓN ([detalle](../sprints/phase-08-calendar.md)) |
 | 09 | Recetas y menús | Recetario, ingredientes, plan semanal | PENDIENTE |
 | 10 | Despensa | Inventario, cantidades, caducidad, movimientos | PENDIENTE |
 | 11 | Mantenimiento | Activos, revisiones, garantías | PENDIENTE |

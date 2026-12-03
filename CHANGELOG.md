@@ -7,6 +7,9 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 08 · Calendario: pestaña Agenda con vista de mes/semana, eventos con asistentes,
+  recurrencia simple y recordatorios preparados para push; horas en la zona horaria del hogar
+  (ADR 0008). Migración + RLS + 19 pruebas SQL. Componente `VivFilterChips`.
 - Fase 07 · Finanzas: cuentas compartidas y personales (privadas por RLS), movimientos,
   categorías predeterminadas, presupuestos mensuales, gastos recurrentes, división de gastos y
   saldos entre integrantes con pagos sugeridos. Migración + RLS + 22 pruebas SQL.
@@ -18,6 +21,7 @@ y versionado [SemVer](https://semver.org/lang/es/).
   pruebas SQL. Pestaña Tareas real.
 
 ### Fixed
+- Prueba de integración Android: Finanzas ya no es "Próximamente".
 - `VivProgressBar` ya no desborda con texto grande; botón flotante con estilo del sistema.
 - Fase 03 · Hogares: invitaciones con código de un solo uso (migración + RLS + 21 pruebas SQL),
   crear hogar, unirse con código, hogar activo persistente, selector de hogares y pantalla
