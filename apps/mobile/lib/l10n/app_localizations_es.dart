@@ -1275,4 +1275,329 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get aisleOther => 'Otros';
+
+  @override
+  String get financesTitle => 'Finanzas';
+
+  @override
+  String get previousMonth => 'Mes anterior';
+
+  @override
+  String get nextMonth => 'Mes siguiente';
+
+  @override
+  String get income => 'Ingresos';
+
+  @override
+  String get expenses => 'Gastos';
+
+  @override
+  String get balance => 'Balance';
+
+  @override
+  String get financesScopeNote =>
+      'Incluye las cuentas compartidas del hogar y tus cuentas personales.';
+
+  @override
+  String get budgetsTitle => 'Presupuestos';
+
+  @override
+  String get budgetsEmpty =>
+      'Define cuánto quieres gastar por categoría este mes.';
+
+  @override
+  String budgetUsage(String spent, String budget) {
+    return '$spent de $budget';
+  }
+
+  @override
+  String budgetExceeded(String amount, String category) {
+    return 'Te pasaste $amount en $category.';
+  }
+
+  @override
+  String get spendingByCategory => 'Gasto por categoría';
+
+  @override
+  String get noExpensesThisMonth => 'Aún no hay gastos este mes.';
+
+  @override
+  String get recentTransactions => 'Movimientos recientes';
+
+  @override
+  String get seeAll => 'Ver todo';
+
+  @override
+  String get transactionsTitle => 'Movimientos';
+
+  @override
+  String get noTransactions => 'Todavía no hay movimientos.';
+
+  @override
+  String get accountsTitle => 'Cuentas';
+
+  @override
+  String get recurringTitle => 'Gastos recurrentes';
+
+  @override
+  String get balancesTitle => 'Saldos entre integrantes';
+
+  @override
+  String get addTransaction => 'Nuevo movimiento';
+
+  @override
+  String get transactionKindExpense => 'Gasto';
+
+  @override
+  String get transactionKindIncome => 'Ingreso';
+
+  @override
+  String get transactionKindSettlement => 'Pago entre integrantes';
+
+  @override
+  String amountLabel(String currency) {
+    return 'Importe ($currency)';
+  }
+
+  @override
+  String get accountLabel => 'Cuenta';
+
+  @override
+  String get categoryLabel => 'Categoría';
+
+  @override
+  String get dateLabel => 'Fecha';
+
+  @override
+  String get noteLabel => 'Nota (opcional)';
+
+  @override
+  String get splitEqually => 'Dividir a partes iguales';
+
+  @override
+  String get splitEquallyHint => 'Entre todos los integrantes del hogar.';
+
+  @override
+  String get errorAmountInvalid => 'Escribe un importe mayor que 0';
+
+  @override
+  String get deleteTransaction => 'Eliminar movimiento';
+
+  @override
+  String get financeError =>
+      'No pudimos guardar el cambio. Inténtalo de nuevo.';
+
+  @override
+  String get financeNoAccountTitle => 'Crea tu primera cuenta';
+
+  @override
+  String get financeNoAccountMessage =>
+      'Por ejemplo, la cuenta común de la casa o tu tarjeta personal.';
+
+  @override
+  String get addAccount => 'Nueva cuenta';
+
+  @override
+  String get accountNameLabel => 'Nombre de la cuenta';
+
+  @override
+  String get accountKindLabel => 'Tipo';
+
+  @override
+  String get accountVisibilityLabel => 'Visibilidad';
+
+  @override
+  String get accountShared => 'Compartida';
+
+  @override
+  String get accountPersonal => 'Personal';
+
+  @override
+  String get accountPersonalHint =>
+      'Solo tú verás esta cuenta y sus movimientos.';
+
+  @override
+  String get accountSharedHint =>
+      'Todo el hogar verá esta cuenta y sus movimientos.';
+
+  @override
+  String openingBalanceLabel(String currency) {
+    return 'Saldo inicial ($currency)';
+  }
+
+  @override
+  String get deleteAccount => 'Eliminar cuenta';
+
+  @override
+  String deleteAccountConfirmTitle(String name) {
+    return '¿Eliminar «$name»?';
+  }
+
+  @override
+  String get deleteAccountConfirmMessage =>
+      'Se borrarán también sus movimientos.';
+
+  @override
+  String get accountKindCash => 'Efectivo';
+
+  @override
+  String get accountKindBank => 'Banco';
+
+  @override
+  String get accountKindCard => 'Tarjeta';
+
+  @override
+  String get accountKindSavings => 'Ahorros';
+
+  @override
+  String get accountKindOther => 'Otra';
+
+  @override
+  String setBudget(String category) {
+    return 'Presupuesto de $category';
+  }
+
+  @override
+  String budgetAmountLabel(String currency) {
+    return 'Límite mensual ($currency)';
+  }
+
+  @override
+  String get removeBudget => 'Quitar presupuesto';
+
+  @override
+  String get noBudget => 'Sin presupuesto';
+
+  @override
+  String recurringMonthly(String amount) {
+    return 'Total mensual: $amount';
+  }
+
+  @override
+  String get recurringEmpty =>
+      'Registra facturas y suscripciones para no olvidarlas.';
+
+  @override
+  String get addRecurring => 'Nuevo gasto recurrente';
+
+  @override
+  String get recurringNameLabel => 'Concepto';
+
+  @override
+  String get frequencyLabel => 'Frecuencia';
+
+  @override
+  String get freqWeekly => 'Semanal';
+
+  @override
+  String get freqMonthly => 'Mensual';
+
+  @override
+  String get freqYearly => 'Anual';
+
+  @override
+  String get subscriptionLabel => 'Es una suscripción';
+
+  @override
+  String get nextDueLabel => 'Próximo pago';
+
+  @override
+  String nextDue(String date) {
+    return 'Próximo pago: $date';
+  }
+
+  @override
+  String get payNow => 'Registrar pago';
+
+  @override
+  String get paymentRecorded => 'Pago registrado';
+
+  @override
+  String get subscriptionBadge => 'Suscripción';
+
+  @override
+  String get balancesEmpty => 'Están a mano: nadie le debe nada a nadie.';
+
+  @override
+  String owesYou(String amount) {
+    return 'Te debe $amount';
+  }
+
+  @override
+  String youOwe(String amount) {
+    return 'Le debes $amount';
+  }
+
+  @override
+  String isOwed(String amount) {
+    return 'Le deben $amount';
+  }
+
+  @override
+  String owes(String amount) {
+    return 'Debe $amount';
+  }
+
+  @override
+  String youAreOwed(String amount) {
+    return 'Te deben $amount';
+  }
+
+  @override
+  String youOweTotal(String amount) {
+    return 'Debes $amount';
+  }
+
+  @override
+  String settleSuggestion(String from, String to, String amount) {
+    return '$from → $to: $amount';
+  }
+
+  @override
+  String get suggestedPayments => 'Pagos sugeridos';
+
+  @override
+  String get settleUp => 'Registrar pago';
+
+  @override
+  String get catGroceries => 'Supermercado';
+
+  @override
+  String get catHome => 'Hogar';
+
+  @override
+  String get catUtilities => 'Servicios';
+
+  @override
+  String get catTransport => 'Transporte';
+
+  @override
+  String get catHealth => 'Salud';
+
+  @override
+  String get catEducation => 'Educación';
+
+  @override
+  String get catRestaurants => 'Restaurantes';
+
+  @override
+  String get catLeisure => 'Ocio';
+
+  @override
+  String get catShopping => 'Compras';
+
+  @override
+  String get catSubscriptions => 'Suscripciones';
+
+  @override
+  String get catOtherExpense => 'Otros gastos';
+
+  @override
+  String get catSalary => 'Salario';
+
+  @override
+  String get catOtherIncome => 'Otros ingresos';
+
+  @override
+  String get noCategory => 'Sin categoría';
 }

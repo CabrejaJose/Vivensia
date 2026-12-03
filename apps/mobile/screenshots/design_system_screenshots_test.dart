@@ -167,8 +167,8 @@ void main() {
     'próximamente',
     (t) => shot(
       t,
-      name: 'coming_soon_finances_light',
-      route: AppRoutes.module('finances'),
+      name: 'coming_soon_maintenance_light',
+      route: AppRoutes.module('maintenance'),
     ),
   );
   testWidgets(
@@ -369,5 +369,48 @@ void main() {
   testWidgets(
     'tarjetas',
     (t) => shot(t, name: 'loyalty_cards_light', route: AppRoutes.loyaltyCards),
+  );
+  testWidgets(
+    'finanzas',
+    (t) => shot(
+      t,
+      name: 'finances_light',
+      route: AppRoutes.finances,
+      size: const Size(390, 1900),
+    ),
+  );
+  testWidgets(
+    'finanzas oscuro',
+    (t) => shot(
+      t,
+      name: 'finances_dark',
+      route: AppRoutes.finances,
+      mode: ThemeMode.dark,
+      size: const Size(390, 1900),
+    ),
+  );
+  testWidgets(
+    'saldos',
+    (t) => shot(
+      t,
+      name: 'finance_balances_light',
+      route: AppRoutes.financeBalances,
+    ),
+  );
+  testWidgets(
+    'recurrentes',
+    (t) => shot(
+      t,
+      name: 'finance_recurring_light',
+      route: AppRoutes.financeRecurring,
+    ),
+  );
+  testWidgets(
+    'cuentas',
+    (t) => shot(
+      t,
+      name: 'finance_accounts_light',
+      route: AppRoutes.financeAccounts,
+    ),
   );
 }

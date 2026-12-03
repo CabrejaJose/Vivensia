@@ -14,6 +14,8 @@ import '../../features/cleaning/presentation/screens/cleaning_history_screen.dar
 import '../../features/cleaning/presentation/screens/cleaning_screen.dart';
 import '../../features/cleaning/presentation/screens/room_screen.dart';
 import '../../features/dashboard/presentation/screens/dashboard_screen.dart';
+import '../../features/finances/presentation/screens/finance_detail_screens.dart';
+import '../../features/finances/presentation/screens/finances_screen.dart';
 import '../../features/households/application/household_providers.dart';
 import '../../features/households/domain/entities/household.dart';
 import '../../features/households/presentation/screens/create_household_screen.dart';
@@ -134,6 +136,32 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: AppRoutes.family,
         builder: (context, state) => const FamilyScreen(),
       ),
+      GoRoute(
+        path: AppRoutes.finances,
+        builder: (context, state) => const FinancesScreen(),
+        routes: [
+          GoRoute(
+            path: 'transactions',
+            builder: (context, state) => const TransactionsScreen(),
+          ),
+          GoRoute(
+            path: 'accounts',
+            builder: (context, state) => const AccountsScreen(),
+          ),
+          GoRoute(
+            path: 'budgets',
+            builder: (context, state) => const BudgetsScreen(),
+          ),
+          GoRoute(
+            path: 'recurring',
+            builder: (context, state) => const RecurringScreen(),
+          ),
+          GoRoute(
+            path: 'balances',
+            builder: (context, state) => const BalancesScreen(),
+          ),
+        ],
+      ),
       StatefulShellRoute.indexedStack(
         builder: (context, state, navigationShell) =>
             AppShell(navigationShell: navigationShell),
@@ -184,6 +212,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.modulePattern,
+        // Enlaces antiguos a funciones que ya tienen pantalla propia.
+        redirect: (context, state) {
+          final module = AppModule.fromId(state.pathParameters['id']);
+          return module?.tabRoute ?? module?.screenRoute;
+        },
         builder: (context, state) {
           final module = AppModule.fromId(state.pathParameters['id']);
           return module == null

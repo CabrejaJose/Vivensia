@@ -30,6 +30,14 @@ abstract final class AppRoutes {
   static const family = '/family';
   static const profile = '/profile';
 
+  // Finanzas.
+  static const finances = '/finances';
+  static const financeTransactions = '/finances/transactions';
+  static const financeAccounts = '/finances/accounts';
+  static const financeBudgets = '/finances/budgets';
+  static const financeRecurring = '/finances/recurring';
+  static const financeBalances = '/finances/balances';
+
   /// Rutas accesibles sin sesión.
   static const authRoutes = {welcome, signIn, signUp, forgotPassword};
 

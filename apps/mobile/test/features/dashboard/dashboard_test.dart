@@ -7,6 +7,7 @@ import 'package:vivensia/features/dashboard/domain/entities/home_summary.dart';
 import 'package:vivensia/features/dashboard/domain/greeting_period.dart';
 import 'package:vivensia/features/dashboard/domain/repositories/home_summary_repository.dart';
 import 'package:vivensia/features/dashboard/presentation/screens/dashboard_screen.dart';
+import 'package:vivensia/features/finances/presentation/screens/finances_screen.dart';
 import 'package:vivensia/features/households/application/household_providers.dart';
 import 'package:vivensia/features/households/data/repositories/in_memory_household_repository.dart';
 import 'package:vivensia/features/households/domain/entities/household.dart';
@@ -167,10 +168,11 @@ void main() {
       expect(find.text('Limpieza del hogar'), findsOneWidget);
     });
 
-    testWidgets('tarjeta Finanzas abre "Próximamente"', (tester) async {
+    testWidgets('tarjeta Finanzas abre Finanzas', (tester) async {
       await pumpVivensiaApp(tester);
       await tapInScreen<DashboardScreen>(tester, 'Finanzas');
-      expect(find.text('Próximamente'), findsOneWidget);
+      expect(find.byType(FinancesScreen), findsOneWidget);
+      expect(find.text('Próximamente'), findsNothing);
     });
 
     testWidgets('tarjeta Compras abre la pestaña Compras', (tester) async {

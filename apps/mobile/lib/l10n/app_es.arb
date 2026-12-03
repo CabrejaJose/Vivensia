@@ -595,5 +595,224 @@
         "type": "String"
       }
     }
+  },
+  "financesTitle": "Finanzas",
+  "previousMonth": "Mes anterior",
+  "nextMonth": "Mes siguiente",
+  "income": "Ingresos",
+  "expenses": "Gastos",
+  "balance": "Balance",
+  "financesScopeNote": "Incluye las cuentas compartidas del hogar y tus cuentas personales.",
+  "budgetsTitle": "Presupuestos",
+  "budgetsEmpty": "Define cuánto quieres gastar por categoría este mes.",
+  "budgetUsage": "{spent} de {budget}",
+  "budgetExceeded": "Te pasaste {amount} en {category}.",
+  "spendingByCategory": "Gasto por categoría",
+  "noExpensesThisMonth": "Aún no hay gastos este mes.",
+  "recentTransactions": "Movimientos recientes",
+  "seeAll": "Ver todo",
+  "transactionsTitle": "Movimientos",
+  "noTransactions": "Todavía no hay movimientos.",
+  "accountsTitle": "Cuentas",
+  "recurringTitle": "Gastos recurrentes",
+  "balancesTitle": "Saldos entre integrantes",
+  "addTransaction": "Nuevo movimiento",
+  "transactionKindExpense": "Gasto",
+  "transactionKindIncome": "Ingreso",
+  "transactionKindSettlement": "Pago entre integrantes",
+  "amountLabel": "Importe ({currency})",
+  "accountLabel": "Cuenta",
+  "categoryLabel": "Categoría",
+  "dateLabel": "Fecha",
+  "noteLabel": "Nota (opcional)",
+  "splitEqually": "Dividir a partes iguales",
+  "splitEquallyHint": "Entre todos los integrantes del hogar.",
+  "errorAmountInvalid": "Escribe un importe mayor que 0",
+  "deleteTransaction": "Eliminar movimiento",
+  "financeError": "No pudimos guardar el cambio. Inténtalo de nuevo.",
+  "financeNoAccountTitle": "Crea tu primera cuenta",
+  "financeNoAccountMessage": "Por ejemplo, la cuenta común de la casa o tu tarjeta personal.",
+  "addAccount": "Nueva cuenta",
+  "accountNameLabel": "Nombre de la cuenta",
+  "accountKindLabel": "Tipo",
+  "accountVisibilityLabel": "Visibilidad",
+  "accountShared": "Compartida",
+  "accountPersonal": "Personal",
+  "accountPersonalHint": "Solo tú verás esta cuenta y sus movimientos.",
+  "accountSharedHint": "Todo el hogar verá esta cuenta y sus movimientos.",
+  "openingBalanceLabel": "Saldo inicial ({currency})",
+  "deleteAccount": "Eliminar cuenta",
+  "deleteAccountConfirmTitle": "¿Eliminar «{name}»?",
+  "deleteAccountConfirmMessage": "Se borrarán también sus movimientos.",
+  "accountKindCash": "Efectivo",
+  "accountKindBank": "Banco",
+  "accountKindCard": "Tarjeta",
+  "accountKindSavings": "Ahorros",
+  "accountKindOther": "Otra",
+  "setBudget": "Presupuesto de {category}",
+  "budgetAmountLabel": "Límite mensual ({currency})",
+  "removeBudget": "Quitar presupuesto",
+  "noBudget": "Sin presupuesto",
+  "recurringMonthly": "Total mensual: {amount}",
+  "recurringEmpty": "Registra facturas y suscripciones para no olvidarlas.",
+  "addRecurring": "Nuevo gasto recurrente",
+  "recurringNameLabel": "Concepto",
+  "frequencyLabel": "Frecuencia",
+  "freqWeekly": "Semanal",
+  "freqMonthly": "Mensual",
+  "freqYearly": "Anual",
+  "subscriptionLabel": "Es una suscripción",
+  "nextDueLabel": "Próximo pago",
+  "nextDue": "Próximo pago: {date}",
+  "payNow": "Registrar pago",
+  "paymentRecorded": "Pago registrado",
+  "subscriptionBadge": "Suscripción",
+  "balancesEmpty": "Están a mano: nadie le debe nada a nadie.",
+  "owesYou": "Te debe {amount}",
+  "youOwe": "Le debes {amount}",
+  "isOwed": "Le deben {amount}",
+  "owes": "Debe {amount}",
+  "youAreOwed": "Te deben {amount}",
+  "youOweTotal": "Debes {amount}",
+  "settleSuggestion": "{from} → {to}: {amount}",
+  "suggestedPayments": "Pagos sugeridos",
+  "settleUp": "Registrar pago",
+  "catGroceries": "Supermercado",
+  "catHome": "Hogar",
+  "catUtilities": "Servicios",
+  "catTransport": "Transporte",
+  "catHealth": "Salud",
+  "catEducation": "Educación",
+  "catRestaurants": "Restaurantes",
+  "catLeisure": "Ocio",
+  "catShopping": "Compras",
+  "catSubscriptions": "Suscripciones",
+  "catOtherExpense": "Otros gastos",
+  "catSalary": "Salario",
+  "catOtherIncome": "Otros ingresos",
+  "noCategory": "Sin categoría",
+  "@budgetUsage": {
+    "placeholders": {
+      "spent": {
+        "type": "String"
+      },
+      "budget": {
+        "type": "String"
+      }
+    }
+  },
+  "@budgetExceeded": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "@amountLabel": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "@deleteAccountConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@openingBalanceLabel": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "@setBudget": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "@budgetAmountLabel": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "@recurringMonthly": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@nextDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@owesYou": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@youOwe": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@youAreOwed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@youOweTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@isOwed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@owes": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@settleSuggestion": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
   }
 }

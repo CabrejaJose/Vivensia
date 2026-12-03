@@ -57,6 +57,7 @@ enum AppModule {
   /// Funciones ya implementadas con pantalla propia (fuera de las pestañas).
   String? get screenRoute => switch (this) {
     family => AppRoutes.family,
+    finances => AppRoutes.finances,
     _ => null,
   };
 

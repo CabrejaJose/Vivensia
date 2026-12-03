@@ -5,6 +5,7 @@ import 'package:vivensia/app/navigation/more_screen.dart';
 import 'package:vivensia/app/router/app_router.dart';
 import 'package:vivensia/app/router/app_routes.dart';
 import 'package:vivensia/design_system/design_system.dart';
+import 'package:vivensia/features/finances/presentation/screens/finances_screen.dart';
 
 import '../helpers/pump_app.dart';
 
@@ -63,13 +64,31 @@ void main() {
       await tester.tap(navItem('Más'));
       await settle(tester);
 
-      await tapInScreen<MoreScreen>(tester, 'Finanzas');
+      await tapInScreen<MoreScreen>(tester, 'Mantenimiento');
       expect(find.text('Próximamente'), findsOneWidget);
       expect(find.byType(NavigationBar), findsNothing);
 
       await tester.tap(find.byType(BackButton));
       await settle(tester);
       expect(find.text('Funciones'), findsOneWidget);
+    });
+
+    testWidgets('Finanzas abre su pantalla (ya no es "Próximamente")', (
+      tester,
+    ) async {
+      await pumpVivensiaApp(tester);
+      await tester.tap(navItem('Más'));
+      await settle(tester);
+      await tapInScreen<MoreScreen>(tester, 'Finanzas');
+      expect(find.byType(FinancesScreen), findsOneWidget);
+      expect(find.text('Próximamente'), findsNothing);
+    });
+
+    testWidgets('el enlace antiguo /module/finances redirige', (tester) async {
+      await pumpVivensiaApp(tester);
+      containerOf(tester).read(appRouterProvider).go('/module/finances');
+      await settle(tester);
+      expect(find.byType(FinancesScreen), findsOneWidget);
     });
 
     testWidgets('Limpieza lleva a la pestaña Tareas', (tester) async {
