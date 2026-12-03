@@ -7,6 +7,9 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fase 07 · Finanzas: cuentas compartidas y personales (privadas por RLS), movimientos,
+  categorías predeterminadas, presupuestos mensuales, gastos recurrentes, división de gastos y
+  saldos entre integrantes con pagos sugeridos. Migración + RLS + 22 pruebas SQL.
 - Fase 06 · Compras: listas colaborativas en tiempo real, pasillos sugeridos, frecuentes,
   coste estimado en la moneda del hogar, catálogo con último precio y tarjetas de fidelidad.
   Migración + RLS + 20 pruebas SQL. Tipo `Money` para importes exactos.
