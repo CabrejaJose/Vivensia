@@ -7,6 +7,9 @@ y versionado [SemVer](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Added
+- Fases 09–10 · Recetas, menús y Despensa: recetario con ingredientes interpretados y
+  raciones ajustables, menú semanal, despensa con caducidad y existencias bajas; añadir lo que
+  falta a la compra mediante contrato de `core` (ADR 0009). Migración + RLS + 20 pruebas SQL.
 - Fase 08 · Calendario: pestaña Agenda con vista de mes/semana, eventos con asistentes,
   recurrencia simple y recordatorios preparados para push; horas en la zona horaria del hogar
   (ADR 0008). Migración + RLS + 19 pruebas SQL. Componente `VivFilterChips`.

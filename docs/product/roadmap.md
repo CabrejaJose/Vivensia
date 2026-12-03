@@ -13,8 +13,8 @@ Una fase solo se marca como terminada tras superar sus pruebas y recibir aprobac
 | 06 | Compras | Listas colaborativas en tiempo real | EN REVISIÓN ([detalle](../sprints/phase-06-shopping.md)) |
 | 07 | Finanzas | Ingresos, gastos, presupuestos, cuentas compartidas | EN REVISIÓN ([detalle](../sprints/phase-07-finances.md)) |
 | 08 | Calendario | Eventos, recordatorios, calendarios familiares | EN REVISIÓN ([detalle](../sprints/phase-08-calendar.md)) |
-| 09 | Recetas y menús | Recetario, ingredientes, plan semanal | PENDIENTE |
-| 10 | Despensa | Inventario, cantidades, caducidad, movimientos | PENDIENTE |
+| 09 | Recetas y menús | Recetario, ingredientes, plan semanal | EN REVISIÓN ([detalle](../sprints/phase-09-10-recipes-pantry.md)) |
+| 10 | Despensa | Inventario, cantidades, caducidad, movimientos | EN REVISIÓN ([detalle](../sprints/phase-09-10-recipes-pantry.md)) |
 | 11 | Mantenimiento | Activos, revisiones, garantías | PENDIENTE |
 | 12 | Documentos | Almacenamiento privado/compartido (requiere modelo de amenazas) | PENDIENTE |
 | 13 | Gamificación | Puntos, logros, mascota, carga doméstica | PENDIENTE |
