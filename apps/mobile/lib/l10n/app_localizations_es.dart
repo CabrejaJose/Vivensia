@@ -2693,4 +2693,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get automationsError => 'No pudimos actualizar la automatización.';
+
+  @override
+  String get orContinueWith => 'o continúa con';
+
+  @override
+  String get continueWithGoogle => 'Continuar con Google';
 }

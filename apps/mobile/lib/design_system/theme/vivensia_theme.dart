@@ -6,8 +6,8 @@ import '../typography/vivensia_typography.dart';
 import 'vivensia_color_schemes.dart';
 import 'vivensia_colors.dart';
 
-/// Temas claro y oscuro de Vivensia sobre Material 3, personalizados para
-/// evitar la apariencia Material por defecto.
+/// Temas claro y oscuro de Vivensia sobre Material 3, personalizados con
+/// estética moderna, profundidad por capas y controles táctiles refinados.
 abstract final class VivensiaTheme {
   static ThemeData get light =>
       _build(VivensiaColorSchemes.light, VivensiaColors.light);
@@ -19,7 +19,7 @@ abstract final class VivensiaTheme {
     final text = VivensiaTypography.textTheme(viv.textPrimary);
     final isDark = scheme.brightness == Brightness.dark;
 
-    const buttonShape = RoundedRectangleBorder(borderRadius: VivRadius.lgAll);
+    const buttonShape = RoundedRectangleBorder(borderRadius: VivRadius.pillAll);
     const buttonSize = Size(VivSize.minTouchTarget, VivSize.buttonHeight);
     const buttonPadding = EdgeInsets.symmetric(horizontal: VivSpacing.xl);
 
@@ -27,7 +27,7 @@ abstract final class VivensiaTheme {
       Color color, [
       double width = VivSize.borderThin,
     ]) => OutlineInputBorder(
-      borderRadius: VivRadius.mdAll,
+      borderRadius: VivRadius.lgAll,
       borderSide: BorderSide(color: color, width: width),
     );
 
@@ -68,6 +68,7 @@ abstract final class VivensiaTheme {
           minimumSize: buttonSize,
           padding: buttonPadding,
           shape: buttonShape,
+          elevation: 0,
           textStyle: text.labelLarge,
         ),
       ),
@@ -76,8 +77,11 @@ abstract final class VivensiaTheme {
           minimumSize: buttonSize,
           padding: buttonPadding,
           shape: buttonShape,
+          backgroundColor: isDark
+              ? scheme.surfaceContainerHigh
+              : scheme.surface,
           foregroundColor: viv.link,
-          side: BorderSide(color: scheme.outline),
+          side: BorderSide(color: scheme.outlineVariant, width: 1.2),
           textStyle: text.labelLarge,
         ),
       ),
@@ -101,12 +105,11 @@ abstract final class VivensiaTheme {
       floatingActionButtonTheme: FloatingActionButtonThemeData(
         backgroundColor: scheme.primary,
         foregroundColor: scheme.onPrimary,
-        // Diseño plano: sin sombra, como el resto de superficies.
-        elevation: 0,
-        focusElevation: 0,
-        hoverElevation: 0,
-        highlightElevation: 0,
-        shape: const RoundedRectangleBorder(borderRadius: VivRadius.lgAll),
+        elevation: isDark ? 4 : 3,
+        focusElevation: 4,
+        hoverElevation: 5,
+        highlightElevation: 2,
+        shape: const RoundedRectangleBorder(borderRadius: VivRadius.pillAll),
         extendedTextStyle: text.labelLarge,
       ),
       inputDecorationTheme: InputDecorationTheme(
@@ -117,14 +120,17 @@ abstract final class VivensiaTheme {
           vertical: VivSpacing.lg,
         ),
         labelStyle: text.bodyLarge?.copyWith(color: viv.textSecondary),
-        floatingLabelStyle: text.bodyMedium?.copyWith(color: viv.link),
+        floatingLabelStyle: text.bodyMedium?.copyWith(
+          color: viv.link,
+          fontWeight: FontWeight.w600,
+        ),
         hintStyle: text.bodyLarge?.copyWith(color: viv.textSecondary),
         helperStyle: text.bodySmall?.copyWith(color: viv.textSecondary),
         errorStyle: text.bodySmall?.copyWith(color: scheme.error),
         prefixIconColor: viv.textSecondary,
         suffixIconColor: viv.textSecondary,
         border: inputBorder(scheme.outlineVariant),
-        enabledBorder: inputBorder(scheme.outline),
+        enabledBorder: inputBorder(scheme.outlineVariant, 1.2),
         focusedBorder: inputBorder(scheme.primary, VivSize.borderFocus),
         errorBorder: inputBorder(scheme.error),
         focusedErrorBorder: inputBorder(scheme.error, VivSize.borderFocus),
@@ -143,7 +149,10 @@ abstract final class VivensiaTheme {
       dialogTheme: DialogThemeData(
         backgroundColor: scheme.surface,
         surfaceTintColor: Colors.transparent,
-        shape: const RoundedRectangleBorder(borderRadius: VivRadius.xxlAll),
+        shape: RoundedRectangleBorder(
+          borderRadius: VivRadius.xxlAll,
+          side: BorderSide(color: scheme.outlineVariant),
+        ),
         titleTextStyle: text.headlineSmall,
         contentTextStyle: text.bodyLarge?.copyWith(color: viv.textSecondary),
       ),
@@ -160,18 +169,20 @@ abstract final class VivensiaTheme {
         ),
       ),
       navigationBarTheme: NavigationBarThemeData(
-        backgroundColor: scheme.surface,
+        backgroundColor: Colors.transparent,
         surfaceTintColor: Colors.transparent,
-        indicatorColor: scheme.primaryContainer,
+        indicatorColor: scheme.primary,
+        indicatorShape: const StadiumBorder(),
         elevation: 0,
-        height: 72,
+        height: 68,
         labelTextStyle: WidgetStateProperty.resolveWith(
           (states) => text.labelMedium?.copyWith(
+            fontSize: 12,
             color: states.contains(WidgetState.selected)
-                ? viv.textPrimary
+                ? viv.link
                 : viv.textSecondary,
             fontWeight: states.contains(WidgetState.selected)
-                ? FontWeight.w600
+                ? FontWeight.w700
                 : FontWeight.w500,
           ),
         ),
@@ -179,7 +190,7 @@ abstract final class VivensiaTheme {
           (states) => IconThemeData(
             size: VivSize.iconLg,
             color: states.contains(WidgetState.selected)
-                ? scheme.onPrimaryContainer
+                ? scheme.onPrimary
                 : viv.textSecondary,
           ),
         ),
@@ -187,10 +198,13 @@ abstract final class VivensiaTheme {
       chipTheme: ChipThemeData(
         shape: const RoundedRectangleBorder(borderRadius: VivRadius.pillAll),
         side: BorderSide(color: scheme.outlineVariant),
-        backgroundColor: scheme.surface,
+        backgroundColor: isDark ? scheme.surfaceContainerHigh : scheme.surface,
         selectedColor: scheme.primaryContainer,
         labelStyle: text.labelMedium?.copyWith(color: viv.textPrimary),
-        padding: const EdgeInsets.symmetric(horizontal: VivSpacing.md),
+        padding: const EdgeInsets.symmetric(
+          horizontal: VivSpacing.md,
+          vertical: VivSpacing.xs,
+        ),
         showCheckmark: false,
       ),
       segmentedButtonTheme: SegmentedButtonThemeData(
@@ -201,17 +215,21 @@ abstract final class VivensiaTheme {
           ),
           selectedBackgroundColor: scheme.primaryContainer,
           selectedForegroundColor: scheme.onPrimaryContainer,
+          backgroundColor: isDark
+              ? scheme.surfaceContainerHigh
+              : scheme.surface,
           foregroundColor: viv.textPrimary,
-          side: BorderSide(color: scheme.outline),
-          textStyle: text.labelMedium,
+          side: BorderSide(color: scheme.outlineVariant),
+          shape: const RoundedRectangleBorder(borderRadius: VivRadius.pillAll),
+          textStyle: text.labelMedium?.copyWith(fontWeight: FontWeight.w600),
         ),
       ),
       listTileTheme: ListTileThemeData(
         contentPadding: const EdgeInsets.symmetric(horizontal: VivSpacing.lg),
         minVerticalPadding: VivSpacing.md,
-        minTileHeight: 56,
+        minTileHeight: 58,
         shape: const RoundedRectangleBorder(borderRadius: VivRadius.lgAll),
-        titleTextStyle: text.bodyLarge?.copyWith(fontWeight: FontWeight.w500),
+        titleTextStyle: text.bodyLarge?.copyWith(fontWeight: FontWeight.w600),
         subtitleTextStyle: text.bodyMedium?.copyWith(color: viv.textSecondary),
         iconColor: viv.textSecondary,
       ),

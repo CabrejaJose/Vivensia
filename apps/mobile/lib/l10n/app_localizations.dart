@@ -4717,6 +4717,18 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'No pudimos actualizar la automatización.'**
   String get automationsError;
+
+  /// No description provided for @orContinueWith.
+  ///
+  /// In es, this message translates to:
+  /// **'o continúa con'**
+  String get orContinueWith;
+
+  /// No description provided for @continueWithGoogle.
+  ///
+  /// In es, this message translates to:
+  /// **'Continuar con Google'**
+  String get continueWithGoogle;
 }
 
 class _AppLocalizationsDelegate

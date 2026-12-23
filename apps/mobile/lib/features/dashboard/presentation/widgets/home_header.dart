@@ -8,7 +8,7 @@ import '../../../../l10n/app_localizations.dart';
 import '../../../households/presentation/widgets/household_switcher_sheet.dart';
 import '../../domain/greeting_period.dart';
 
-/// Selector de hogar, notificaciones y saludo.
+/// Selector de hogar en píldora táctil, notificaciones y saludo expresivo.
 class HomeHeader extends StatelessWidget {
   const HomeHeader({
     required this.householdName,
@@ -27,7 +27,9 @@ class HomeHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
     final viv = context.vivColors;
+    final isDark = scheme.brightness == Brightness.dark;
     final name = userName?.trim();
     final hasName = name != null && name.isNotEmpty;
     final (greeting, icon) = switch (period) {
@@ -51,55 +53,120 @@ class HomeHeader extends StatelessWidget {
         Row(
           children: [
             Expanded(
-              child: Semantics(
-                button: true,
-                hint: l10n.householdSwitcherHint,
-                child: InkWell(
-                  borderRadius: VivRadius.mdAll,
-                  onTap: () => showHouseholdSwitcher(context),
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(
-                      minHeight: VivSize.minTouchTarget,
-                    ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        Text(
-                          l10n.myHousehold.toUpperCase(),
-                          style: text.labelSmall?.copyWith(color: viv.link),
-                        ),
-                        Row(
-                          children: [
-                            Flexible(
-                              child: Text(
-                                householdName,
-                                style: text.titleMedium,
-                                overflow: TextOverflow.ellipsis,
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: Semantics(
+                  button: true,
+                  hint: l10n.householdSwitcherHint,
+                  child: VivPressableScale(
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: isDark
+                            ? scheme.surfaceContainerHigh
+                            : scheme.surface,
+                        borderRadius: VivRadius.pillAll,
+                        border: Border.all(color: scheme.outlineVariant),
+                        boxShadow: isDark
+                            ? VivElevation.darkLow
+                            : VivElevation.low,
+                      ),
+                      child: Material(
+                        type: MaterialType.transparency,
+                        borderRadius: VivRadius.pillAll,
+                        clipBehavior: Clip.antiAlias,
+                        child: InkWell(
+                          onTap: () => showHouseholdSwitcher(context),
+                          borderRadius: VivRadius.pillAll,
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(
+                              minHeight: VivSize.minTouchTarget,
+                            ),
+                            child: Padding(
+                              padding: const EdgeInsets.fromLTRB(
+                                VivSpacing.sm,
+                                VivSpacing.xs,
+                                VivSpacing.md,
+                                VivSpacing.xs,
+                              ),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Container(
+                                    width: 32,
+                                    height: 32,
+                                    decoration: BoxDecoration(
+                                      color: scheme.primaryContainer,
+                                      shape: BoxShape.circle,
+                                    ),
+                                    child: Icon(
+                                      LucideIcons.house,
+                                      size: VivSize.iconSm,
+                                      color: scheme.onPrimaryContainer,
+                                    ),
+                                  ),
+                                  const SizedBox(width: VivSpacing.sm),
+                                  Flexible(
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      mainAxisSize: MainAxisSize.min,
+                                      children: [
+                                        Text(
+                                          l10n.myHousehold.toUpperCase(),
+                                          style: text.labelSmall?.copyWith(
+                                            color: viv.link,
+                                            fontSize: 10,
+                                          ),
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                        ),
+                                        Text(
+                                          householdName,
+                                          style: text.titleSmall,
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                  const SizedBox(width: VivSpacing.xs),
+                                  Icon(
+                                    LucideIcons.chevronDown,
+                                    size: VivSize.iconSm,
+                                    color: viv.textSecondary,
+                                  ),
+                                ],
                               ),
                             ),
-                            const SizedBox(width: VivSpacing.xs),
-                            const Icon(
-                              LucideIcons.chevronDown,
-                              size: VivSize.iconMd,
-                            ),
-                          ],
+                          ),
                         ),
-                      ],
+                      ),
                     ),
                   ),
                 ),
               ),
             ),
-            IconButton(
-              tooltip: l10n.notifications,
-              icon: const Icon(LucideIcons.bell),
-              onPressed: () => context.push(AppModule.notifications.route),
+            const SizedBox(width: VivSpacing.sm),
+            VivPressableScale(
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: isDark ? scheme.surfaceContainerHigh : scheme.surface,
+                  shape: BoxShape.circle,
+                  border: Border.all(color: scheme.outlineVariant),
+                  boxShadow: isDark ? VivElevation.darkLow : VivElevation.low,
+                ),
+                child: IconButton(
+                  tooltip: l10n.notifications,
+                  icon: const Icon(LucideIcons.bell, size: VivSize.iconMd),
+                  onPressed: () => context.push(AppModule.notifications.route),
+                ),
+              ),
             ),
           ],
         ),
         const SizedBox(height: VivSpacing.xl),
         Row(
+          crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             Flexible(
               child: Semantics(
@@ -108,7 +175,16 @@ class HomeHeader extends StatelessWidget {
               ),
             ),
             const SizedBox(width: VivSpacing.sm),
-            Icon(icon, color: viv.gold, size: VivSize.iconXl),
+            Container(
+              width: 36,
+              height: 36,
+              decoration: BoxDecoration(
+                color: viv.goldContainer,
+                shape: BoxShape.circle,
+                border: Border.all(color: viv.gold.withValues(alpha: 0.35)),
+              ),
+              child: Icon(icon, color: viv.gold, size: VivSize.iconMd),
+            ),
           ],
         ),
         const SizedBox(height: VivSpacing.xs),

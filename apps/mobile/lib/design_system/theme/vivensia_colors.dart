@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../tokens/color_tokens.dart';
 
 /// Colores semánticos que Material 3 no cubre: fondo de pantalla,
-/// estados (éxito, aviso, información) y el dorado de logros.
+/// estados (éxito, aviso, información), superficies hero y acentos Bento.
 @immutable
 class VivensiaColors extends ThemeExtension<VivensiaColors> {
   const VivensiaColors({
@@ -29,9 +29,18 @@ class VivensiaColors extends ThemeExtension<VivensiaColors> {
     required this.decorativeTerracotta,
     required this.skeletonBase,
     required this.skeletonHighlight,
+    required this.heroGradientStart,
+    required this.heroGradientEnd,
+    required this.heroSurfaceStart,
+    required this.heroSurfaceEnd,
+    required this.onHeroSurface,
+    required this.accentGradientStart,
+    required this.accentGradientEnd,
+    required this.cardHighlight,
+    required this.ambientGlow,
   });
 
-  /// Fondo de las pantallas (crema en claro, verde muy oscuro en oscuro).
+  /// Fondo de las pantallas (perla limpio en claro, medianoche en oscuro).
   final Color background;
   final Color textPrimary;
   final Color textSecondary;
@@ -53,11 +62,22 @@ class VivensiaColors extends ThemeExtension<VivensiaColors> {
   final Color goldContainer;
   final Color onGoldContainer;
 
-  /// Solo ilustraciones/decoración: no usar como color de texto.
+  /// Solo ilustraciones/decoración/barras: no usar como color de texto.
   final Color decorativeSage;
   final Color decorativeTerracotta;
   final Color skeletonBase;
   final Color skeletonHighlight;
+
+  /// Gradientes para tarjetas tonales y tarjeta Hero principal azul-índigo.
+  final Color heroGradientStart;
+  final Color heroGradientEnd;
+  final Color heroSurfaceStart;
+  final Color heroSurfaceEnd;
+  final Color onHeroSurface;
+  final Color accentGradientStart;
+  final Color accentGradientEnd;
+  final Color cardHighlight;
+  final Color ambientGlow;
 
   static const light = VivensiaColors(
     background: VivensiaPalette.cream50,
@@ -82,6 +102,15 @@ class VivensiaColors extends ThemeExtension<VivensiaColors> {
     decorativeTerracotta: VivensiaPalette.terracotta400,
     skeletonBase: VivensiaPalette.neutral150,
     skeletonHighlight: VivensiaPalette.neutral50,
+    heroGradientStart: VivensiaPalette.sage50,
+    heroGradientEnd: VivensiaPalette.sage200,
+    heroSurfaceStart: VivensiaPalette.heroIndigoDeep,
+    heroSurfaceEnd: VivensiaPalette.heroIndigoBright,
+    onHeroSurface: VivensiaPalette.white,
+    accentGradientStart: VivensiaPalette.terracotta100,
+    accentGradientEnd: VivensiaPalette.terracotta200,
+    cardHighlight: Color(0xD9FFFFFF),
+    ambientGlow: Color(0x1C3B5BDB),
   );
 
   static const dark = VivensiaColors(
@@ -107,6 +136,15 @@ class VivensiaColors extends ThemeExtension<VivensiaColors> {
     decorativeTerracotta: VivensiaPalette.terracotta400,
     skeletonBase: VivensiaPalette.neutralDark850,
     skeletonHighlight: VivensiaPalette.neutralDark800,
+    heroGradientStart: VivensiaPalette.green800,
+    heroGradientEnd: VivensiaPalette.green850,
+    heroSurfaceStart: VivensiaPalette.heroIndigoDarkStart,
+    heroSurfaceEnd: VivensiaPalette.heroIndigoDarkEnd,
+    onHeroSurface: VivensiaPalette.white,
+    accentGradientStart: VivensiaPalette.terracotta800,
+    accentGradientEnd: VivensiaPalette.terracotta850,
+    cardHighlight: Color(0x1FFFFFFF),
+    ambientGlow: Color(0x283B5BDB),
   );
 
   @override
@@ -139,6 +177,15 @@ class VivensiaColors extends ThemeExtension<VivensiaColors> {
       decorativeTerracotta: l(decorativeTerracotta, other.decorativeTerracotta),
       skeletonBase: l(skeletonBase, other.skeletonBase),
       skeletonHighlight: l(skeletonHighlight, other.skeletonHighlight),
+      heroGradientStart: l(heroGradientStart, other.heroGradientStart),
+      heroGradientEnd: l(heroGradientEnd, other.heroGradientEnd),
+      heroSurfaceStart: l(heroSurfaceStart, other.heroSurfaceStart),
+      heroSurfaceEnd: l(heroSurfaceEnd, other.heroSurfaceEnd),
+      onHeroSurface: l(onHeroSurface, other.onHeroSurface),
+      accentGradientStart: l(accentGradientStart, other.accentGradientStart),
+      accentGradientEnd: l(accentGradientEnd, other.accentGradientEnd),
+      cardHighlight: l(cardHighlight, other.cardHighlight),
+      ambientGlow: l(ambientGlow, other.ambientGlow),
     );
   }
 }

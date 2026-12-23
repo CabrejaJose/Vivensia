@@ -1,10 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../tokens/tokens.dart';
+import 'viv_motion.dart';
 
 enum VivButtonVariant { primary, secondary, tertiary, destructive }
 
-/// Botón de Vivensia con variantes, icono opcional y estado de carga.
+/// Botón táctil de Vivensia con variantes, icono opcional, micro-escala al
+/// presionar y estado de carga.
 ///
 /// Mientras [isLoading] es `true`, el botón se deshabilita para evitar
 /// envíos duplicados.
@@ -70,10 +72,24 @@ class VivButton extends StatelessWidget {
     );
 
     final button = switch (variant) {
-      VivButtonVariant.primary => FilledButton(
-        onPressed: callback,
-        style: sizeStyle,
-        child: child,
+      VivButtonVariant.primary => DecoratedBox(
+        decoration: BoxDecoration(
+          borderRadius: VivRadius.pillAll,
+          boxShadow: callback != null
+              ? [
+                  BoxShadow(
+                    color: scheme.primary.withValues(alpha: 0.24),
+                    blurRadius: 16,
+                    offset: const Offset(0, 6),
+                  ),
+                ]
+              : VivElevation.none,
+        ),
+        child: FilledButton(
+          onPressed: callback,
+          style: sizeStyle,
+          child: child,
+        ),
       ),
       VivButtonVariant.secondary => OutlinedButton(
         onPressed: callback,
@@ -99,7 +115,11 @@ class VivButton extends StatelessWidget {
       button: true,
       enabled: callback != null,
       liveRegion: isLoading,
-      child: button,
+      child: VivPressableScale(
+        enabled: callback != null,
+        pressedScale: 0.97,
+        child: button,
+      ),
     );
   }
 }

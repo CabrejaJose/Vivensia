@@ -24,19 +24,41 @@ class DashboardScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final summary = ref.watch(homeSummaryProvider);
+    final viv = context.vivColors;
 
     return Scaffold(
-      body: SafeArea(
-        child: summary.when(
-          data: (data) => _Content(summary: data),
-          loading: () => const _Frame(children: [DashboardSkeleton()]),
-          error: (error, stackTrace) => VivErrorState(
-            title: l10n.errorGenericTitle,
-            message: l10n.errorGenericMessage,
-            retryLabel: l10n.retry,
-            onRetry: () => ref.invalidate(homeSummaryProvider),
+      body: Stack(
+        children: [
+          Positioned(
+            top: -120,
+            left: -80,
+            right: -80,
+            height: 320,
+            child: IgnorePointer(
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: RadialGradient(
+                    center: const Alignment(0, -0.3),
+                    radius: 0.9,
+                    colors: [viv.ambientGlow, viv.background.withValues(alpha: 0)],
+                  ),
+                ),
+              ),
+            ),
           ),
-        ),
+          SafeArea(
+            child: summary.when(
+              data: (data) => _Content(summary: data),
+              loading: () => const _Frame(children: [DashboardSkeleton()]),
+              error: (error, stackTrace) => VivErrorState(
+                title: l10n.errorGenericTitle,
+                message: l10n.errorGenericMessage,
+                retryLabel: l10n.retry,
+                onRetry: () => ref.invalidate(homeSummaryProvider),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -78,32 +100,41 @@ class _Content extends ConsumerWidget {
     final now = ref.watch(clockProvider)();
     return _Frame(
       children: [
-        HomeHeader(
-          householdName: switch (ref.watch(activeHouseholdProvider)) {
-            final h? => l10n.householdName(h),
-            null => l10n.demoHouseholdName,
-          },
-          period: greetingPeriodOf(now),
-          userName: ref.watch(myProfileProvider).value?.displayName,
+        VivFadeSlideIn(
+          index: 0,
+          child: HomeHeader(
+            householdName: switch (ref.watch(activeHouseholdProvider)) {
+              final h? => l10n.householdName(h),
+              null => l10n.demoHouseholdName,
+            },
+            period: greetingPeriodOf(now),
+            userName: ref.watch(myProfileProvider).value?.displayName,
+          ),
         ),
         if (summary.isDemo) ...[
           const SizedBox(height: VivSpacing.md),
-          Align(
-            alignment: Alignment.centerLeft,
-            child: VivBadge(
-              label: l10n.showcaseDemoData,
-              tone: VivBadgeTone.info,
+          VivFadeSlideIn(
+            index: 1,
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: VivBadge(
+                label: l10n.showcaseDemoData,
+                tone: VivBadgeTone.info,
+              ),
             ),
           ),
         ],
         const SizedBox(height: VivSpacing.xl),
-        TodaySummaryCard(summary: summary),
+        VivFadeSlideIn(index: 1, child: TodaySummaryCard(summary: summary)),
         const SizedBox(height: VivSpacing.xxl),
-        VivSectionHeader(title: l10n.organizeYourHome),
+        VivFadeSlideIn(
+          index: 2,
+          child: VivSectionHeader(title: l10n.organizeYourHome),
+        ),
         const SizedBox(height: VivSpacing.md),
         ModuleGrid(summary: summary),
         const SizedBox(height: VivSpacing.xl),
-        const AssistantCard(),
+        const VivFadeSlideIn(index: 5, child: AssistantCard()),
       ],
     );
   }

@@ -104,6 +104,17 @@ void main() {
       expect(repo.lastEmail, 'ana@example.com');
       expect(find.text('Buenos días'), findsOneWidget);
     });
+
+    testWidgets('continuar con Google entra en Inicio', (tester) async {
+      final repo = await openSignIn(tester);
+      final googleBtn = find.text('Continuar con Google');
+      await tester.ensureVisible(googleBtn);
+      await tester.pump();
+      await tester.tap(googleBtn);
+      await settle(tester);
+      expect(repo.calls, ['signInWithGoogle']);
+      expect(find.text('Buenos días'), findsOneWidget);
+    });
   });
 
   group('Registro', () {

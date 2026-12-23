@@ -56,6 +56,12 @@ class FakeAuthRepository implements AuthRepository {
   }
 
   @override
+  Future<void> signInWithGoogle() async {
+    await _step('signInWithGoogle');
+    _emit(const AuthUser(id: 'google-1', email: 'ana.google@example.com'));
+  }
+
+  @override
   Future<SignUpOutcome> signUpWithEmail({
     required String email,
     required String password,

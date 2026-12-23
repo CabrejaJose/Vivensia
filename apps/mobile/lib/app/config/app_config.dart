@@ -22,6 +22,7 @@ class AppConfig {
     required this.environment,
     this.supabaseUrl = '',
     this.supabasePublishableKey = '',
+    this.authPreview = false,
   });
 
   factory AppConfig.fromEnvironment() => AppConfig(
@@ -32,6 +33,7 @@ class AppConfig {
     supabasePublishableKey: const String.fromEnvironment(
       'SUPABASE_PUBLISHABLE_KEY',
     ).trim(),
+    authPreview: const bool.fromEnvironment('AUTH_PREVIEW'),
   );
 
   final AppEnvironment environment;
@@ -41,6 +43,9 @@ class AppConfig {
 
   /// Clave publicable (antes "anon"), protegida por RLS. Nunca `service_role`.
   final String supabasePublishableKey;
+
+  /// Si es `true` sin backend, arranca en el flujo de auth en modo vista previa.
+  final bool authPreview;
 
   bool get isProduction => environment == AppEnvironment.production;
 

@@ -5,6 +5,9 @@ import '../../domain/entities/auth_user.dart';
 import '../../domain/repositories/auth_repository.dart';
 import '../auth_error_mapper.dart';
 
+/// Esquema de retorno OAuth registrado en Android e iOS.
+const authOAuthRedirectUrl = 'com.vivensia.app://login-callback/';
+
 /// Implementación con Supabase Auth.
 class SupabaseAuthRepository implements AuthRepository {
   SupabaseAuthRepository(this._auth);
@@ -35,6 +38,18 @@ class SupabaseAuthRepository implements AuthRepository {
     required String password,
   }) =>
       _guard(() => _auth.signInWithPassword(email: email, password: password));
+
+  @override
+  Future<void> signInWithGoogle() => _guard(() async {
+    final launched = await _auth.signInWithOAuth(
+      OAuthProvider.google,
+      redirectTo: authOAuthRedirectUrl,
+      authScreenLaunchMode: LaunchMode.externalApplication,
+    );
+    if (!launched) {
+      throw AuthFailure.unexpected;
+    }
+  });
 
   @override
   Future<SignUpOutcome> signUpWithEmail({

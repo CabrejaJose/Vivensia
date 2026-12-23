@@ -10,6 +10,7 @@ import '../../application/auth_providers.dart';
 import '../../domain/auth_failure.dart';
 import '../../domain/auth_validators.dart';
 import '../auth_messages.dart';
+import '../widgets/auth_wave_scaffold.dart';
 
 class ForgotPasswordScreen extends ConsumerStatefulWidget {
   const ForgotPasswordScreen({super.key});
@@ -51,23 +52,69 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    return VivFormLayout(
+    final text = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+
+    if (_sent) {
+      return Scaffold(
+        backgroundColor: scheme.surface,
+        body: SafeArea(
+          child: Center(
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.all(VivSpacing.xl),
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 440),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    const Center(child: AuthEnvelopeSeal()),
+                    const SizedBox(height: VivSpacing.xl),
+                    VivFadeSlideIn(
+                      index: 0,
+                      child: Semantics(
+                        header: true,
+                        child: Text(
+                          l10n.forgotPasswordTitle,
+                          style: text.headlineLarge,
+                          textAlign: TextAlign.center,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: VivSpacing.lg),
+                    const Center(child: AuthFlowerVerifiedBadge()),
+                    const SizedBox(height: VivSpacing.xl),
+                    VivFadeSlideIn(
+                      index: 2,
+                      child: VivNotice(
+                        message: l10n.resetLinkSentMessage,
+                        tone: VivNoticeTone.success,
+                      ),
+                    ),
+                    const SizedBox(height: VivSpacing.xl),
+                    VivFadeSlideIn(
+                      index: 3,
+                      child: VivButton(
+                        label: l10n.backToSignIn,
+                        expand: true,
+                        onPressed: () => context.go(AppRoutes.signIn),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
+    return AuthWaveScaffold(
       title: l10n.forgotPasswordTitle,
-      subtitle: _sent ? null : l10n.forgotPasswordSubtitle,
+      subtitle: l10n.forgotPasswordSubtitle,
       children: [
-        if (_sent) ...[
-          VivNotice(
-            message: l10n.resetLinkSentMessage,
-            tone: VivNoticeTone.success,
-          ),
-          const SizedBox(height: VivSpacing.xl),
-          VivButton(
-            label: l10n.backToSignIn,
-            expand: true,
-            onPressed: () => context.go(AppRoutes.signIn),
-          ),
-        ] else ...[
-          Form(
+        VivFadeSlideIn(
+          index: 2,
+          child: Form(
             key: _formKey,
             child: VivTextField(
               label: l10n.fieldEmailLabel,
@@ -81,21 +128,27 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
               validator: (v) => l10n.emailError(validateEmail(v ?? '')),
             ),
           ),
-          if (_failure != null) ...[
-            const SizedBox(height: VivSpacing.lg),
-            VivNotice(
+        ),
+        if (_failure != null) ...[
+          const SizedBox(height: VivSpacing.lg),
+          VivFadeSlideIn(
+            index: 0,
+            child: VivNotice(
               message: l10n.authFailure(_failure!),
               tone: VivNoticeTone.error,
             ),
-          ],
-          const SizedBox(height: VivSpacing.xl),
-          VivButton(
+          ),
+        ],
+        const SizedBox(height: VivSpacing.xl),
+        VivFadeSlideIn(
+          index: 3,
+          child: VivButton(
             label: _submitting ? l10n.sendingResetLink : l10n.sendResetLink,
             isLoading: _submitting,
             expand: true,
             onPressed: _submit,
           ),
-        ],
+        ),
       ],
     );
   }

@@ -5,8 +5,8 @@ import '../tokens/tokens.dart';
 
 enum VivBadgeTone { neutral, primary, success, warning, danger, info, gold }
 
-/// Etiqueta compacta de estado. El color nunca es el único portador de
-/// significado: siempre acompaña un texto.
+/// Etiqueta compacta de estado con borde hairline tintado. El color nunca es
+/// el único portador de significado: siempre acompaña un texto.
 class VivBadge extends StatelessWidget {
   const VivBadge({
     required this.label,
@@ -23,21 +23,50 @@ class VivBadge extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final viv = context.vivColors;
-    final (Color bg, Color fg) = switch (tone) {
-      VivBadgeTone.neutral => (scheme.surfaceContainerHighest, viv.textPrimary),
+    final (Color bg, Color fg, Color border) = switch (tone) {
+      VivBadgeTone.neutral => (
+        scheme.surfaceContainerHighest,
+        viv.textPrimary,
+        scheme.outlineVariant,
+      ),
       VivBadgeTone.primary => (
         scheme.primaryContainer,
         scheme.onPrimaryContainer,
+        scheme.primary.withValues(alpha: 0.22),
       ),
-      VivBadgeTone.success => (viv.successContainer, viv.onSuccessContainer),
-      VivBadgeTone.warning => (viv.warningContainer, viv.onWarningContainer),
-      VivBadgeTone.danger => (scheme.errorContainer, scheme.onErrorContainer),
-      VivBadgeTone.info => (viv.infoContainer, viv.onInfoContainer),
-      VivBadgeTone.gold => (viv.goldContainer, viv.onGoldContainer),
+      VivBadgeTone.success => (
+        viv.successContainer,
+        viv.onSuccessContainer,
+        viv.success.withValues(alpha: 0.24),
+      ),
+      VivBadgeTone.warning => (
+        viv.warningContainer,
+        viv.onWarningContainer,
+        viv.warning.withValues(alpha: 0.24),
+      ),
+      VivBadgeTone.danger => (
+        scheme.errorContainer,
+        scheme.onErrorContainer,
+        scheme.error.withValues(alpha: 0.24),
+      ),
+      VivBadgeTone.info => (
+        viv.infoContainer,
+        viv.onInfoContainer,
+        viv.info.withValues(alpha: 0.24),
+      ),
+      VivBadgeTone.gold => (
+        viv.goldContainer,
+        viv.onGoldContainer,
+        viv.gold.withValues(alpha: 0.32),
+      ),
     };
 
     return DecoratedBox(
-      decoration: BoxDecoration(color: bg, borderRadius: VivRadius.pillAll),
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: VivRadius.pillAll,
+        border: Border.all(color: border),
+      ),
       child: Padding(
         padding: const EdgeInsets.symmetric(
           horizontal: VivSpacing.md,
@@ -55,8 +84,10 @@ class VivBadge extends StatelessWidget {
                 label,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: Theme.of(context).textTheme.labelMedium
-                    ?.copyWith(color: fg, fontWeight: FontWeight.w600),
+                style: Theme.of(context).textTheme.labelMedium?.copyWith(
+                  color: fg,
+                  fontWeight: FontWeight.w600,
+                ),
               ),
             ),
           ],

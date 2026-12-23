@@ -1362,5 +1362,7 @@
   "rulePantryLowToShoppingDesc": "Envía lo que queda por debajo del mínimo a tu lista activa.",
   "automationsRestockNow": "Reponer despensa ahora",
   "automationsRestockNothing": "No hay productos por debajo del mínimo.",
-  "automationsError": "No pudimos actualizar la automatización."
+  "automationsError": "No pudimos actualizar la automatización.",
+  "orContinueWith": "o continúa con",
+  "continueWithGoogle": "Continuar con Google"
 }

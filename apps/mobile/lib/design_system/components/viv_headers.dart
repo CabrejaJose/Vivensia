@@ -79,7 +79,7 @@ class VivSectionHeader extends StatelessWidget {
         Expanded(
           child: Semantics(
             header: true,
-            child: Text(title, style: Theme.of(context).textTheme.titleMedium),
+            child: Text(title, style: Theme.of(context).textTheme.titleLarge),
           ),
         ),
         if (actionLabel != null && onAction != null)

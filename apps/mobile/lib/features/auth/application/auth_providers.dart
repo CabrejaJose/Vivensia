@@ -36,6 +36,8 @@ class AuthActions {
         password: password,
       );
 
+  Future<void> signInWithGoogle() => _repository.signInWithGoogle();
+
   Future<SignUpOutcome> signUp({
     required String email,
     required String password,

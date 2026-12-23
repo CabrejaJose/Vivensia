@@ -13,6 +13,9 @@ abstract interface class AuthRepository {
     required String password,
   });
 
+  /// Inicia sesión con Google mediante OAuth + PKCE.
+  Future<void> signInWithGoogle();
+
   Future<SignUpOutcome> signUpWithEmail({
     required String email,
     required String password,

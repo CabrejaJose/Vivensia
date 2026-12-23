@@ -4,7 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../theme/vivensia_colors.dart';
 import '../tokens/tokens.dart';
 
-/// Elemento de lista con icono en contenedor tonal.
+/// Elemento de lista con icono en contenedor tonal con borde hairline sutil.
 class VivListTile extends StatelessWidget {
   const VivListTile({
     required this.title,
@@ -31,11 +31,14 @@ class VivListTile extends StatelessWidget {
       leading: icon == null
           ? null
           : Container(
-              width: 40,
-              height: 40,
+              width: 42,
+              height: 42,
               decoration: BoxDecoration(
                 color: scheme.primaryContainer,
                 borderRadius: VivRadius.mdAll,
+                border: Border.all(
+                  color: scheme.primary.withValues(alpha: 0.14),
+                ),
               ),
               child: Icon(
                 icon,

@@ -15,8 +15,8 @@ Future<SupabaseClient?> initializeSupabase(AppConfig config) async {
       authFlowType: AuthFlowType.pkce,
       localStorage: SecureSessionStorage(),
       pkceAsyncStorage: SecurePkceStorage(),
-      // Los enlaces profundos de auth se gestionan en el Hito 2.4.
-      detectSessionInUri: false,
+      // Captura el retorno PKCE de OAuth (p. ej. com.vivensia.app://login-callback/).
+      detectSessionInUri: true,
     ),
     debug: false,
   );

@@ -7,6 +7,7 @@ import '../core/network/supabase_initializer.dart';
 import '../core/storage/key_value_store.dart';
 import '../core/utils/device_defaults.dart';
 import '../features/auth/application/auth_providers.dart';
+import '../features/auth/data/repositories/preview_auth_repository.dart';
 import '../features/auth/data/repositories/supabase_auth_repository.dart';
 import '../features/automations/application/automations_providers.dart';
 import '../features/automations/data/repositories/supabase_automations_repository.dart';
@@ -71,6 +72,8 @@ Future<void> bootstrap() async {
         errorReporterProvider.overrideWithValue(reporter),
         keyValueStoreProvider.overrideWithValue(SharedPreferencesStore()),
         deviceDefaultsProvider.overrideWithValue(deviceDefaults),
+        if (supabase == null && config.authPreview)
+          authRepositoryProvider.overrideWithValue(PreviewAuthRepository()),
         if (supabase != null) ...[
           authRepositoryProvider.overrideWithValue(
             SupabaseAuthRepository(supabase.auth),

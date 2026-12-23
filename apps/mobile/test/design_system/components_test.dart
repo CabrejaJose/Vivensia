@@ -293,4 +293,56 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   });
+
+  group('Animaciones (VivMotion)', () {
+    testWidgets('VivFadeSlideIn renderiza y respeta disableAnimations', (
+      tester,
+    ) async {
+      await pumpThemed(
+        tester,
+        const VivFadeSlideIn(index: 2, child: Text('Hola')),
+        disableAnimations: true,
+      );
+      expect(find.text('Hola'), findsOneWidget);
+      expect(tester.hasRunningAnimations, isFalse);
+    });
+
+    testWidgets('VivAnimatedCount muestra el valor final tras animar', (
+      tester,
+    ) async {
+      await pumpThemed(
+        tester,
+        const VivAnimatedCount(value: 12, style: TextStyle(fontSize: 24)),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('12'), findsOneWidget);
+    });
+
+    testWidgets('VivPressableScale no bloquea el tap del hijo', (tester) async {
+      var tapped = 0;
+      await pumpThemed(
+        tester,
+        VivPressableScale(
+          child: ElevatedButton(
+            onPressed: () => tapped++,
+            child: const Text('Pulsar'),
+          ),
+        ),
+      );
+      await tester.tap(find.text('Pulsar'));
+      await tester.pumpAndSettle();
+      expect(tapped, 1);
+    });
+
+    testWidgets('VivCircularProgressRing muestra el porcentaje final', (
+      tester,
+    ) async {
+      await pumpThemed(
+        tester,
+        const VivCircularProgressRing(value: 0.72, foregroundColor: Colors.white),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('72%'), findsOneWidget);
+    });
+  });
 }

@@ -769,5 +769,7 @@
   "rulePantryLowToShoppingDesc": "Sends items below threshold to your active shopping list.",
   "automationsRestockNow": "Restock low pantry now",
   "automationsRestockNothing": "No items below threshold.",
-  "automationsError": "We couldn't update the automation."
+  "automationsError": "We couldn't update the automation.",
+  "orContinueWith": "or continue with",
+  "continueWithGoogle": "Continue with Google"
 }

@@ -8,6 +8,7 @@ export 'viv_dialog.dart';
 export 'viv_form_layout.dart';
 export 'viv_headers.dart';
 export 'viv_list_tile.dart';
+export 'viv_motion.dart';
 export 'viv_navigation_bar.dart';
 export 'viv_notice.dart';
 export 'viv_progress.dart';

@@ -68,6 +68,24 @@ void main() {
       'onInfoContainer/infoContainer': (v.onInfoContainer, v.infoContainer),
       'onGold/gold': (v.onGold, v.gold),
       'onGoldContainer/goldContainer': (v.onGoldContainer, v.goldContainer),
+      'onPrimaryContainer/heroGradientStart': (
+        s.onPrimaryContainer,
+        v.heroGradientStart,
+      ),
+      'onPrimaryContainer/heroGradientEnd': (
+        s.onPrimaryContainer,
+        v.heroGradientEnd,
+      ),
+      'onTertiaryContainer/accentGradientStart': (
+        s.onTertiaryContainer,
+        v.accentGradientStart,
+      ),
+      'onTertiaryContainer/accentGradientEnd': (
+        s.onTertiaryContainer,
+        v.accentGradientEnd,
+      ),
+      'onHeroSurface/heroSurfaceStart': (v.onHeroSurface, v.heroSurfaceStart),
+      'onHeroSurface/heroSurfaceEnd': (v.onHeroSurface, v.heroSurfaceEnd),
     };
 
     final nonTextPairs = <String, (Color, Color)>{
